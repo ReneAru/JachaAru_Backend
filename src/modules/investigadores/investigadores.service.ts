@@ -1,175 +1,191 @@
-import { Injectable, NotFoundException, BadRequestException, Logger } from '@nestjs/common';
+import {
+  Injectable,
+  NotFoundException,
+  BadRequestException,
+  ConflictException,
+} from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { Repository } from 'typeorm';
+import { DataSource, EntityManager, In, Not, Repository } from 'typeorm';
 import { Investigador } from '../../entities/investigador.entity';
 import { InvestigadorArea } from '../../entities/investigador-area.entity';
-import { CreateInvestigadorDto, UpdateInvestigadorDto } from '../../dto/investigador.dto';
+import { Usuario, Rol } from '../../entities/usuario.entity';
+import { ConsultaFiltro } from '../../entities/consulta-filtro.entity';
+import { ConsultaCompleja } from '../../entities/consulta-compleja.entity';
+import { EstadoConsulta } from '../../entities/consulta-estado';
+import {
+  CreateInvestigadorDto,
+  UpdateInvestigadorDto,
+} from '../../dto/investigador.dto';
+
+/** Perfil visible para cualquier visitante: sin correo ni Telegram. */
+export interface InvestigadorPublico {
+  id: number;
+  nombre: string;
+  apellido: string;
+  especialidad: string | null;
+  biografia: string | null;
+  linkedin: string | null;
+  areas: { id: number; nombre: string }[];
+}
 
 @Injectable()
 export class InvestigadoresService {
-  private readonly logger = new Logger(InvestigadoresService.name);
-
   constructor(
     @InjectRepository(Investigador)
     private investigadorRepository: Repository<Investigador>,
-    @InjectRepository(InvestigadorArea)
-    private investigadorAreaRepository: Repository<InvestigadorArea>,
+    private dataSource: DataSource,
   ) {}
 
-  async findAll(): Promise<Investigador[]> {
-    this.logger.debug('Fetching all researchers');
-    return await this.investigadorRepository.find({
+  async findAllPublic(): Promise<InvestigadorPublico[]> {
+    const list = await this.investigadorRepository.find({
       relations: ['investigadorAreas', 'investigadorAreas.categoria'],
       order: { apellido: 'ASC', nombre: 'ASC' },
     });
+    return list.map((i) => this.toPublic(i));
+  }
+
+  async findOnePublic(id: number): Promise<InvestigadorPublico> {
+    return this.toPublic(await this.findOne(id));
   }
 
   async findOne(id: number): Promise<Investigador> {
-    this.logger.debug(`Fetching researcher with ID: ${id}`);
     const investigador = await this.investigadorRepository.findOne({
       where: { id },
-      relations: ['investigadorAreas', 'investigadorAreas.categoria', 'consultasComplejas', 'consultasFiltros'],
+      relations: ['investigadorAreas', 'investigadorAreas.categoria'],
     });
-
     if (!investigador) {
-      this.logger.warn(`Researcher not found with ID: ${id}`);
-      throw new NotFoundException(`Researcher with ID ${id} not found`);
+      throw new NotFoundException(`Investigador ${id} no encontrado`);
     }
-
     return investigador;
   }
 
   async findConsultas(id: number) {
-    this.logger.debug(`Fetching consultations for researcher ID: ${id}`);
-    const investigador = await this.investigadorRepository.findOne({
-      where: { id },
-      relations: ['consultasComplejas', 'consultasFiltros'],
-    });
-
-    if (!investigador) {
-      this.logger.warn(`Researcher not found when fetching consultations for ID: ${id}`);
-      throw new NotFoundException(`Researcher with ID ${id} not found`);
-    }
-
-    return {
-      consultasComplejas: investigador.consultasComplejas,
-      consultasFiltros: investigador.consultasFiltros,
-    };
+    await this.findOne(id);
+    const [consultasFiltros, consultasComplejas] = await Promise.all([
+      this.dataSource.getRepository(ConsultaFiltro).find({
+        where: { investigadorId: id },
+        relations: ['usuario', 'filtro', 'filtro.indicador'],
+        order: { id: 'DESC' },
+      }),
+      this.dataSource.getRepository(ConsultaCompleja).find({
+        where: { investigadorId: id },
+        relations: ['usuario'],
+        order: { id: 'DESC' },
+      }),
+    ]);
+    return { consultasFiltros, consultasComplejas };
   }
 
-  async create(createInvestigadorDto: CreateInvestigadorDto): Promise<Investigador> {
-    this.logger.debug(`Creating new researcher: ${createInvestigadorDto.nombre} ${createInvestigadorDto.apellido}`);
-    
-    // Check if email already exists
-    const existingInvestigador = await this.investigadorRepository.findOne({
-      where: { correo: createInvestigadorDto.correo }
-    });
-    
-    if (existingInvestigador) {
-      this.logger.warn(`Email already exists: ${createInvestigadorDto.correo}`);
-      throw new BadRequestException(`A researcher with email ${createInvestigadorDto.correo} already exists`);
-    }
-    
-    const { categoriaIds, ...investigadorData } = createInvestigadorDto;
-    const investigador = this.investigadorRepository.create(investigadorData);
-    const savedInvestigador = await this.investigadorRepository.save(investigador);
-    
-    // Handle categoria associations if provided
-    if (categoriaIds && categoriaIds.length > 0) {
-      await this.updateCategoriaAssociations(savedInvestigador.id, categoriaIds);
-    }
-    
-    this.logger.log(`Researcher created successfully: ${savedInvestigador.nombre} ${savedInvestigador.apellido} (ID: ${savedInvestigador.id})`);
-    return this.findOne(savedInvestigador.id);
+  create(dto: CreateInvestigadorDto): Promise<Investigador> {
+    return this.dataSource
+      .transaction(async (em) => {
+        const { categoriaIds, ...data } = dto;
+        await this.assertCorreoLibre(em, data.correo);
+        if (data.usuarioId) await this.vincularUsuario(em, data.usuarioId);
+        const saved = await em.save(em.create(Investigador, data));
+        if (categoriaIds) await this.setAreas(em, saved.id, categoriaIds);
+        return saved;
+      })
+      .then((saved) => this.findOne(saved.id));
   }
 
-  async update(id: number, updateInvestigadorDto: UpdateInvestigadorDto): Promise<Investigador> {
-    this.logger.debug(`Updating researcher ID: ${id}`);
-    
-    const investigador = await this.findOne(id);
-    
-    // Check if email update would create conflict
-    if (updateInvestigadorDto.correo && updateInvestigadorDto.correo !== investigador.correo) {
-      const existingInvestigador = await this.investigadorRepository.findOne({
-        where: { correo: updateInvestigadorDto.correo }
-      });
-      
-      if (existingInvestigador) {
-        this.logger.warn(`Email already exists: ${updateInvestigadorDto.correo}`);
-        throw new BadRequestException(`A researcher with email ${updateInvestigadorDto.correo} already exists`);
-      }
-    }
-    
-    const { categoriaIds, ...investigadorData } = updateInvestigadorDto;
-    Object.assign(investigador, investigadorData);
-    const updatedInvestigador = await this.investigadorRepository.save(investigador);
-    
-    // Handle categoria associations if provided
-    if (categoriaIds !== undefined) {
-      await this.updateCategoriaAssociations(updatedInvestigador.id, categoriaIds);
-    }
-    
-    this.logger.log(`Researcher updated successfully: ${updatedInvestigador.nombre} ${updatedInvestigador.apellido} (ID: ${updatedInvestigador.id})`);
-    return this.findOne(updatedInvestigador.id);
+  update(id: number, dto: UpdateInvestigadorDto): Promise<Investigador> {
+    return this.dataSource
+      .transaction(async (em) => {
+        const actual = await em.findOne(Investigador, { where: { id } });
+        if (!actual)
+          throw new NotFoundException(`Investigador ${id} no encontrado`);
+        const { categoriaIds, ...data } = dto;
+        if (data.correo && data.correo !== actual.correo)
+          await this.assertCorreoLibre(em, data.correo, id);
+        if (data.usuarioId && data.usuarioId !== actual.usuarioId)
+          await this.vincularUsuario(em, data.usuarioId);
+        if (Object.keys(data).length) await em.update(Investigador, id, data);
+        if (categoriaIds !== undefined)
+          await this.setAreas(em, id, categoriaIds);
+      })
+      .then(() => this.findOne(id));
   }
 
   async remove(id: number): Promise<void> {
-    this.logger.debug(`Soft deleting researcher ID: ${id}`);
-    
-    const investigador = await this.investigadorRepository.findOne({
-      where: { id },
-      relations: ['consultasComplejas', 'consultasFiltros', 'investigadorAreas'],
+    await this.findOne(id);
+    const abiertas = {
+      investigadorId: id,
+      estado: In([EstadoConsulta.PENDIENTE, EstadoConsulta.EN_PROCESO]),
+    };
+    const pendientes =
+      (await this.dataSource
+        .getRepository(ConsultaFiltro)
+        .count({ where: abiertas })) +
+      (await this.dataSource
+        .getRepository(ConsultaCompleja)
+        .count({ where: abiertas }));
+    if (pendientes > 0) {
+      throw new BadRequestException(
+        `El investigador tiene ${pendientes} consultas abiertas; reasígnelas primero`,
+      );
+    }
+    await this.dataSource.transaction(async (em) => {
+      await em.delete(InvestigadorArea, { investigadorId: id });
+      await em.softDelete(Investigador, id);
     });
-    
-    if (!investigador) {
-      this.logger.warn(`Researcher not found for deletion with ID: ${id}`);
-      throw new NotFoundException(`Researcher with ID ${id} not found`);
-    }
-    
-    if (investigador.consultasComplejas && investigador.consultasComplejas.length > 0) {
-      this.logger.warn(`Cannot delete researcher ID ${id}: has ${investigador.consultasComplejas.length} complex consultations`);
-      throw new BadRequestException(`Cannot delete researcher: it has ${investigador.consultasComplejas.length} complex consultations. Delete consultations first.`);
-    }
-    
-    if (investigador.consultasFiltros && investigador.consultasFiltros.length > 0) {
-      this.logger.warn(`Cannot delete researcher ID ${id}: has ${investigador.consultasFiltros.length} filter consultations`);
-      throw new BadRequestException(`Cannot delete researcher: it has ${investigador.consultasFiltros.length} filter consultations. Delete consultations first.`);
-    }
-    
-    try {
-      // Remove area associations first
-      await this.investigadorAreaRepository.delete({ investigadorId: id });
-      
-      const result = await this.investigadorRepository.softDelete(id);
-      
-      if (result.affected === 0) {
-        throw new NotFoundException(`Researcher with ID ${id} not found`);
-      }
-      
-      this.logger.log(`Researcher soft deleted successfully with ID: ${id}`);
-    } catch (error) {
-      this.logger.error(`Error deleting researcher ID ${id}: ${error.message}`);
-      
-      if (error.code === '23503') {
-        throw new BadRequestException(`Cannot delete researcher: it has related data. Please remove related items first.`);
-      }
-      
-      throw error;
+  }
+
+  private toPublic(i: Investigador): InvestigadorPublico {
+    return {
+      id: i.id,
+      nombre: i.nombre,
+      apellido: i.apellido,
+      especialidad: i.especialidad ?? null,
+      biografia: i.biografia ?? null,
+      linkedin: i.linkedin ?? null,
+      areas: (i.investigadorAreas ?? [])
+        .filter((a) => a.categoria)
+        .map((a) => ({ id: a.categoria.id, nombre: a.categoria.categoria })),
+    };
+  }
+
+  private async assertCorreoLibre(
+    em: EntityManager,
+    correo: string,
+    exceptId?: number,
+  ) {
+    const where = exceptId ? { correo, id: Not(exceptId) } : { correo };
+    if (await em.exists(Investigador, { where, withDeleted: true })) {
+      throw new ConflictException(
+        `Ya existe un investigador con el correo ${correo}`,
+      );
     }
   }
 
-  private async updateCategoriaAssociations(investigadorId: number, categoriaIds: number[]): Promise<void> {
-    this.logger.debug(`Updating categoria associations for researcher ID: ${investigadorId}`);
-    
-    // Remove existing associations
-    await this.investigadorAreaRepository.delete({ investigadorId });
-    
-    // Create new associations
-    if (categoriaIds.length > 0) {
-      const investigadorAreas = categoriaIds.map(categoriaId => 
-        this.investigadorAreaRepository.create({ investigadorId, categoriaId })
+  private async vincularUsuario(em: EntityManager, usuarioId: number) {
+    if (!(await em.exists(Usuario, { where: { id: usuarioId } }))) {
+      throw new NotFoundException(`Usuario ${usuarioId} no encontrado`);
+    }
+    if (await em.exists(Investigador, { where: { usuarioId } })) {
+      throw new ConflictException(
+        'Ese usuario ya está vinculado a otro investigador',
       );
-      await this.investigadorAreaRepository.save(investigadorAreas);
+    }
+    await em.update(
+      Usuario,
+      { id: usuarioId, rol: Rol.USUARIO },
+      { rol: Rol.INVESTIGADOR },
+    );
+  }
+
+  private async setAreas(
+    em: EntityManager,
+    investigadorId: number,
+    categoriaIds: number[],
+  ) {
+    await em.delete(InvestigadorArea, { investigadorId });
+    const unicas = [...new Set(categoriaIds)];
+    if (unicas.length) {
+      await em.insert(
+        InvestigadorArea,
+        unicas.map((categoriaId) => ({ investigadorId, categoriaId })),
+      );
     }
   }
 }

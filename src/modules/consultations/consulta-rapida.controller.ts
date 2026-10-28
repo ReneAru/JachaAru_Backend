@@ -1,49 +1,102 @@
-import { Controller, Get, Post, Put, Delete, Body, Param, Query, UseGuards, ValidationPipe, Request } from '@nestjs/common';
+import {
+  Controller,
+  Get,
+  Post,
+  Put,
+  Delete,
+  Body,
+  Param,
+  Query,
+  ParseIntPipe,
+  ParseEnumPipe,
+  HttpCode,
+  HttpStatus,
+} from '@nestjs/common';
+import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
 import { ConsultaRapidaService } from './consulta-rapida.service';
-import { JwtAuthGuard } from '../../guards/jwt-auth.guard';
-import { CreateConsultaRapidaDto, UpdateConsultaRapidaDto } from '../../dto/consulta.dto';
+import {
+  CreateConsultaRapidaDto,
+  UpdateConsultaDto,
+  CreateRespuestaDto,
+} from '../../dto/consulta.dto';
 import { ConsultaRapida } from '../../entities/consulta-rapida.entity';
+import { RespuestaConsultaRapida } from '../../entities/respuesta-consulta-rapida.entity';
+import { EstadoConsulta } from '../../entities/consulta-estado';
+import { CurrentUser, Roles } from '../../common/auth.decorators';
+import type { AuthUser } from '../../common/auth.decorators';
+import { Rol } from '../../entities/usuario.entity';
 
+@ApiTags('consultations')
+@ApiBearerAuth('JWT-auth')
 @Controller('consultations/rapidas')
-@UseGuards(JwtAuthGuard)
 export class ConsultaRapidaController {
-  constructor(private consultaRapidaService: ConsultaRapidaService) {}
+  constructor(private service: ConsultaRapidaService) {}
 
+  /** Usuario: sus consultas. Investigador: las asignadas. Administrador: todas. */
   @Get()
-  async findAll(@Request() req, @Query('userId') userId?: number): Promise<ConsultaRapida[]> {
-    if (userId) {
-      return this.consultaRapidaService.findByUser(userId);
-    }
-    
-    // If no userId specified, return user's own consultations
-    return this.consultaRapidaService.findByUser(req.user.userId);
-  }
-
-  @Get('all')
-  async findAllAdmin(): Promise<ConsultaRapida[]> {
-    return this.consultaRapidaService.findAll();
+  findAll(
+    @CurrentUser() user: AuthUser,
+    @Query('estado', new ParseEnumPipe(EstadoConsulta, { optional: true }))
+    estado?: EstadoConsulta,
+  ): Promise<ConsultaRapida[]> {
+    return this.service.findAllFor(user, estado);
   }
 
   @Get(':id')
-  async findOne(@Param('id') id: number): Promise<ConsultaRapida> {
-    return this.consultaRapidaService.findOne(id);
+  findOne(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ): Promise<ConsultaRapida> {
+    return this.service.findOneFor(id, user);
   }
 
   @Post()
-  async create(@Body(ValidationPipe) createConsultaRapidaDto: CreateConsultaRapidaDto): Promise<ConsultaRapida> {
-    return this.consultaRapidaService.create(createConsultaRapidaDto);
+  create(
+    @Body() dto: CreateConsultaRapidaDto,
+    @CurrentUser() user: AuthUser,
+  ): Promise<ConsultaRapida> {
+    return this.service.create(dto, user);
   }
 
   @Put(':id')
-  async update(
-    @Param('id') id: number, 
-    @Body(ValidationPipe) updateConsultaRapidaDto: UpdateConsultaRapidaDto
+  update(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateConsultaDto,
+    @CurrentUser() user: AuthUser,
   ): Promise<ConsultaRapida> {
-    return this.consultaRapidaService.update(id, updateConsultaRapidaDto);
+    return this.service.update(id, dto, user);
   }
 
+  @Post(':id/cancelar')
+  @HttpCode(HttpStatus.OK)
+  cancel(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ): Promise<ConsultaRapida> {
+    return this.service.cancel(id, user);
+  }
+
+  @Get(':id/respuestas')
+  findRespuestas(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ): Promise<RespuestaConsultaRapida[]> {
+    return this.service.findRespuestas(id, user);
+  }
+
+  @Post(':id/respuestas')
+  addRespuesta(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: CreateRespuestaDto,
+    @CurrentUser() user: AuthUser,
+  ): Promise<RespuestaConsultaRapida> {
+    return this.service.addRespuesta(id, dto, user);
+  }
+
+  @Roles(Rol.ADMIN)
   @Delete(':id')
-  async remove(@Param('id') id: number): Promise<void> {
-    return this.consultaRapidaService.remove(id);
+  @HttpCode(HttpStatus.NO_CONTENT)
+  remove(@Param('id', ParseIntPipe) id: number): Promise<void> {
+    return this.service.remove(id);
   }
 }

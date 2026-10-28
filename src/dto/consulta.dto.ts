@@ -1,170 +1,95 @@
-import { IsNotEmpty, IsString, IsNumber, IsDateString, IsOptional, IsInt, Min } from 'class-validator';
+import {
+  IsNotEmpty,
+  IsString,
+  IsDateString,
+  IsOptional,
+  IsInt,
+  IsEnum,
+  IsNumber,
+  Min,
+  MaxLength,
+  IsUrl,
+} from 'class-validator';
 import { Type } from 'class-transformer';
+import { EstadoConsulta } from '../entities/consulta-estado';
+
+// El solicitante siempre es el usuario del token: ningún DTO acepta usuarioId.
 
 export class CreateConsultaRapidaDto {
-  @IsNumber()
-  @IsNotEmpty()
   @Type(() => Number)
-  usuarioId: number;
-
-  @IsNumber()
-  @IsNotEmpty()
-  @Type(() => Number)
+  @IsInt()
   filtroId: number;
-
-  @IsDateString()
-  @IsNotEmpty()
-  startDate: string;
-
-  @IsOptional()
-  @IsDateString()
-  endDate?: string;
-
-  @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number = 1;
-}
-
-export class UpdateConsultaRapidaDto {
-  @IsOptional()
-  @IsNumber()
-  @Type(() => Number)
-  usuarioId?: number;
-
-  @IsOptional()
-  @IsNumber()
-  @Type(() => Number)
-  filtroId?: number;
-
-  @IsOptional()
-  @IsDateString()
-  startDate?: string;
-
-  @IsOptional()
-  @IsDateString()
-  endDate?: string;
-
-  @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number;
 }
 
 export class CreateConsultaFiltroDto {
-  @IsNumber()
-  @IsNotEmpty()
   @Type(() => Number)
-  usuarioId: number;
-
-  @IsNumber()
-  @IsNotEmpty()
-  @Type(() => Number)
+  @IsInt()
   filtroId: number;
 
-  @IsNumber()
-  @IsNotEmpty()
+  /** Opcional: si se omite, se asigna al investigador del área con menos carga. */
+  @IsOptional()
   @Type(() => Number)
-  investigadorId: number;
-
-  @IsDateString()
-  @IsNotEmpty()
-  startDate: string;
-
-  @IsOptional()
-  @IsDateString()
-  endDate?: string;
-
-  @IsOptional()
   @IsInt()
-  @Min(0)
-  state?: number = 1;
-}
-
-export class UpdateConsultaFiltroDto {
-  @IsOptional()
-  @IsNumber()
-  @Type(() => Number)
-  usuarioId?: number;
-
-  @IsOptional()
-  @IsNumber()
-  @Type(() => Number)
-  filtroId?: number;
-
-  @IsOptional()
-  @IsNumber()
-  @Type(() => Number)
   investigadorId?: number;
 
-  @IsOptional()
-  @IsDateString()
-  startDate?: string;
-
+  /** Fecha límite deseada por el solicitante. */
   @IsOptional()
   @IsDateString()
   endDate?: string;
-
-  @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number;
 }
 
 export class CreateConsultaComplejaDto {
   @IsString()
   @IsNotEmpty()
+  @MaxLength(1000)
   consulta: string;
 
-  @IsNumber()
-  @IsNotEmpty()
-  @Type(() => Number)
-  usuarioId: number;
-
-  @IsNumber()
-  @IsNotEmpty()
-  @Type(() => Number)
-  investigadorId: number;
-
-  @IsDateString()
-  @IsNotEmpty()
-  startDate: string;
-
+  /** Área temática; permite asignar automáticamente un investigador. */
   @IsOptional()
-  @IsDateString()
-  endDate?: string;
-
-  @IsOptional()
+  @Type(() => Number)
   @IsInt()
-  @Min(0)
-  state?: number = 1;
-}
-
-export class UpdateConsultaComplejaDto {
-  @IsOptional()
-  @IsString()
-  consulta?: string;
+  categoriaId?: number;
 
   @IsOptional()
-  @IsNumber()
   @Type(() => Number)
-  usuarioId?: number;
-
-  @IsOptional()
-  @IsNumber()
-  @Type(() => Number)
+  @IsInt()
   investigadorId?: number;
 
   @IsOptional()
   @IsDateString()
-  startDate?: string;
+  endDate?: string;
+}
+
+/** Cambios que puede hacer el investigador asignado o un administrador. */
+export class UpdateConsultaDto {
+  @IsOptional()
+  @IsEnum(EstadoConsulta)
+  estado?: EstadoConsulta;
 
   @IsOptional()
   @IsDateString()
   endDate?: string;
 
+  /** Solo administrador. */
   @IsOptional()
+  @Type(() => Number)
   @IsInt()
+  investigadorId?: number;
+}
+
+export class CreateRespuestaDto {
+  @Type(() => Number)
+  @IsNumber({ maxDecimalPlaces: 2 })
   @Min(0)
-  state?: number;
+  costo: number;
+
+  @IsOptional()
+  @IsUrl({ require_protocol: true })
+  @MaxLength(500)
+  documento?: string;
+
+  @IsOptional()
+  @IsString()
+  @MaxLength(5000)
+  detalle?: string;
 }

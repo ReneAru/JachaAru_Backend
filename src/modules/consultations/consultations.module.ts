@@ -1,34 +1,42 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { JwtModule } from '@nestjs/jwt';
-import { ConfigModule, ConfigService } from '@nestjs/config';
-
-import { ConsultaRapida } from '../../entities/consulta-rapida.entity';
-import { ConsultaFiltro } from '../../entities/consulta-filtro.entity';
-import { ConsultaCompleja } from '../../entities/consulta-compleja.entity';
-
+import {
+  ConsultaRapida,
+  ConsultaFiltro,
+  ConsultaCompleja,
+  RespuestaConsultaRapida,
+  RespuestaConsultaFiltro,
+  RespuestaConsultaCompleja,
+  Filtro,
+  Categoria,
+  Investigador,
+} from '../../entities';
 import { ConsultaRapidaService } from './consulta-rapida.service';
 import { ConsultaFiltroService } from './consulta-filtro.service';
 import { ConsultaComplejaService } from './consulta-compleja.service';
-
+import { AsignacionService } from './asignacion.service';
 import { ConsultaRapidaController } from './consulta-rapida.controller';
 import { ConsultaFiltroController } from './consulta-filtro.controller';
 import { ConsultaComplejaController } from './consulta-compleja.controller';
-import { JwtAuthGuard } from '../../guards/jwt-auth.guard';
+import { ResumenController } from './resumen.controller';
 
 @Module({
   imports: [
-    TypeOrmModule.forFeature([ConsultaRapida, ConsultaFiltro, ConsultaCompleja]),
-    JwtModule.registerAsync({
-      imports: [ConfigModule],
-      useFactory: async (configService: ConfigService) => ({
-        secret: configService.get<string>('JWT_SECRET', 'jacha-aru-secret'),
-        signOptions: { expiresIn: '24h' },
-      }),
-      inject: [ConfigService],
-    }),
+    TypeOrmModule.forFeature([
+      ConsultaRapida,
+      ConsultaFiltro,
+      ConsultaCompleja,
+      RespuestaConsultaRapida,
+      RespuestaConsultaFiltro,
+      RespuestaConsultaCompleja,
+      Filtro,
+      Categoria,
+      Investigador,
+    ]),
   ],
+  // ResumenController va primero para que /consultations/resumen no choque con otras rutas.
   controllers: [
+    ResumenController,
     ConsultaRapidaController,
     ConsultaFiltroController,
     ConsultaComplejaController,
@@ -37,7 +45,7 @@ import { JwtAuthGuard } from '../../guards/jwt-auth.guard';
     ConsultaRapidaService,
     ConsultaFiltroService,
     ConsultaComplejaService,
-    JwtAuthGuard,
+    AsignacionService,
   ],
   exports: [
     ConsultaRapidaService,

@@ -1,5 +1,6 @@
 import { Entity, Column, ManyToOne, JoinColumn, OneToMany } from 'typeorm';
 import { BaseEntity } from './base.entity';
+import { EstadoConsulta } from './consulta-estado';
 import { Usuario } from './usuario.entity';
 import { Investigador } from './investigador.entity';
 import { RespuestaConsultaCompleja } from './respuesta-consulta-compleja.entity';
@@ -9,11 +10,21 @@ export class ConsultaCompleja extends BaseEntity {
   @Column({ type: 'varchar', length: 1000 })
   consulta: string;
 
+  @Column({ name: 'categoria_id', type: 'int', nullable: true })
+  categoriaId: number | null;
+
   @Column({ name: 'usuario_id' })
   usuarioId: number;
 
-  @Column({ name: 'investigador_id' })
-  investigadorId: number;
+  @Column({ name: 'investigador_id', type: 'int', nullable: true })
+  investigadorId: number | null;
+
+  @Column({
+    type: 'enum',
+    enum: EstadoConsulta,
+    default: EstadoConsulta.PENDIENTE,
+  })
+  estado: EstadoConsulta;
 
   @Column({ name: 'start_date', type: 'date' })
   startDate: Date;

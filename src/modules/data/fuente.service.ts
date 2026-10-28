@@ -38,41 +38,47 @@ export class FuenteService {
 
   async create(createFuenteDto: CreateFuenteDto): Promise<Fuente> {
     this.logger.debug(`Creating new source: ${createFuenteDto.fuente}`);
-    
+
     const fuente = this.fuenteRepository.create(createFuenteDto);
     const savedFuente = await this.fuenteRepository.save(fuente);
-    
-    this.logger.log(`Source created successfully: ${savedFuente.fuente} (ID: ${savedFuente.id})`);
+
+    this.logger.log(
+      `Source created successfully: ${savedFuente.fuente} (ID: ${savedFuente.id})`,
+    );
     return this.findOne(savedFuente.id);
   }
 
   async update(id: number, updateFuenteDto: UpdateFuenteDto): Promise<Fuente> {
     this.logger.debug(`Updating source ID: ${id}`);
-    
-    const fuente = await this.findOne(id);
-    
-    Object.assign(fuente, updateFuenteDto);
-    const updatedFuente = await this.fuenteRepository.save(fuente);
-    
-    this.logger.log(`Source updated successfully: ${updatedFuente.fuente} (ID: ${updatedFuente.id})`);
+
+    await this.findOne(id);
+
+    await this.fuenteRepository.update(id, updateFuenteDto);
+    const updatedFuente = await this.findOne(id);
+
+    this.logger.log(
+      `Source updated successfully: ${updatedFuente.fuente} (ID: ${updatedFuente.id})`,
+    );
     return this.findOne(updatedFuente.id);
   }
 
   async remove(id: number): Promise<void> {
     this.logger.debug(`Soft deleting source ID: ${id}`);
-    
-    const fuente = await this.findOne(id);
-    
+
+    await this.findOne(id);
+
     try {
       const result = await this.fuenteRepository.softDelete(id);
-      
+
       if (result.affected === 0) {
         throw new NotFoundException(`Source with ID ${id} not found`);
       }
-      
+
       this.logger.log(`Source soft deleted successfully with ID: ${id}`);
     } catch (error) {
-      this.logger.error(`Error deleting source ID ${id}: ${error.message}`);
+      this.logger.error(
+        `Error deleting source ID ${id}: ${(error as Error).message}`,
+      );
       throw error;
     }
   }

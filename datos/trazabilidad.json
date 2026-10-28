@@ -1,0 +1,5364 @@
+[
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna C (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna D (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna E (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna F (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna G (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna H (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna I (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna J (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna K (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 7 ('Incidencia de pobreza (FGT0)', bloque Bolivia), columna L (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2016,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna C (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2017,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna D (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2018,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna E (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2019,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna F (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2020,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna G (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2021,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna H (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2022,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna I (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2023,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna J (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2024,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna K (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2025,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 13 ('Incidencia de pobreza (FGT0)', bloque Urbana), columna L (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2016,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna C (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2017,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna D (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2018,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna E (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2019,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna F (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2020,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna G (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2021,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna H (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2022,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna I (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2023,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna J (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2024,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna K (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2025,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 19 ('Incidencia de pobreza (FGT0)', bloque Rural), columna L (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 14 ('Incidencia de pobreza (FGT0)', bloque Chuquisaca), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 18 ('Incidencia de pobreza (FGT0)', bloque La Paz), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 22 ('Incidencia de pobreza (FGT0)', bloque Cochabamba), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 26 ('Incidencia de pobreza (FGT0)', bloque Oruro), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 30 ('Incidencia de pobreza (FGT0)', bloque Potosí), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 34 ('Incidencia de pobreza (FGT0)', bloque Tarija), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 38 ('Incidencia de pobreza (FGT0)', bloque Santa Cruz), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 42 ('Incidencia de pobreza (FGT0)', bloque Beni), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2016,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2017,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2018,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2019,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2020,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2021,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2022,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2023,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2024,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_MOD",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2025,
+  "origen": "10.3060106-rev25.xlsx hoja '3.06.01.06 ' fila 46 ('Incidencia de pobreza (FGT0)', bloque Pando), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna C (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna D (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna E (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna F (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna G (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna H (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna I (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna J (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna K (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 7 ('Incidencia de pobreza extrema  (FGT0)', bloque Bolivia), columna L (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2016,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna C (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2017,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna D (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2018,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna E (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2019,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna F (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2020,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna G (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2021,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna H (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2022,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna I (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2023,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna J (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2024,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna K (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2025,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 13 ('Incidencia de pobreza extrema  (FGT0)', bloque Urbana), columna L (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2016,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna C (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2017,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna D (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2018,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna E (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2019,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna F (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2020,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna G (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2021,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna H (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2022,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna I (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2023,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna J (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2024,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna K (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2025,
+  "origen": "07.3060102-rev25.xlsx hoja '3.06.01.02' fila 19 ('Incidencia de pobreza extrema  (FGT0)', bloque Rural), columna L (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Chuquisaca",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 14 ('Incidencia de pobreza extrema (FGT0)', bloque Chuquisaca), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "La Paz",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 18 ('Incidencia de pobreza extrema (FGT0)', bloque La Paz), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Cochabamba",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 22 ('Incidencia de pobreza extrema (FGT0)', bloque Cochabamba), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Oruro",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 26 ('Incidencia de pobreza extrema (FGT0)', bloque Oruro), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Potosí",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 30 ('Incidencia de pobreza extrema (FGT0)', bloque Potosí), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Tarija",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 34 ('Incidencia de pobreza extrema (FGT0)', bloque Tarija), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Santa Cruz",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 38 ('Incidencia de pobreza extrema (FGT0)', bloque Santa Cruz), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Beni",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 42 ('Incidencia de pobreza extrema (FGT0)', bloque Beni), columna K (año 2025)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2016,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna B (año 2016)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2017,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna C (año 2017)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2018,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna D (año 2018)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2019,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna E (año 2019)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2020,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna F (año 2020)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2021,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna G (año 2021)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2022,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna H (año 2022)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2023,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna I (año 2023)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2024,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna J (año 2024)"
+ },
+ {
+  "indicador": "POB_EXT",
+  "tipo": "Departamento",
+  "desagregacion": "Pando",
+  "anio": 2025,
+  "origen": "08.3060107-rev25.xlsx hoja '3.06.01.07 ' fila 46 ('Incidencia de pobreza extrema (FGT0)', bloque Pando), columna K (año 2025)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna C (año 2016)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna D (año 2017)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna E (año 2018)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna F (año 2019)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna G (año 2020)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna H (año 2021)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna I (año 2022)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna J (año 2023)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna K (año 2024)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 8 ('Brecha de pobreza (FGT1)', bloque Bolivia), columna L (año 2025)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2016,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna C (año 2016)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2017,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna D (año 2017)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2018,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna E (año 2018)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2019,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna F (año 2019)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2020,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna G (año 2020)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2021,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna H (año 2021)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2022,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna I (año 2022)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2023,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna J (año 2023)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2024,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna K (año 2024)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2025,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 14 ('Brecha de pobreza (FGT1)', bloque Urbana), columna L (año 2025)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2016,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna C (año 2016)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2017,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna D (año 2017)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2018,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna E (año 2018)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2019,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna F (año 2019)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2020,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna G (año 2020)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2021,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna H (año 2021)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2022,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna I (año 2022)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2023,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna J (año 2023)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2024,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna K (año 2024)"
+ },
+ {
+  "indicador": "BRECHA_POB",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2025,
+  "origen": "09.3060101-rev25.xlsx hoja '3.06.01.01' fila 20 ('Brecha de pobreza (FGT1)', bloque Rural), columna L (año 2025)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna G (año 2011)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna H (año 2012)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna I (año 2013)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna J (año 2014)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna K (año 2015)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna L (año 2016)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna M (año 2017)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna N (año 2018)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna O (año 2019)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna P (año 2020)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna Q (año 2021)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna R (año 2022)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna S (año 2023)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna T (año 2024)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 6 ('Bolivia'), columna U (año 2025)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2011,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna G (año 2011)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2012,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna H (año 2012)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2013,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna I (año 2013)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2014,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna J (año 2014)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2015,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna K (año 2015)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2016,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna L (año 2016)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2017,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna M (año 2017)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2018,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna N (año 2018)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2019,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna O (año 2019)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2020,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna P (año 2020)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2021,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna Q (año 2021)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2022,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna R (año 2022)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2023,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna S (año 2023)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2024,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna T (año 2024)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Urbana",
+  "anio": 2025,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 7 ('Área Urbana'), columna U (año 2025)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2011,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna G (año 2011)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2012,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna H (año 2012)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2013,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna I (año 2013)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2014,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna J (año 2014)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2015,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna K (año 2015)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2016,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna L (año 2016)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2017,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna M (año 2017)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2018,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna N (año 2018)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2019,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna O (año 2019)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2020,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna P (año 2020)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2021,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna Q (año 2021)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2022,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna R (año 2022)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2023,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna S (año 2023)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2024,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna T (año 2024)"
+ },
+ {
+  "indicador": "GINI_INE",
+  "tipo": "Área",
+  "desagregacion": "Rural",
+  "anio": 2025,
+  "origen": "11.3060103-rev25.xlsx hoja '3.06.01.03' fila 8 ('Área Rural'), columna U (año 2025)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][1] (date=2024, value=2.1)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][2] (date=2023, value=2.8)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][3] (date=2022, value=3.3)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][4] (date=2021, value=3.1)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][5] (date=2020, value=4.2)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][6] (date=2019, value=3.1)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][7] (date=2018, value=4.7)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][8] (date=2017, value=6.4)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][9] (date=2016, value=7.2)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][10] (date=2015, value=6.2)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][11] (date=2014, value=5.6)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][12] (date=2013, value=6.8)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][13] (date=2012, value=7.9)"
+ },
+ {
+  "indicador": "POB_INT_300",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SI.POV.DDAY.json, elemento [1][14] (date=2011, value=6.9)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][0] (date=2025, value=2.967)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][1] (date=2024, value=3.274)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][2] (date=2023, value=3.024)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][3] (date=2022, value=3.552)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][4] (date=2021, value=5.089)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][5] (date=2020, value=7.903)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][6] (date=2019, value=3.682)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][7] (date=2018, value=3.519)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][8] (date=2017, value=3.655)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][9] (date=2016, value=3.498)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][10] (date=2015, value=3.111)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][11] (date=2014, value=2.021)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][12] (date=2013, value=2.437)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][13] (date=2012, value=2.066)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][14] (date=2011, value=2.255)"
+ },
+ {
+  "indicador": "DESEMPLEO",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SL.UEM.TOTL.ZS.json, elemento [1][15] (date=2010, value=2.609)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][0] (date=2025, value=5.013)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][1] (date=2024, value=5.17)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][2] (date=2023, value=4.968)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][3] (date=2022, value=6.044)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][4] (date=2021, value=8.199)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][5] (date=2020, value=15.241)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][6] (date=2019, value=6.927)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][7] (date=2018, value=6.78)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][8] (date=2017, value=6.654)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][9] (date=2016, value=6.772)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][10] (date=2015, value=6.852)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][11] (date=2014, value=4.774)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][12] (date=2013, value=5.392)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][13] (date=2012, value=3.361)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][14] (date=2011, value=5.327)"
+ },
+ {
+  "indicador": "DESEMPLEO_JUV",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SL.UEM.1524.ZS.json, elemento [1][15] (date=2010, value=5.283)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][0] (date=2025, value=12581843)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][1] (date=2024, value=12413315)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][2] (date=2023, value=12244159)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][3] (date=2022, value=12077154)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][4] (date=2021, value=11937360)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][5] (date=2020, value=11816299)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][6] (date=2019, value=11671386)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][7] (date=2018, value=11508368)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][8] (date=2017, value=11344587)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][9] (date=2016, value=11180020)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][10] (date=2015, value=11014705)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][11] (date=2014, value=10848888)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][12] (date=2013, value=10682608)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][13] (date=2012, value=10515807)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][14] (date=2011, value=10348929)"
+ },
+ {
+  "indicador": "POBLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SP.POP.TOTL.json, elemento [1][15] (date=2010, value=10182345)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][0] (date=2025, value=71.5631037265869)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][1] (date=2024, value=71.2361453773988)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][2] (date=2023, value=70.9151414044538)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][3] (date=2022, value=70.6352598708131)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][4] (date=2021, value=70.3450412826165)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][5] (date=2020, value=70.0442635528254)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][6] (date=2019, value=69.7334986708387)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][7] (date=2018, value=69.4133879813999)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][8] (date=2017, value=69.0838016274736)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][9] (date=2016, value=68.7446327876947)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][10] (date=2015, value=68.3958051297665)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][11] (date=2014, value=68.037425413)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][12] (date=2013, value=67.6697055519889)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][13] (date=2012, value=67.2581444827699)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][14] (date=2011, value=66.833715633176)"
+ },
+ {
+  "indicador": "POB_URBANA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SP.URB.TOTL.IN.ZS.json, elemento [1][15] (date=2010, value=66.4075665659133)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][1] (date=2024, value=68.739)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][2] (date=2023, value=68.581)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][3] (date=2022, value=67.434)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][4] (date=2021, value=61.427)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][5] (date=2020, value=62.906)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][6] (date=2019, value=67.82)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][7] (date=2018, value=67.699)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][8] (date=2017, value=67.536)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][9] (date=2016, value=67.392)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][10] (date=2015, value=67.205)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][11] (date=2014, value=66.97)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][12] (date=2013, value=66.777)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][13] (date=2012, value=66.586)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][14] (date=2011, value=66.282)"
+ },
+ {
+  "indicador": "ESP_VIDA",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SP.DYN.LE00.IN.json, elemento [1][15] (date=2010, value=66.003)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][1] (date=2024, value=2.523)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][2] (date=2023, value=2.547)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][3] (date=2022, value=2.584)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][4] (date=2021, value=2.618)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][5] (date=2020, value=2.651)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][6] (date=2019, value=2.688)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][7] (date=2018, value=2.73)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][8] (date=2017, value=2.777)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][9] (date=2016, value=2.829)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][10] (date=2015, value=2.886)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][11] (date=2014, value=2.947)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][12] (date=2013, value=3.01)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][13] (date=2012, value=3.076)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][14] (date=2011, value=3.143)"
+ },
+ {
+  "indicador": "FECUNDIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SP.DYN.TFRT.IN.json, elemento [1][15] (date=2010, value=3.213)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][1] (date=2024, value=14.2)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][2] (date=2023, value=14.9)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][3] (date=2022, value=15.6)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][4] (date=2021, value=16.4)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][5] (date=2020, value=17.4)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][6] (date=2019, value=18.4)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][7] (date=2018, value=19.6)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][8] (date=2017, value=20.8)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][9] (date=2016, value=22.1)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][10] (date=2015, value=23.5)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][11] (date=2014, value=24.9)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][12] (date=2013, value=26.4)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][13] (date=2012, value=28)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][14] (date=2011, value=29.7)"
+ },
+ {
+  "indicador": "MORT_INF",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SP.DYN.IMRT.IN.json, elemento [1][15] (date=2010, value=31.5)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][1] (date=2024, value=15.7)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][2] (date=2023, value=16.4)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][3] (date=2022, value=17.3)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][4] (date=2021, value=18.2)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][5] (date=2020, value=19.3)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][6] (date=2019, value=20.6)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][7] (date=2018, value=22)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][8] (date=2017, value=23.4)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][9] (date=2016, value=25)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][10] (date=2015, value=26.7)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][11] (date=2014, value=28.4)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][12] (date=2013, value=30.3)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][13] (date=2012, value=32.3)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][14] (date=2011, value=34.4)"
+ },
+ {
+  "indicador": "MORT_MEN5",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SH.DYN.MORT.json, elemento [1][15] (date=2010, value=36.7)"
+ },
+ {
+  "indicador": "ALFABETIZACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SE.ADT.LITR.ZS.json, elemento [1][1] (date=2024, value=96.7300033569336)"
+ },
+ {
+  "indicador": "ALFABETIZACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SE.ADT.LITR.ZS.json, elemento [1][2] (date=2023, value=95.5500030517578)"
+ },
+ {
+  "indicador": "ALFABETIZACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SE.ADT.LITR.ZS.json, elemento [1][5] (date=2020, value=93.8499984741211)"
+ },
+ {
+  "indicador": "ALFABETIZACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SE.ADT.LITR.ZS.json, elemento [1][10] (date=2015, value=92.4599990844727)"
+ },
+ {
+  "indicador": "ALFABETIZACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SE.ADT.LITR.ZS.json, elemento [1][13] (date=2012, value=94.4599990844727)"
+ },
+ {
+  "indicador": "ALFABETIZACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SE.ADT.LITR.ZS.json, elemento [1][14] (date=2011, value=92.2300033569336)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][1] (date=2024, value=7.53980016708374)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][2] (date=2023, value=7.89381980895996)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][3] (date=2022, value=7.57551002502441)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][4] (date=2021, value=7.96216011047363)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][5] (date=2020, value=8.43710994720459)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][6] (date=2019, value=8.09103012084961)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][7] (date=2018, value=8.01585960388184)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][8] (date=2017, value=8.09722995758057)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][9] (date=2016, value=8.15062046051025)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][10] (date=2015, value=8.1434497833252)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][11] (date=2014, value=7.47811985015869)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][12] (date=2013, value=6.80321979522705)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][13] (date=2012, value=6.62799978256226)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][14] (date=2011, value=6.45054006576538)"
+ },
+ {
+  "indicador": "GASTO_EDUC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SE.XPD.TOTL.GD.ZS.json, elemento [1][15] (date=2010, value=6.97377014160156)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][0] (date=2025, value=64768947525.3256)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][1] (date=2024, value=54881327452.9667)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][2] (date=2023, value=52340206946.4544)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][3] (date=2022, value=50959081953.6903)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][4] (date=2021, value=47877892402.3155)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][5] (date=2020, value=42313784081.042)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][6] (date=2019, value=49056643589.0014)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][7] (date=2018, value=48414038842.2576)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][8] (date=2017, value=45927439594.7902)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][9] (date=2016, value=33941126193.9219)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][10] (date=2015, value=33000198248.9146)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][11] (date=2014, value=32996188017.3661)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][12] (date=2013, value=30659338885.6729)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][13] (date=2012, value=27084497481.9103)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][14] (date=2011, value=23963164696.592)"
+ },
+ {
+  "indicador": "PIB_USD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_NY.GDP.MKTP.CD.json, elemento [1][15] (date=2010, value=19649723722.1034)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][0] (date=2025, value=-1.58237567348246)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][1] (date=2024, value=-1.12335595517212)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][2] (date=2023, value=2.51636590154891)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][3] (date=2022, value=3.74741781241461)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][4] (date=2021, value=10.0290488827886)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][5] (date=2020, value=-12.7194690092717)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][6] (date=2019, value=1.50672102666863)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][7] (date=2018, value=2.86808404814794)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][8] (date=2017, value=4.19520633364647)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][9] (date=2016, value=4.26392086992173)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][10] (date=2015, value=4.85718718508603)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][11] (date=2014, value=5.46056949136766)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][12] (date=2013, value=6.79601141268498)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][13] (date=2012, value=5.12227560125973)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][14] (date=2011, value=5.20409245282328)"
+ },
+ {
+  "indicador": "PIB_CREC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_NY.GDP.MKTP.KD.ZG.json, elemento [1][15] (date=2010, value=4.12672258996274)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][0] (date=2025, value=5147.81081955367)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][1] (date=2024, value=4421.16609889999)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][2] (date=2023, value=4274.70820547613)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][3] (date=2022, value=4219.46113742445)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][4] (date=2021, value=4010.76053686204)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][5] (date=2020, value=3580.96761778303)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][6] (date=2019, value=4203.15492855788)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][7] (date=2018, value=4206.8552936661)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][8] (date=2017, value=4048.40119739839)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][9] (date=2016, value=3035.87347732132)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][10] (date=2015, value=2996.01289811344)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][11] (date=2014, value=3041.43503162408)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][12] (date=2013, value=2870.02377000756)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][13] (date=2012, value=2575.59857098084)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][14] (date=2011, value=2315.52121930607)"
+ },
+ {
+  "indicador": "PIB_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_NY.GDP.PCAP.CD.json, elemento [1][15] (date=2010, value=1929.78373077158)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][0] (date=2025, value=19.5171208047329)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][1] (date=2024, value=5.09976568317427)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][2] (date=2023, value=2.57688800489192)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][3] (date=2022, value=1.74632872945968)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][4] (date=2021, value=0.737383721452274)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][5] (date=2020, value=0.940742153381849)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][6] (date=2019, value=1.83954504969025)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][7] (date=2018, value=2.27205987230154)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][8] (date=2017, value=2.8227580554717)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][9] (date=2016, value=3.62321431764138)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][10] (date=2015, value=4.05961041135644)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][11] (date=2014, value=5.76660074579143)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][12] (date=2013, value=5.73640023719606)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][13] (date=2012, value=4.51560291399375)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][14] (date=2011, value=9.88446419823883)"
+ },
+ {
+  "indicador": "INFLACION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_FP.CPI.TOTL.ZG.json, elemento [1][15] (date=2010, value=2.5032760584424)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][1] (date=2024, value=21.4350624296)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][2] (date=2023, value=22.4028095381649)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][3] (date=2022, value=27.7939915042015)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][4] (date=2021, value=23.5525156265644)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][5] (date=2020, value=16.8717531697786)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][6] (date=2019, value=20.0474399352249)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][7] (date=2018, value=20.3550589285544)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][8] (date=2017, value=19.5388666685088)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][9] (date=2016, value=24.4880055394464)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][10] (date=2015, value=30.8682960291245)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][11] (date=2014, value=43.2930879909317)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][12] (date=2013, value=44.0924795250944)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][13] (date=2012, value=47.1661966249317)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][14] (date=2011, value=44.0917018533308)"
+ },
+ {
+  "indicador": "EXPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_NE.EXP.GNFS.ZS.json, elemento [1][15] (date=2010, value=41.1874561416131)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][1] (date=2024, value=25.5428091852403)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][2] (date=2023, value=27.2055160212948)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][3] (date=2022, value=29.7309420747615)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][4] (date=2021, value=24.114568689334)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][5] (date=2020, value=20.64468107487)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][6] (date=2019, value=25.7735333396775)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][7] (date=2018, value=26.5711364131824)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][8] (date=2017, value=26.037245696562)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][9] (date=2016, value=31.9130289632108)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][10] (date=2015, value=37.0645491614003)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][11] (date=2014, value=41.9713815715814)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][12] (date=2013, value=37.138428001623)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][13] (date=2012, value=37.7825645435625)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][14] (date=2011, value=38.388693571021)"
+ },
+ {
+  "indicador": "IMPORT_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_NE.IMP.GNFS.ZS.json, elemento [1][15] (date=2010, value=34.3241701096745)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][0] (date=2025, value=1.92445862440849)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][1] (date=2024, value=2.31280968496205)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][2] (date=2023, value=2.76774446913979)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][3] (date=2022, value=2.86351523412907)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][4] (date=2021, value=2.96057833302062)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][5] (date=2020, value=2.66229538411819)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][6] (date=2019, value=2.72260819170539)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][7] (date=2018, value=2.86751877583009)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][8] (date=2017, value=3.06569885298805)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][9] (date=2016, value=3.67293280792535)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][10] (date=2015, value=3.60894254325224)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][11] (date=2014, value=3.56697642694151)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][12] (date=2013, value=3.91834762999265)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][13] (date=2012, value=4.10025014391943)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][14] (date=2011, value=4.35249959614118)"
+ },
+ {
+  "indicador": "REMESAS_PIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_BX.TRF.PWKR.DT.GD.ZS.json, elemento [1][15] (date=2010, value=4.88664757003882)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][0] (date=2025, value=-0.708088461963961)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][1] (date=2024, value=-1.27985132583604)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][2] (date=2023, value=-0.0624455692444374)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][3] (date=2022, value=2.26510260577012)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][4] (date=2021, value=3.32421194395374)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][5] (date=2020, value=-0.0376136227262251)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][6] (date=2019, value=-2.78472958459749)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][7] (date=2018, value=-3.56297103526121)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][8] (date=2017, value=-4.13313217775545)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][9] (date=2016, value=-5.61927215929092)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][10] (date=2015, value=-5.86726594426454)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][11] (date=2014, value=1.71604883648801)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][12] (date=2013, value=3.4377206274777)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][13] (date=2012, value=7.2736779094105)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][14] (date=2011, value=2.24179461328449)"
+ },
+ {
+  "indicador": "CTA_CORRIENTE",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_BN.CAB.XOKA.GD.ZS.json, elemento [1][15] (date=2010, value=4.44660536937585)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][0] (date=2025, value=579906699.892029)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][1] (date=2024, value=1977025889.30984)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][2] (date=2023, value=1799951502.87318)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][3] (date=2022, value=3752070996.50723)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][4] (date=2021, value=4730168839.86019)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][5] (date=2020, value=5247234668.79634)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][6] (date=2019, value=6455449941.67879)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][7] (date=2018, value=8929614182.53613)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][8] (date=2017, value=10245969449.673)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][9] (date=2016, value=10053627485.0797)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][10] (date=2015, value=13049620686.0687)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][11] (date=2014, value=15129277524.0077)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][12] (date=2013, value=14429068711.377)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][13] (date=2012, value=13924289443.0799)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][14] (date=2011, value=11994673114.8231)"
+ },
+ {
+  "indicador": "RESERVAS",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_FI.RES.TOTL.CD.json, elemento [1][15] (date=2010, value=9730683978.92494)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][1] (date=2024, value=32.5376974869568)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][2] (date=2023, value=37.1837075987323)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][3] (date=2022, value=37.2686637973882)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][4] (date=2021, value=40.697891574053)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][5] (date=2020, value=42.5818186341753)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][6] (date=2019, value=35.6998390215282)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][7] (date=2018, value=33.7006008149571)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][8] (date=2017, value=35.6879564139746)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][9] (date=2016, value=32.9957292948572)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][10] (date=2015, value=31.0456275763891)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][11] (date=2014, value=28.3850395594485)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][12] (date=2013, value=28.3177141091976)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][13] (date=2012, value=25.9950613983393)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][14] (date=2011, value=26.9046899987175)"
+ },
+ {
+  "indicador": "DEUDA_EXT_INB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_DT.DOD.DECT.GN.ZS.json, elemento [1][15] (date=2010, value=30.7903134940057)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][1] (date=2024, value=2.29073378062186)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][2] (date=2023, value=1.99475521348588)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][3] (date=2022, value=1.93607699297368)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][4] (date=2021, value=1.83202986254917)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][5] (date=2020, value=1.57121108732946)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][6] (date=2019, value=1.88492609189688)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][7] (date=2018, value=1.90865464156169)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][8] (date=2017, value=1.92014923064189)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][9] (date=2016, value=1.91061375561046)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][10] (date=2015, value=1.81142391012742)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][11] (date=2014, value=1.7940087500212)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][12] (date=2013, value=1.69450194184791)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][13] (date=2012, value=1.62055085263547)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][14] (date=2011, value=1.55521407094396)"
+ },
+ {
+  "indicador": "CO2_PC",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_EN.GHG.CO2.PC.CE.AR5.json, elemento [1][15] (date=2010, value=1.45277929592839)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][1] (date=2024, value=50.194932893704)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][2] (date=2023, value=50.4153088413201)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][3] (date=2022, value=50.6356847889363)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][4] (date=2021, value=50.8560607365524)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][5] (date=2020, value=51.2961044955229)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][6] (date=2019, value=51.5025293085941)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][7] (date=2018, value=51.7089541216653)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][8] (date=2017, value=51.9153881657897)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][9] (date=2016, value=52.1218129788609)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][10] (date=2015, value=52.3282377919321)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][11] (date=2014, value=52.4782516385119)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][12] (date=2013, value=52.6282747161451)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][13] (date=2012, value=52.778288562725)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][14] (date=2011, value=52.9283116403582)"
+ },
+ {
+  "indicador": "BOSQUES",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_AG.LND.FRST.ZS.json, elemento [1][15] (date=2010, value=53.0783254869381)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][1] (date=2024, value=96.6)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][2] (date=2023, value=99.8)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][3] (date=2022, value=99.9)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][4] (date=2021, value=98.6)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][5] (date=2020, value=97.2)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][6] (date=2019, value=95.1)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][7] (date=2018, value=92.8)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][8] (date=2017, value=91.8)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][9] (date=2016, value=91.8)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][10] (date=2015, value=91.5)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][11] (date=2014, value=90)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][12] (date=2013, value=89.5)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][13] (date=2012, value=90.4)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][14] (date=2011, value=88.3)"
+ },
+ {
+  "indicador": "ELECTRICIDAD",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_EG.ELC.ACCS.ZS.json, elemento [1][15] (date=2010, value=88)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][0] (date=2025, value=50.7692307692308)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][1] (date=2024, value=46.1538461538462)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][2] (date=2023, value=46.1538461538462)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][3] (date=2022, value=46.1538461538462)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][4] (date=2021, value=46.1538461538462)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][5] (date=2020, value=46.1538461538462)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][6] (date=2019, value=53.0769230769231)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][7] (date=2018, value=53.0769230769231)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][8] (date=2017, value=53.0769230769231)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][9] (date=2016, value=53.0769230769231)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][10] (date=2015, value=53.0769230769231)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][11] (date=2014, value=53.0769230769231)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][12] (date=2013, value=25.3846153846154)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][13] (date=2012, value=25.3846153846154)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][14] (date=2011, value=25.3846153846154)"
+ },
+ {
+  "indicador": "MUJERES_PARL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_SG.GEN.PARL.ZS.json, elemento [1][15] (date=2010, value=25.3846153846154)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][0] (date=2025, value=-1.1856313)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][1] (date=2024, value=-0.9894275)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][2] (date=2023, value=-0.9419907)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][3] (date=2022, value=-0.9825908)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][4] (date=2021, value=-0.9479358)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][5] (date=2020, value=-0.8052757)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][6] (date=2019, value=-0.8223702)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][7] (date=2018, value=-0.8318687)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][8] (date=2017, value=-0.812928)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][9] (date=2016, value=-0.7587333)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][10] (date=2015, value=-0.7539756)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][11] (date=2014, value=-0.6405986)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][12] (date=2013, value=-0.5858196)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][13] (date=2012, value=-0.6991609)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][14] (date=2011, value=-0.5771889)"
+ },
+ {
+  "indicador": "WGI_CORRUPCION",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_GOV_WGI_CC.EST.json, elemento [1][15] (date=2010, value=-0.4098764)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2025,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][0] (date=2025, value=-0.1735483)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][1] (date=2024, value=-0.2664666)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][2] (date=2023, value=-0.2576924)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][3] (date=2022, value=-0.2139889)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][4] (date=2021, value=-0.1557336)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][5] (date=2020, value=-0.1948824)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][6] (date=2019, value=-0.3070138)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][7] (date=2018, value=-0.1264404)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][8] (date=2017, value=-0.0663482)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][9] (date=2016, value=-0.0431117)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][10] (date=2015, value=0.012681)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][11] (date=2014, value=0.0696793)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][12] (date=2013, value=0.0131831)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][13] (date=2012, value=0.0148099)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][14] (date=2011, value=0.0530609)"
+ },
+ {
+  "indicador": "WGI_VOZ",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/wb/data_GOV_WGI_VA.EST.json, elemento [1][15] (date=2010, value=0.1636856)"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[478] (año 2010, value='19.0634', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[479] (año 2011, value='20.4872', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[480] (año 2012, value='20.9654', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[481] (año 2013, value='21.8519', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[482] (año 2014, value='22.3658', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[483] (año 2015, value='23.2554', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[484] (año 2016, value='21.6022', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[485] (año 2017, value='19.7375', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[486] (año 2018, value='18.9536', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[487] (año 2019, value='18.5011', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[488] (año 2020, value='15.6417', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[489] (año 2021, value='16.6126', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "ING_TRIB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/cepal/data_821_BOL.json, body.data[490] (año 2022, value='17.9802', ['Gobierno general', 'Total ingresos tributarios'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1337] (año 2010, value='-0.0853', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1338] (año 2011, value='-0.9924', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1339] (año 2012, value='1.5855', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1340] (año 2013, value='1.1701', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1341] (año 2014, value='-2.1115', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1342] (año 2015, value='-3.7248', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1343] (año 2016, value='-2.7576', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1344] (año 2017, value='-4.1064', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1345] (año 2018, value='-4.9699', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1346] (año 2019, value='-5.7614', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1347] (año 2020, value='-11.3116', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1348] (año 2021, value='-7.1378', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1349] (año 2022, value='-5.0352', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1350] (año 2023, value='-8.3543', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "RES_FISCAL",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2024,
+  "origen": "raw/cepal/data_1246_BOL.json, body.data[1351] (año 2024, value='-9.5299', ['Gobierno general', 'Resultado global'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2010,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[208] (año 2010, value='37.9', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2011,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[219] (año 2011, value='33.7', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2012,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[228] (año 2012, value='31.3', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2013,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[231] (año 2013, value='29.8', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2014,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[232] (año 2014, value='30.4', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2015,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[251] (año 2015, value='31.2', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2016,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[252] (año 2016, value='34.8', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2017,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[266] (año 2017, value='36.7', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2018,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[272] (año 2018, value='36.8', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2019,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[281] (año 2019, value='43', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2020,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[282] (año 2020, value='61.1', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2021,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[293] (año 2021, value='65.6', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2022,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[294] (año 2022, value='65.6', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ },
+ {
+  "indicador": "DEUDA_PUB",
+  "tipo": "Nacional",
+  "desagregacion": "Bolivia",
+  "anio": 2023,
+  "origen": "raw/cepal/data_1240_BOL.json, body.data[302] (año 2023, value='71.5', ['Sector público no financiero', 'Total deuda pública (clasificación por residencia)'])"
+ }
+]

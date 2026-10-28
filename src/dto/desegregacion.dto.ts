@@ -1,26 +1,16 @@
-import { IsNotEmpty, IsString, IsNumber, IsOptional, IsInt, Min } from 'class-validator';
+import { IsNotEmpty, IsString, IsNumber, IsOptional } from 'class-validator';
 import { Type } from 'class-transformer';
 
 export class CreateTipoDesegregacionDto {
   @IsString()
   @IsNotEmpty()
   tipoDesg: string;
-
-  @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number = 1;
 }
 
 export class UpdateTipoDesegregacionDto {
   @IsOptional()
   @IsString()
   tipoDesg?: string;
-
-  @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number;
 }
 
 export class CreateDesegregacionDto {
@@ -32,11 +22,6 @@ export class CreateDesegregacionDto {
   @IsString()
   @IsNotEmpty()
   desagregacion: string;
-
-  @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number = 1;
 }
 
 export class UpdateDesegregacionDto {
@@ -48,9 +33,4 @@ export class UpdateDesegregacionDto {
   @IsOptional()
   @IsString()
   desagregacion?: string;
-
-  @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number;
 }

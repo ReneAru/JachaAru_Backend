@@ -4,6 +4,12 @@ import { ConsultaCompleja } from './consulta-compleja.entity';
 import { ConsultaFiltro } from './consulta-filtro.entity';
 import { ConsultaRapida } from './consulta-rapida.entity';
 
+export enum Rol {
+  USUARIO = 'usuario',
+  INVESTIGADOR = 'investigador',
+  ADMIN = 'admin',
+}
+
 @Entity('usuario')
 export class Usuario extends BaseEntity {
   @Column({ type: 'varchar', length: 50 })
@@ -12,11 +18,14 @@ export class Usuario extends BaseEntity {
   @Column({ type: 'varchar', length: 50 })
   apellidos: string;
 
-  @Column({ type: 'varchar', length: 50, unique: true })
+  @Column({ type: 'varchar', length: 100, unique: true })
   mail: string;
 
-  @Column({ type: 'varchar', length: 500 })
+  @Column({ type: 'varchar', length: 500, select: false })
   pass: string;
+
+  @Column({ type: 'enum', enum: Rol, default: Rol.USUARIO })
+  rol: Rol;
 
   @Column({ name: 'google_id', type: 'varchar', length: 100, nullable: true })
   googleId: string;

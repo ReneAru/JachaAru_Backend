@@ -1,53 +1,102 @@
-import { Controller, Get, Post, Put, Delete, Body, Param, Query, UseGuards, ValidationPipe, Request } from '@nestjs/common';
+import {
+  Controller,
+  Get,
+  Post,
+  Put,
+  Delete,
+  Body,
+  Param,
+  Query,
+  ParseIntPipe,
+  ParseEnumPipe,
+  HttpCode,
+  HttpStatus,
+} from '@nestjs/common';
+import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
 import { ConsultaComplejaService } from './consulta-compleja.service';
-import { JwtAuthGuard } from '../../guards/jwt-auth.guard';
-import { CreateConsultaComplejaDto, UpdateConsultaComplejaDto } from '../../dto/consulta.dto';
+import {
+  CreateConsultaComplejaDto,
+  UpdateConsultaDto,
+  CreateRespuestaDto,
+} from '../../dto/consulta.dto';
 import { ConsultaCompleja } from '../../entities/consulta-compleja.entity';
+import { RespuestaConsultaCompleja } from '../../entities/respuesta-consulta-compleja.entity';
+import { EstadoConsulta } from '../../entities/consulta-estado';
+import { CurrentUser, Roles } from '../../common/auth.decorators';
+import type { AuthUser } from '../../common/auth.decorators';
+import { Rol } from '../../entities/usuario.entity';
 
+@ApiTags('consultations')
+@ApiBearerAuth('JWT-auth')
 @Controller('consultations/complejas')
-@UseGuards(JwtAuthGuard)
 export class ConsultaComplejaController {
-  constructor(private consultaComplejaService: ConsultaComplejaService) {}
+  constructor(private service: ConsultaComplejaService) {}
 
+  /** Usuario: sus consultas. Investigador: las asignadas. Administrador: todas. */
   @Get()
-  async findAll(@Request() req, @Query('userId') userId?: number, @Query('investigadorId') investigadorId?: number): Promise<ConsultaCompleja[]> {
-    if (investigadorId) {
-      return this.consultaComplejaService.findByInvestigador(investigadorId);
-    }
-    
-    if (userId) {
-      return this.consultaComplejaService.findByUser(userId);
-    }
-    
-    // If no filters specified, return user's own consultations
-    return this.consultaComplejaService.findByUser(req.user.userId);
-  }
-
-  @Get('all')
-  async findAllAdmin(): Promise<ConsultaCompleja[]> {
-    return this.consultaComplejaService.findAll();
+  findAll(
+    @CurrentUser() user: AuthUser,
+    @Query('estado', new ParseEnumPipe(EstadoConsulta, { optional: true }))
+    estado?: EstadoConsulta,
+  ): Promise<ConsultaCompleja[]> {
+    return this.service.findAllFor(user, estado);
   }
 
   @Get(':id')
-  async findOne(@Param('id') id: number): Promise<ConsultaCompleja> {
-    return this.consultaComplejaService.findOne(id);
+  findOne(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ): Promise<ConsultaCompleja> {
+    return this.service.findOneFor(id, user);
   }
 
   @Post()
-  async create(@Body(ValidationPipe) createConsultaComplejaDto: CreateConsultaComplejaDto): Promise<ConsultaCompleja> {
-    return this.consultaComplejaService.create(createConsultaComplejaDto);
+  create(
+    @Body() dto: CreateConsultaComplejaDto,
+    @CurrentUser() user: AuthUser,
+  ): Promise<ConsultaCompleja> {
+    return this.service.create(dto, user);
   }
 
   @Put(':id')
-  async update(
-    @Param('id') id: number, 
-    @Body(ValidationPipe) updateConsultaComplejaDto: UpdateConsultaComplejaDto
+  update(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateConsultaDto,
+    @CurrentUser() user: AuthUser,
   ): Promise<ConsultaCompleja> {
-    return this.consultaComplejaService.update(id, updateConsultaComplejaDto);
+    return this.service.update(id, dto, user);
   }
 
+  @Post(':id/cancelar')
+  @HttpCode(HttpStatus.OK)
+  cancel(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ): Promise<ConsultaCompleja> {
+    return this.service.cancel(id, user);
+  }
+
+  @Get(':id/respuestas')
+  findRespuestas(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ): Promise<RespuestaConsultaCompleja[]> {
+    return this.service.findRespuestas(id, user);
+  }
+
+  @Post(':id/respuestas')
+  addRespuesta(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: CreateRespuestaDto,
+    @CurrentUser() user: AuthUser,
+  ): Promise<RespuestaConsultaCompleja> {
+    return this.service.addRespuesta(id, dto, user);
+  }
+
+  @Roles(Rol.ADMIN)
   @Delete(':id')
-  async remove(@Param('id') id: number): Promise<void> {
-    return this.consultaComplejaService.remove(id);
+  @HttpCode(HttpStatus.NO_CONTENT)
+  remove(@Param('id', ParseIntPipe) id: number): Promise<void> {
+    return this.service.remove(id);
   }
 }

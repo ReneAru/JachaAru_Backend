@@ -13,6 +13,9 @@ export class RespuestaConsultaFiltro extends BaseEntity {
   @Column({ type: 'varchar', length: 500, nullable: true })
   documento: string;
 
+  @Column({ type: 'text', nullable: true })
+  detalle: string;
+
   @ManyToOne(
     () => ConsultaFiltro,
     (consultaFiltro) => consultaFiltro.respuestas,

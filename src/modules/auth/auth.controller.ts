@@ -1,9 +1,11 @@
-import { Controller, Post, Body, ValidationPipe, HttpCode, HttpStatus } from '@nestjs/common';
+import { Controller, Post, Body, HttpCode, HttpStatus } from '@nestjs/common';
 import { ApiTags, ApiOperation, ApiResponse, ApiBody } from '@nestjs/swagger';
 import { AuthService } from './auth.service';
+import { Public } from '../../common/auth.decorators';
 import { LoginDto, RegisterDto, AuthResponseDto } from '../../dto/auth.dto';
 
 @ApiTags('auth')
+@Public()
 @Controller('auth')
 export class AuthController {
   constructor(private authService: AuthService) {}
@@ -17,10 +19,10 @@ export class AuthController {
     type: AuthResponseDto,
   })
   @ApiResponse({
-    status: 400,
-    description: 'Bad request - validation failed or email already exists',
+    status: 409,
+    description: 'El correo ya está registrado',
   })
-  async register(@Body(ValidationPipe) registerDto: RegisterDto): Promise<AuthResponseDto> {
+  async register(@Body() registerDto: RegisterDto): Promise<AuthResponseDto> {
     return this.authService.register(registerDto);
   }
 
@@ -37,7 +39,7 @@ export class AuthController {
     status: 401,
     description: 'Unauthorized - invalid credentials',
   })
-  async login(@Body(ValidationPipe) loginDto: LoginDto): Promise<AuthResponseDto> {
+  async login(@Body() loginDto: LoginDto): Promise<AuthResponseDto> {
     return this.authService.login(loginDto);
   }
 }

@@ -1,26 +1,13 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { JwtModule } from '@nestjs/jwt';
-import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TemasController } from './temas.controller';
 import { TemasService } from './temas.service';
 import { Tema } from '../../entities/tema.entity';
-import { JwtAuthGuard } from '../../guards/jwt-auth.guard';
 
 @Module({
-  imports: [
-    TypeOrmModule.forFeature([Tema]),
-    JwtModule.registerAsync({
-      imports: [ConfigModule],
-      useFactory: async (configService: ConfigService) => ({
-        secret: configService.get<string>('JWT_SECRET', 'jacha-aru-secret'),
-        signOptions: { expiresIn: '24h' },
-      }),
-      inject: [ConfigService],
-    }),
-  ],
+  imports: [TypeOrmModule.forFeature([Tema])],
   controllers: [TemasController],
-  providers: [TemasService, JwtAuthGuard],
+  providers: [TemasService],
   exports: [TemasService],
 })
 export class TemasModule {}

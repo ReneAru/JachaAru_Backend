@@ -1,8 +1,16 @@
-import { Injectable, NotFoundException, BadRequestException, Logger } from '@nestjs/common';
+import {
+  Injectable,
+  NotFoundException,
+  BadRequestException,
+  Logger,
+} from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { Indicador } from '../../entities/indicador.entity';
-import { CreateIndicadorDto, UpdateIndicadorDto } from '../../dto/indicador.dto';
+import {
+  CreateIndicadorDto,
+  UpdateIndicadorDto,
+} from '../../dto/indicador.dto';
 
 @Injectable()
 export class IndicadoresService {
@@ -16,7 +24,11 @@ export class IndicadoresService {
   async findAll(): Promise<Indicador[]> {
     this.logger.debug('Fetching all indicators');
     return await this.indicadorRepository.find({
-      relations: ['indicadorTemas', 'indicadorTemas.tema', 'indicadorTemas.tema.categoria'],
+      relations: [
+        'indicadorTemas',
+        'indicadorTemas.tema',
+        'indicadorTemas.tema.categoria',
+      ],
       order: { indicador: 'ASC' },
     });
   }
@@ -25,7 +37,12 @@ export class IndicadoresService {
     this.logger.debug(`Fetching indicator with ID: ${id}`);
     const indicador = await this.indicadorRepository.findOne({
       where: { id },
-      relations: ['indicadorTemas', 'indicadorTemas.tema', 'indicadorTemas.tema.categoria', 'tipoDesegregacionIndicadores'],
+      relations: [
+        'indicadorTemas',
+        'indicadorTemas.tema',
+        'indicadorTemas.tema.categoria',
+        'tipoDesegregacionIndicadores',
+      ],
     });
 
     if (!indicador) {
@@ -47,62 +64,80 @@ export class IndicadoresService {
   }
 
   async create(createIndicadorDto: CreateIndicadorDto): Promise<Indicador> {
-    this.logger.debug(`Creating new indicator: ${createIndicadorDto.indicador}`);
-    
+    this.logger.debug(
+      `Creating new indicator: ${createIndicadorDto.indicador}`,
+    );
+
     const indicador = this.indicadorRepository.create(createIndicadorDto);
     const savedIndicador = await this.indicadorRepository.save(indicador);
-    
-    this.logger.log(`Indicator created successfully: ${savedIndicador.indicador} (ID: ${savedIndicador.id})`);
+
+    this.logger.log(
+      `Indicator created successfully: ${savedIndicador.indicador} (ID: ${savedIndicador.id})`,
+    );
     return this.findOne(savedIndicador.id); // Return with relations
   }
 
-  async update(id: number, updateIndicadorDto: UpdateIndicadorDto): Promise<Indicador> {
+  async update(
+    id: number,
+    updateIndicadorDto: UpdateIndicadorDto,
+  ): Promise<Indicador> {
     this.logger.debug(`Updating indicator ID: ${id}`);
-    
-    const indicador = await this.findOne(id);
-    
-    Object.assign(indicador, updateIndicadorDto);
-    const updatedIndicador = await this.indicadorRepository.save(indicador);
-    
-    this.logger.log(`Indicator updated successfully: ${updatedIndicador.indicador} (ID: ${updatedIndicador.id})`);
+
+    await this.findOne(id);
+
+    await this.indicadorRepository.update(id, updateIndicadorDto);
+    const updatedIndicador = await this.findOne(id);
+
+    this.logger.log(
+      `Indicator updated successfully: ${updatedIndicador.indicador} (ID: ${updatedIndicador.id})`,
+    );
     return this.findOne(updatedIndicador.id); // Return with relations
   }
 
   async remove(id: number): Promise<void> {
     this.logger.debug(`Soft deleting indicator ID: ${id}`);
-    
+
     // First check if indicator exists and get related data
     const indicador = await this.indicadorRepository.findOne({
       where: { id },
       relations: ['indicadorTemas', 'filtros', 'tipoDesegregacionIndicadores'],
     });
-    
+
     if (!indicador) {
       this.logger.warn(`Indicator not found for deletion with ID: ${id}`);
       throw new NotFoundException(`Indicator with ID ${id} not found`);
     }
-    
+
     // Check if indicator has related data that would prevent deletion
     if (indicador.filtros && indicador.filtros.length > 0) {
-      this.logger.warn(`Cannot delete indicator ID ${id}: has ${indicador.filtros.length} related filters`);
-      throw new BadRequestException(`Cannot delete indicator: it has ${indicador.filtros.length} related filters. Delete filters first.`);
+      this.logger.warn(
+        `Cannot delete indicator ID ${id}: has ${indicador.filtros.length} related filters`,
+      );
+      throw new BadRequestException(
+        `Cannot delete indicator: it has ${indicador.filtros.length} related filters. Delete filters first.`,
+      );
     }
-    
+
     try {
       const result = await this.indicadorRepository.softDelete(id);
-      
+
       if (result.affected === 0) {
         throw new NotFoundException(`Indicator with ID ${id} not found`);
       }
-      
+
       this.logger.log(`Indicator soft deleted successfully with ID: ${id}`);
     } catch (error) {
-      this.logger.error(`Error deleting indicator ID ${id}: ${error.message}`);
-      
-      if (error.code === '23503') { // Foreign key violation
-        throw new BadRequestException(`Cannot delete indicator: it has related data. Please remove related items first.`);
+      this.logger.error(
+        `Error deleting indicator ID ${id}: ${(error as Error).message}`,
+      );
+
+      if ((error as { code?: string }).code === '23503') {
+        // Foreign key violation
+        throw new BadRequestException(
+          `Cannot delete indicator: it has related data. Please remove related items first.`,
+        );
       }
-      
+
       throw error;
     }
   }

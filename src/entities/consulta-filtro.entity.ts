@@ -1,5 +1,6 @@
 import { Entity, Column, ManyToOne, JoinColumn, OneToMany } from 'typeorm';
 import { BaseEntity } from './base.entity';
+import { EstadoConsulta } from './consulta-estado';
 import { Usuario } from './usuario.entity';
 import { Investigador } from './investigador.entity';
 import { Filtro } from './filtro.entity';
@@ -13,8 +14,15 @@ export class ConsultaFiltro extends BaseEntity {
   @Column({ name: 'filtro_id' })
   filtroId: number;
 
-  @Column({ name: 'investigador_id' })
-  investigadorId: number;
+  @Column({ name: 'investigador_id', type: 'int', nullable: true })
+  investigadorId: number | null;
+
+  @Column({
+    type: 'enum',
+    enum: EstadoConsulta,
+    default: EstadoConsulta.PENDIENTE,
+  })
+  estado: EstadoConsulta;
 
   @Column({ name: 'start_date', type: 'date' })
   startDate: Date;

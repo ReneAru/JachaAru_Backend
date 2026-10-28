@@ -1,48 +1,45 @@
-import { IsEmail, IsString, IsOptional, MinLength } from 'class-validator';
-
-export class CreateUserDto {
-  @IsString()
-  nombres: string;
-
-  @IsString()
-  apellidos: string;
-
-  @IsEmail()
-  mail: string;
-
-  @IsString()
-  @MinLength(6)
-  pass: string;
-
-  @IsOptional()
-  @IsString()
-  googleId?: string;
-
-  @IsOptional()
-  @IsString()
-  telegramId?: string;
-}
+import {
+  IsEmail,
+  IsEnum,
+  IsString,
+  IsOptional,
+  MinLength,
+  MaxLength,
+} from 'class-validator';
+import { Rol } from '../entities/usuario.entity';
 
 export class UpdateUserDto {
   @IsOptional()
   @IsString()
+  @MinLength(2)
+  @MaxLength(50)
   nombres?: string;
 
   @IsOptional()
   @IsString()
+  @MinLength(2)
+  @MaxLength(50)
   apellidos?: string;
 
   @IsOptional()
   @IsEmail()
   mail?: string;
+}
 
+/** Solo el administrador puede cambiar el rol. */
+export class AdminUpdateUserDto extends UpdateUserDto {
   @IsOptional()
-  @IsString()
-  googleId?: string;
+  @IsEnum(Rol)
+  rol?: Rol;
+}
 
-  @IsOptional()
+export class ChangePasswordDto {
   @IsString()
-  telegramId?: string;
+  actual: string;
+
+  @IsString()
+  @MinLength(8)
+  nueva: string;
 }
 
 export class UserResponseDto {
@@ -50,6 +47,8 @@ export class UserResponseDto {
   nombres: string;
   apellidos: string;
   mail: string;
+  rol: Rol;
+  telegramId?: string;
   createdAt: Date;
   updatedAt: Date;
 }

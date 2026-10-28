@@ -1,97 +1,92 @@
-import { Injectable, NotFoundException, Logger } from '@nestjs/common';
+import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { ConsultaFiltro } from '../../entities/consulta-filtro.entity';
-import { CreateConsultaFiltroDto, UpdateConsultaFiltroDto } from '../../dto/consulta.dto';
+import { RespuestaConsultaFiltro } from '../../entities/respuesta-consulta-filtro.entity';
+import { Filtro } from '../../entities/filtro.entity';
+import { Investigador } from '../../entities/investigador.entity';
+import { CreateConsultaFiltroDto } from '../../dto/consulta.dto';
+import { AuthUser } from '../../common/auth.decorators';
+import { ConsultaBaseService } from './consulta-base.service';
+import { AsignacionService } from './asignacion.service';
+import { NotificacionesService } from '../notificaciones/notificaciones.service';
+import { FILTRO_RELATIONS } from './consulta-rapida.service';
 
+/** Consulta con filtro: un investigador del área procesa el dato y responde. */
 @Injectable()
-export class ConsultaFiltroService {
-  private readonly logger = new Logger(ConsultaFiltroService.name);
+export class ConsultaFiltroService extends ConsultaBaseService<
+  ConsultaFiltro,
+  RespuestaConsultaFiltro
+> {
+  protected readonly label = 'Consulta con filtro';
+  protected readonly tipo = 'filtros' as const;
+  protected readonly relations = [
+    ...FILTRO_RELATIONS,
+    'usuario',
+    'investigador',
+  ];
+  protected readonly respuestaFk = 'consultaFiltroId';
+  protected readonly conInvestigador = true;
 
   constructor(
-    @InjectRepository(ConsultaFiltro)
-    private consultaFiltroRepository: Repository<ConsultaFiltro>,
-  ) {}
-
-  async findAll(): Promise<ConsultaFiltro[]> {
-    this.logger.debug('Fetching all filter consultations');
-    return await this.consultaFiltroRepository.find({
-      relations: ['usuario', 'filtro', 'investigador'],
-      order: { startDate: 'DESC' },
-    });
+    @InjectRepository(ConsultaFiltro) repo: Repository<ConsultaFiltro>,
+    @InjectRepository(RespuestaConsultaFiltro)
+    respuestaRepo: Repository<RespuestaConsultaFiltro>,
+    @InjectRepository(Filtro) private filtroRepo: Repository<Filtro>,
+    @InjectRepository(Investigador)
+    private investigadorRepo: Repository<Investigador>,
+    private asignacion: AsignacionService,
+    notificaciones: NotificacionesService,
+  ) {
+    super(repo, respuestaRepo, notificaciones);
   }
 
-  async findByUser(usuarioId: number): Promise<ConsultaFiltro[]> {
-    this.logger.debug(`Fetching filter consultations for user ID: ${usuarioId}`);
-    return await this.consultaFiltroRepository.find({
-      where: { usuarioId },
-      relations: ['usuario', 'filtro', 'investigador'],
-      order: { startDate: 'DESC' },
+  async create(
+    dto: CreateConsultaFiltroDto,
+    user: AuthUser,
+  ): Promise<ConsultaFiltro> {
+    const filtro = await this.filtroRepo.findOne({
+      where: { id: dto.filtroId },
+      select: ['id', 'categoriaId'],
     });
-  }
-
-  async findByInvestigador(investigadorId: number): Promise<ConsultaFiltro[]> {
-    this.logger.debug(`Fetching filter consultations for investigator ID: ${investigadorId}`);
-    return await this.consultaFiltroRepository.find({
-      where: { investigadorId },
-      relations: ['usuario', 'filtro', 'investigador'],
-      order: { startDate: 'DESC' },
-    });
-  }
-
-  async findOne(id: number): Promise<ConsultaFiltro> {
-    this.logger.debug(`Fetching filter consultation with ID: ${id}`);
-    const consulta = await this.consultaFiltroRepository.findOne({
-      where: { id },
-      relations: ['usuario', 'filtro', 'investigador', 'respuestas'],
-    });
-
-    if (!consulta) {
-      this.logger.warn(`Filter consultation not found with ID: ${id}`);
-      throw new NotFoundException(`Filter consultation with ID ${id} not found`);
+    if (!filtro) {
+      throw new NotFoundException(`Filtro ${dto.filtroId} no encontrado`);
     }
-
-    return consulta;
-  }
-
-  async create(createConsultaFiltroDto: CreateConsultaFiltroDto): Promise<ConsultaFiltro> {
-    this.logger.debug(`Creating new filter consultation for user ID: ${createConsultaFiltroDto.usuarioId}`);
-    
-    const consulta = this.consultaFiltroRepository.create(createConsultaFiltroDto);
-    const savedConsulta = await this.consultaFiltroRepository.save(consulta);
-    
-    this.logger.log(`Filter consultation created successfully (ID: ${savedConsulta.id})`);
-    return this.findOne(savedConsulta.id);
-  }
-
-  async update(id: number, updateConsultaFiltroDto: UpdateConsultaFiltroDto): Promise<ConsultaFiltro> {
-    this.logger.debug(`Updating filter consultation ID: ${id}`);
-    
-    const consulta = await this.findOne(id);
-    
-    Object.assign(consulta, updateConsultaFiltroDto);
-    const updatedConsulta = await this.consultaFiltroRepository.save(consulta);
-    
-    this.logger.log(`Filter consultation updated successfully (ID: ${updatedConsulta.id})`);
-    return this.findOne(updatedConsulta.id);
-  }
-
-  async remove(id: number): Promise<void> {
-    this.logger.debug(`Soft deleting filter consultation ID: ${id}`);
-    
-    const consulta = await this.findOne(id);
-    
-    try {
-      const result = await this.consultaFiltroRepository.softDelete(id);
-      
-      if (result.affected === 0) {
-        throw new NotFoundException(`Filter consultation with ID ${id} not found`);
-      }
-      
-      this.logger.log(`Filter consultation soft deleted successfully with ID: ${id}`);
-    } catch (error) {
-      this.logger.error(`Error deleting filter consultation ID ${id}: ${error.message}`);
-      throw error;
+    if (
+      dto.investigadorId &&
+      !(await this.investigadorRepo.exists({
+        where: { id: dto.investigadorId },
+      }))
+    ) {
+      throw new NotFoundException(
+        `Investigador ${dto.investigadorId} no encontrado`,
+      );
     }
+    const investigadorId =
+      dto.investigadorId ??
+      (await this.asignacion.investigadorParaCategoria(filtro.categoriaId));
+
+    const consulta = await this.repo.save(
+      this.repo.create({
+        usuarioId: user.id,
+        filtroId: filtro.id,
+        investigadorId,
+        startDate: new Date().toISOString().slice(0, 10) as unknown as Date,
+        endDate: (dto.endDate ?? null) as unknown as Date,
+      }),
+    );
+    const creada = await this.findOneFor(consulta.id, user);
+    this.notificaciones.consultaAsignada(
+      this.tipo,
+      creada.id,
+      investigadorId,
+      this.resumen(creada),
+    );
+    return creada;
+  }
+
+  private resumen(c: ConsultaFiltro): string {
+    const f = c.filtro;
+    return `${f.indicador.indicador} — ${f.desegregacion.desagregacion}, ${f.year.year} (${f.fuente.fuente}). Solicitante: ${c.usuario.nombres} ${c.usuario.apellidos}.`;
   }
 }

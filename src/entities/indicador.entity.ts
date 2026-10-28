@@ -6,28 +6,27 @@ import { Filtro } from './filtro.entity';
 
 @Entity('indicador')
 export class Indicador extends BaseEntity {
-  @Column({ type: 'varchar', length: 50 })
+  @Column({ type: 'varchar', length: 150 })
   indicador: string;
 
-  @OneToMany(() => IndicadorTema, (indicadorTema) => indicadorTema.indicador, {
-    cascade: true,
-    onDelete: 'CASCADE',
-  })
+  @Column({ type: 'varchar', length: 30, nullable: true, unique: true })
+  codigo: string;
+
+  @Column({ type: 'varchar', length: 50, nullable: true })
+  unidad: string;
+
+  @Column({ type: 'text', nullable: true })
+  descripcion: string;
+
+  @OneToMany(() => IndicadorTema, (indicadorTema) => indicadorTema.indicador)
   indicadorTemas: IndicadorTema[];
 
   @OneToMany(
     () => TipoDesegregacionIndicador,
     (tipoDesIndicador) => tipoDesIndicador.indicador,
-    {
-      cascade: true,
-      onDelete: 'CASCADE',
-    }
   )
   tipoDesegregacionIndicadores: TipoDesegregacionIndicador[];
 
-  @OneToMany(() => Filtro, (filtro) => filtro.indicador, {
-    cascade: true,
-    onDelete: 'CASCADE',
-  })
+  @OneToMany(() => Filtro, (filtro) => filtro.indicador)
   filtros: Filtro[];
 }

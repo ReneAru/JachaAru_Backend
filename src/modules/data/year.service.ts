@@ -25,7 +25,12 @@ export class YearService {
     this.logger.debug(`Fetching year with ID: ${id}`);
     const year = await this.yearRepository.findOne({
       where: { id },
-      relations: ['fuenteYears', 'fuenteYears.fuente', 'filtros', 'yearDesegregaciones'],
+      relations: [
+        'fuenteYears',
+        'fuenteYears.fuente',
+        'filtros',
+        'yearDesegregaciones',
+      ],
     });
 
     if (!year) {
@@ -38,41 +43,47 @@ export class YearService {
 
   async create(createYearDto: CreateYearDto): Promise<Year> {
     this.logger.debug(`Creating new year: ${createYearDto.year}`);
-    
+
     const year = this.yearRepository.create(createYearDto);
     const savedYear = await this.yearRepository.save(year);
-    
-    this.logger.log(`Year created successfully: ${savedYear.year} (ID: ${savedYear.id})`);
+
+    this.logger.log(
+      `Year created successfully: ${savedYear.year} (ID: ${savedYear.id})`,
+    );
     return this.findOne(savedYear.id);
   }
 
   async update(id: number, updateYearDto: UpdateYearDto): Promise<Year> {
     this.logger.debug(`Updating year ID: ${id}`);
-    
-    const year = await this.findOne(id);
-    
-    Object.assign(year, updateYearDto);
-    const updatedYear = await this.yearRepository.save(year);
-    
-    this.logger.log(`Year updated successfully: ${updatedYear.year} (ID: ${updatedYear.id})`);
+
+    await this.findOne(id);
+
+    await this.yearRepository.update(id, updateYearDto);
+    const updatedYear = await this.findOne(id);
+
+    this.logger.log(
+      `Year updated successfully: ${updatedYear.year} (ID: ${updatedYear.id})`,
+    );
     return this.findOne(updatedYear.id);
   }
 
   async remove(id: number): Promise<void> {
     this.logger.debug(`Soft deleting year ID: ${id}`);
-    
-    const year = await this.findOne(id);
-    
+
+    await this.findOne(id);
+
     try {
       const result = await this.yearRepository.softDelete(id);
-      
+
       if (result.affected === 0) {
         throw new NotFoundException(`Year with ID ${id} not found`);
       }
-      
+
       this.logger.log(`Year soft deleted successfully with ID: ${id}`);
     } catch (error) {
-      this.logger.error(`Error deleting year ID ${id}: ${error.message}`);
+      this.logger.error(
+        `Error deleting year ID ${id}: ${(error as Error).message}`,
+      );
       throw error;
     }
   }

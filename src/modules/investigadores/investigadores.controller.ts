@@ -1,44 +1,90 @@
-import { Controller, Get, Post, Put, Delete, Body, Param, UseGuards, ValidationPipe } from '@nestjs/common';
-import { InvestigadoresService } from './investigadores.service';
-import { JwtAuthGuard } from '../../guards/jwt-auth.guard';
-import { CreateInvestigadorDto, UpdateInvestigadorDto } from '../../dto/investigador.dto';
+import {
+  Controller,
+  Get,
+  Post,
+  Put,
+  Delete,
+  Body,
+  Param,
+  ParseIntPipe,
+  HttpCode,
+  HttpStatus,
+  ForbiddenException,
+} from '@nestjs/common';
+import { ApiTags } from '@nestjs/swagger';
+import {
+  InvestigadoresService,
+  InvestigadorPublico,
+} from './investigadores.service';
+import {
+  CreateInvestigadorDto,
+  UpdateInvestigadorDto,
+} from '../../dto/investigador.dto';
 import { Investigador } from '../../entities/investigador.entity';
+import { CurrentUser, Public, Roles } from '../../common/auth.decorators';
+import type { AuthUser } from '../../common/auth.decorators';
+import { Rol } from '../../entities/usuario.entity';
 
+@ApiTags('investigadores')
 @Controller('investigadores')
-@UseGuards(JwtAuthGuard)
 export class InvestigadoresController {
   constructor(private investigadoresService: InvestigadoresService) {}
 
+  /** Perfiles públicos: quién está detrás de cada investigación. */
+  @Public()
   @Get()
-  async findAll(): Promise<Investigador[]> {
-    return this.investigadoresService.findAll();
+  findAll(): Promise<InvestigadorPublico[]> {
+    return this.investigadoresService.findAllPublic();
   }
 
+  /** Consultas asignadas al investigador que inició sesión. */
+  @Roles(Rol.INVESTIGADOR)
+  @Get('me/consultas')
+  myConsultas(@CurrentUser() user: AuthUser) {
+    if (!user.investigadorId)
+      throw new ForbiddenException(
+        'La cuenta no está vinculada a un investigador',
+      );
+    return this.investigadoresService.findConsultas(user.investigadorId);
+  }
+
+  @Public()
   @Get(':id')
-  async findOne(@Param('id') id: number): Promise<Investigador> {
+  findOne(@Param('id', ParseIntPipe) id: number): Promise<InvestigadorPublico> {
+    return this.investigadoresService.findOnePublic(id);
+  }
+
+  @Roles(Rol.ADMIN)
+  @Get(':id/detalle')
+  findDetalle(@Param('id', ParseIntPipe) id: number): Promise<Investigador> {
     return this.investigadoresService.findOne(id);
   }
 
+  @Roles(Rol.ADMIN)
   @Get(':id/consultas')
-  async findConsultas(@Param('id') id: number) {
+  findConsultas(@Param('id', ParseIntPipe) id: number) {
     return this.investigadoresService.findConsultas(id);
   }
 
+  @Roles(Rol.ADMIN)
   @Post()
-  async create(@Body(ValidationPipe) createInvestigadorDto: CreateInvestigadorDto): Promise<Investigador> {
-    return this.investigadoresService.create(createInvestigadorDto);
+  create(@Body() dto: CreateInvestigadorDto): Promise<Investigador> {
+    return this.investigadoresService.create(dto);
   }
 
+  @Roles(Rol.ADMIN)
   @Put(':id')
-  async update(
-    @Param('id') id: number, 
-    @Body(ValidationPipe) updateInvestigadorDto: UpdateInvestigadorDto
+  update(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateInvestigadorDto,
   ): Promise<Investigador> {
-    return this.investigadoresService.update(id, updateInvestigadorDto);
+    return this.investigadoresService.update(id, dto);
   }
 
+  @Roles(Rol.ADMIN)
   @Delete(':id')
-  async remove(@Param('id') id: number): Promise<void> {
+  @HttpCode(HttpStatus.NO_CONTENT)
+  remove(@Param('id', ParseIntPipe) id: number): Promise<void> {
     return this.investigadoresService.remove(id);
   }
 }

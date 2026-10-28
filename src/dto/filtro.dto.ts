@@ -1,4 +1,4 @@
-import { IsNotEmpty, IsNumber, IsOptional, IsInt, Min } from 'class-validator';
+import { IsNotEmpty, IsNumber, IsOptional } from 'class-validator';
 import { Type } from 'class-transformer';
 
 export class CreateFiltroDto {
@@ -36,11 +36,10 @@ export class CreateFiltroDto {
   @IsNotEmpty()
   @Type(() => Number)
   fichaMetodologicaId: number;
-
   @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number = 1;
+  @Type(() => Number)
+  @IsNumber()
+  valor?: number;
 }
 
 export class UpdateFiltroDto {
@@ -78,9 +77,8 @@ export class UpdateFiltroDto {
   @IsNumber()
   @Type(() => Number)
   fichaMetodologicaId?: number;
-
   @IsOptional()
-  @IsInt()
-  @Min(0)
-  state?: number;
+  @Type(() => Number)
+  @IsNumber()
+  valor?: number;
 }

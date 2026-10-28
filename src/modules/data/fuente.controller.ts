@@ -1,39 +1,53 @@
-import { Controller, Get, Post, Put, Delete, Body, Param, UseGuards, ValidationPipe } from '@nestjs/common';
+import {
+  Controller,
+  Get,
+  Post,
+  Put,
+  Delete,
+  Body,
+  Param,
+  ParseIntPipe,
+} from '@nestjs/common';
+import { Public, Roles } from '../../common/auth.decorators';
+import { Rol } from '../../entities/usuario.entity';
 import { FuenteService } from './fuente.service';
-import { JwtAuthGuard } from '../../guards/jwt-auth.guard';
 import { CreateFuenteDto, UpdateFuenteDto } from '../../dto/fuente.dto';
 import { Fuente } from '../../entities/fuente.entity';
 
 @Controller('fuentes')
-@UseGuards(JwtAuthGuard)
 export class FuenteController {
   constructor(private fuenteService: FuenteService) {}
 
+  @Public()
   @Get()
   async findAll(): Promise<Fuente[]> {
     return this.fuenteService.findAll();
   }
 
+  @Public()
   @Get(':id')
-  async findOne(@Param('id') id: number): Promise<Fuente> {
+  async findOne(@Param('id', ParseIntPipe) id: number): Promise<Fuente> {
     return this.fuenteService.findOne(id);
   }
 
+  @Roles(Rol.ADMIN)
   @Post()
-  async create(@Body(ValidationPipe) createFuenteDto: CreateFuenteDto): Promise<Fuente> {
+  async create(@Body() createFuenteDto: CreateFuenteDto): Promise<Fuente> {
     return this.fuenteService.create(createFuenteDto);
   }
 
+  @Roles(Rol.ADMIN)
   @Put(':id')
   async update(
-    @Param('id') id: number, 
-    @Body(ValidationPipe) updateFuenteDto: UpdateFuenteDto
+    @Param('id', ParseIntPipe) id: number,
+    @Body() updateFuenteDto: UpdateFuenteDto,
   ): Promise<Fuente> {
     return this.fuenteService.update(id, updateFuenteDto);
   }
 
+  @Roles(Rol.ADMIN)
   @Delete(':id')
-  async remove(@Param('id') id: number): Promise<void> {
+  async remove(@Param('id', ParseIntPipe) id: number): Promise<void> {
     return this.fuenteService.remove(id);
   }
 }

@@ -1,88 +1,103 @@
-import { Injectable, NotFoundException, Logger } from '@nestjs/common';
+import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { ConsultaRapida } from '../../entities/consulta-rapida.entity';
-import { CreateConsultaRapidaDto, UpdateConsultaRapidaDto } from '../../dto/consulta.dto';
+import { RespuestaConsultaRapida } from '../../entities/respuesta-consulta-rapida.entity';
+import { Filtro } from '../../entities/filtro.entity';
+import { EstadoConsulta } from '../../entities/consulta-estado';
+import { CreateConsultaRapidaDto } from '../../dto/consulta.dto';
+import { AuthUser } from '../../common/auth.decorators';
+import { ConsultaBaseService } from './consulta-base.service';
+import { NotificacionesService } from '../notificaciones/notificaciones.service';
 
+export const FILTRO_RELATIONS = [
+  'filtro',
+  'filtro.categoria',
+  'filtro.tema',
+  'filtro.indicador',
+  'filtro.desegregacion',
+  'filtro.desegregacion.tipoDesegregacion',
+  'filtro.year',
+  'filtro.fuente',
+  'filtro.fichaMetodologica',
+];
+
+/** Describe en texto el dato de un filtro: indicador, desagregación, año, valor y fuente. */
+export function describirDato(f: Filtro): string {
+  const unidad = f.indicador.unidad ? ` ${f.indicador.unidad}` : '';
+  const valor =
+    f.valor === null
+      ? 'sin dato'
+      : `${f.valor.toLocaleString('es-BO')}${unidad}`;
+  return (
+    `${f.indicador.indicador} — ${f.desegregacion.tipoDesegregacion?.tipoDesg ?? ''}: ${f.desegregacion.desagregacion}, ` +
+    `${f.year.year}: ${valor}. Fuente: ${f.fuente.nombreCompleto ?? f.fuente.fuente}.`
+  );
+}
+
+/**
+ * Consulta rápida: el dato ya existe en el catálogo, así que se responde
+ * al instante y sin costo. Si el filtro aún no tiene valor queda pendiente.
+ */
 @Injectable()
-export class ConsultaRapidaService {
-  private readonly logger = new Logger(ConsultaRapidaService.name);
+export class ConsultaRapidaService extends ConsultaBaseService<
+  ConsultaRapida,
+  RespuestaConsultaRapida
+> {
+  protected readonly label = 'Consulta rápida';
+  protected readonly tipo = 'rapidas' as const;
+  protected readonly relations = [...FILTRO_RELATIONS, 'usuario'];
+  protected readonly respuestaFk = 'consultaRapidaId';
+  protected readonly conInvestigador = false;
 
   constructor(
-    @InjectRepository(ConsultaRapida)
-    private consultaRapidaRepository: Repository<ConsultaRapida>,
-  ) {}
-
-  async findAll(): Promise<ConsultaRapida[]> {
-    this.logger.debug('Fetching all quick consultations');
-    return await this.consultaRapidaRepository.find({
-      relations: ['usuario', 'filtro'],
-      order: { startDate: 'DESC' },
-    });
+    @InjectRepository(ConsultaRapida) repo: Repository<ConsultaRapida>,
+    @InjectRepository(RespuestaConsultaRapida)
+    respuestaRepo: Repository<RespuestaConsultaRapida>,
+    @InjectRepository(Filtro) private filtroRepo: Repository<Filtro>,
+    notificaciones: NotificacionesService,
+  ) {
+    super(repo, respuestaRepo, notificaciones);
   }
 
-  async findByUser(usuarioId: number): Promise<ConsultaRapida[]> {
-    this.logger.debug(`Fetching quick consultations for user ID: ${usuarioId}`);
-    return await this.consultaRapidaRepository.find({
-      where: { usuarioId },
-      relations: ['usuario', 'filtro'],
-      order: { startDate: 'DESC' },
+  async create(
+    dto: CreateConsultaRapidaDto,
+    user: AuthUser,
+  ): Promise<ConsultaRapida> {
+    const filtro = await this.filtroRepo.findOne({
+      where: { id: dto.filtroId },
+      relations: [
+        'indicador',
+        'desegregacion',
+        'desegregacion.tipoDesegregacion',
+        'year',
+        'fuente',
+      ],
     });
-  }
-
-  async findOne(id: number): Promise<ConsultaRapida> {
-    this.logger.debug(`Fetching quick consultation with ID: ${id}`);
-    const consulta = await this.consultaRapidaRepository.findOne({
-      where: { id },
-      relations: ['usuario', 'filtro', 'respuestas'],
-    });
-
-    if (!consulta) {
-      this.logger.warn(`Quick consultation not found with ID: ${id}`);
-      throw new NotFoundException(`Quick consultation with ID ${id} not found`);
+    if (!filtro) {
+      throw new NotFoundException(`Filtro ${dto.filtroId} no encontrado`);
     }
 
-    return consulta;
-  }
-
-  async create(createConsultaRapidaDto: CreateConsultaRapidaDto): Promise<ConsultaRapida> {
-    this.logger.debug(`Creating new quick consultation for user ID: ${createConsultaRapidaDto.usuarioId}`);
-    
-    const consulta = this.consultaRapidaRepository.create(createConsultaRapidaDto);
-    const savedConsulta = await this.consultaRapidaRepository.save(consulta);
-    
-    this.logger.log(`Quick consultation created successfully (ID: ${savedConsulta.id})`);
-    return this.findOne(savedConsulta.id);
-  }
-
-  async update(id: number, updateConsultaRapidaDto: UpdateConsultaRapidaDto): Promise<ConsultaRapida> {
-    this.logger.debug(`Updating quick consultation ID: ${id}`);
-    
-    const consulta = await this.findOne(id);
-    
-    Object.assign(consulta, updateConsultaRapidaDto);
-    const updatedConsulta = await this.consultaRapidaRepository.save(consulta);
-    
-    this.logger.log(`Quick consultation updated successfully (ID: ${updatedConsulta.id})`);
-    return this.findOne(updatedConsulta.id);
-  }
-
-  async remove(id: number): Promise<void> {
-    this.logger.debug(`Soft deleting quick consultation ID: ${id}`);
-    
-    const consulta = await this.findOne(id);
-    
-    try {
-      const result = await this.consultaRapidaRepository.softDelete(id);
-      
-      if (result.affected === 0) {
-        throw new NotFoundException(`Quick consultation with ID ${id} not found`);
-      }
-      
-      this.logger.log(`Quick consultation soft deleted successfully with ID: ${id}`);
-    } catch (error) {
-      this.logger.error(`Error deleting quick consultation ID ${id}: ${error.message}`);
-      throw error;
+    const hoy = new Date().toISOString().slice(0, 10);
+    const conDato = filtro.valor !== null;
+    const consulta = await this.repo.save(
+      this.repo.create({
+        usuarioId: user.id,
+        filtroId: filtro.id,
+        startDate: hoy as unknown as Date,
+        endDate: (conDato ? hoy : null) as unknown as Date,
+        estado: conDato ? EstadoConsulta.RESPONDIDA : EstadoConsulta.PENDIENTE,
+      }),
+    );
+    if (conDato) {
+      await this.respuestaRepo.save(
+        this.respuestaRepo.create({
+          consultaRapidaId: consulta.id,
+          costo: 0,
+          detalle: describirDato(filtro),
+        }),
+      );
     }
+    return this.findOneFor(consulta.id, user);
   }
 }

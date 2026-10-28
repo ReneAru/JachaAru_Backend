@@ -1,33 +1,22 @@
 import { NestFactory } from '@nestjs/core';
-import { ValidationPipe, Logger } from '@nestjs/common';
+import { Logger } from '@nestjs/common';
 import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
 import { AppModule } from './app.module';
-import { AllExceptionsFilter } from './filters/all-exceptions.filter';
+import { configureApp } from './app.setup';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
   const logger = new Logger('Bootstrap');
 
-  // Global validation pipe
-  app.useGlobalPipes(new ValidationPipe({
-    whitelist: true,
-    forbidNonWhitelisted: true,
-    transform: true,
-  }));
-
-  // Global exception filter
-  app.useGlobalFilters(new AllExceptionsFilter());
-
-  // Enable CORS for development
-  app.enableCors();
+  configureApp(app);
+  app.enableShutdownHooks();
 
   // Swagger API Documentation
   const config = new DocumentBuilder()
     .setTitle('Jacha Aru API')
     .setDescription(
-      'Backend API for Fundación ARU\'s consultation management system. ' +
-      'Jacha Aru (meaning "Great Voice" in Aymara) is a research data management platform ' +
-      'that enables researchers to request, manage, and deliver statistical consultations.'
+      'API de Jacha Aru («gran voz» en aymara), la plataforma de Fundación ARU para solicitar, ' +
+        'gestionar y responder consultas de datos estadísticos de Bolivia.',
     )
     .setVersion('1.0')
     .addTag('auth', 'Authentication endpoints')
@@ -39,7 +28,9 @@ async function bootstrap() {
     .addTag('filtros', 'Data filters')
     .addTag('consultations', 'Consultation management')
     .addTag('data', 'Data sources and years')
-    .addTag('responses', 'Consultation responses')
+    .addTag('catalogo', 'Exploración pública del catálogo estadístico')
+    .addTag('fichas-metodologicas', 'Fichas metodológicas')
+    .addTag('relaciones', 'Relaciones del catálogo')
     .addBearerAuth(
       {
         type: 'http',
@@ -54,7 +45,7 @@ async function bootstrap() {
     .build();
 
   const document = SwaggerModule.createDocument(app, config);
-  SwaggerModule.setup('api', app, document, {
+  SwaggerModule.setup('api/docs', app, document, {
     customSiteTitle: 'Jacha Aru API Documentation',
     customfavIcon: 'https://nestjs.com/img/logo-small.svg',
     customCss: '.swagger-ui .topbar { display: none }',
@@ -64,8 +55,12 @@ async function bootstrap() {
   await app.listen(port);
 
   logger.log(`🚀 Jacha Aru API is running on: http://localhost:${port}`);
-  logger.log(`📖 API Documentation available at: http://localhost:${port}/api`);
+  logger.log(
+    `📖 API Documentation available at: http://localhost:${port}/api/docs`,
+  );
   logger.log(`📖 Environment: ${process.env.NODE_ENV || 'development'}`);
-  logger.log(`🗄️  Database: ${process.env.DB_HOST || 'localhost'}:${process.env.DB_PORT || 5432}`);
 }
-bootstrap();
+bootstrap().catch((err) => {
+  console.error('No se pudo iniciar la API', err);
+  process.exit(1);
+});

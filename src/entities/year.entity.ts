@@ -6,7 +6,7 @@ import { Filtro } from './filtro.entity';
 
 @Entity('year')
 export class Year extends BaseEntity {
-  @Column({ type: 'int' })
+  @Column({ type: 'int', unique: true })
   year: number;
 
   @OneToMany(() => FuenteYear, (fuenteYear) => fuenteYear.year)

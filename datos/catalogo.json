@@ -1,0 +1,5911 @@
+{
+  "generado": "2026-10-27",
+  "categorias": [
+    {
+      "nombre": "Social"
+    },
+    {
+      "nombre": "Económica"
+    },
+    {
+      "nombre": "Fiscal"
+    },
+    {
+      "nombre": "Ambiental"
+    },
+    {
+      "nombre": "Política"
+    }
+  ],
+  "temas": [
+    {
+      "nombre": "Pobreza",
+      "categoria": "Social"
+    },
+    {
+      "nombre": "Desigualdad",
+      "categoria": "Social"
+    },
+    {
+      "nombre": "Empleo",
+      "categoria": "Social"
+    },
+    {
+      "nombre": "Demografía",
+      "categoria": "Social"
+    },
+    {
+      "nombre": "Salud",
+      "categoria": "Social"
+    },
+    {
+      "nombre": "Educación",
+      "categoria": "Social"
+    },
+    {
+      "nombre": "Actividad económica",
+      "categoria": "Económica"
+    },
+    {
+      "nombre": "Precios",
+      "categoria": "Económica"
+    },
+    {
+      "nombre": "Sector externo",
+      "categoria": "Económica"
+    },
+    {
+      "nombre": "Ingresos públicos",
+      "categoria": "Fiscal"
+    },
+    {
+      "nombre": "Balance fiscal",
+      "categoria": "Fiscal"
+    },
+    {
+      "nombre": "Deuda pública",
+      "categoria": "Fiscal"
+    },
+    {
+      "nombre": "Emisiones",
+      "categoria": "Ambiental"
+    },
+    {
+      "nombre": "Bosques y uso de suelo",
+      "categoria": "Ambiental"
+    },
+    {
+      "nombre": "Energía",
+      "categoria": "Ambiental"
+    },
+    {
+      "nombre": "Participación política",
+      "categoria": "Política"
+    },
+    {
+      "nombre": "Gobernanza",
+      "categoria": "Política"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "INE",
+      "nombreCompleto": "Instituto Nacional de Estadística de Bolivia",
+      "url": "https://www.ine.gob.bo"
+    },
+    {
+      "nombre": "Banco Mundial",
+      "nombreCompleto": "Banco Mundial – World Development Indicators / Worldwide Governance Indicators",
+      "url": "https://data.worldbank.org"
+    },
+    {
+      "nombre": "CEPAL",
+      "nombreCompleto": "Comisión Económica para América Latina y el Caribe – CEPALSTAT",
+      "url": "https://statistics.cepal.org"
+    }
+  ],
+  "tiposDesagregacion": [
+    {
+      "nombre": "Nacional",
+      "valores": [
+        "Bolivia"
+      ]
+    },
+    {
+      "nombre": "Área",
+      "valores": [
+        "Urbana",
+        "Rural"
+      ]
+    },
+    {
+      "nombre": "Departamento",
+      "valores": [
+        "Chuquisaca",
+        "La Paz",
+        "Cochabamba",
+        "Oruro",
+        "Potosí",
+        "Tarija",
+        "Santa Cruz",
+        "Beni",
+        "Pando"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "codigo": "POB_MOD",
+      "nombre": "Incidencia de pobreza moderada (FGT-0)",
+      "unidad": "%",
+      "frecuencia": "Anual",
+      "temas": [
+        "Pobreza"
+      ],
+      "fuente": "INE",
+      "fichaMetodologica": "Porcentaje de la población cuyo ingreso per cápita está por debajo de la línea de pobreza (INE: 'Incidencia de pobreza (FGT0)'; incluye a la población en pobreza extrema). Corresponde a Indicadores FGT estimados mediante Líneas de Pobreza derivadas de la metodología de la CBA. Metodología FGT(α): El índice de pobreza Foster-Greer-Thorbecke (FGT) mide la incidencia (α=0), brecha (α=1) y severidad de la pobreza (α=2). La Canasta Básica Alimentaria (CBA) se calcula con base en la Encuesta de Presupuestos Familiares (EPF) 2015-2016. Fuente: Encuesta de Hogares 2016-2025, Serie EPP Rev. 2025. Desagregación departamental: Cuadro 3.06.01.06 (https://nube.ine.gob.bo/index.php/s/AnJyjxVMfERfWeA/download).",
+      "urlFuente": "https://nube.ine.gob.bo/index.php/s/pmC0tIulettaTEG/download"
+    },
+    {
+      "codigo": "POB_EXT",
+      "nombre": "Incidencia de pobreza extrema (FGT-0)",
+      "unidad": "%",
+      "frecuencia": "Anual",
+      "temas": [
+        "Pobreza"
+      ],
+      "fuente": "INE",
+      "fichaMetodologica": "Porcentaje de la población cuyo ingreso per cápita está por debajo de la línea de pobreza extrema (INE: 'Incidencia de pobreza extrema (FGT0)'). Corresponde a Indicadores FGT estimados mediante Líneas de Pobreza derivadas de la metodología de la CBA. Metodología FGT(α): El índice de pobreza Foster-Greer-Thorbecke (FGT) mide la incidencia (α=0), brecha (α=1) y severidad de la pobreza extrema (α=2). La Canasta Básica Alimentaria (CBA) se calcula con base en la Encuesta de Presupuestos Familiares (EPF) 2015-2016. Fuente: Encuesta de Hogares 2016-2025, Serie EPP Rev. 2025. Desagregación departamental: Cuadro 3.06.01.07 (https://nube.ine.gob.bo/index.php/s/ZWnDDuYv9evyJIq/download).",
+      "urlFuente": "https://nube.ine.gob.bo/index.php/s/ybB63ivM10ViiJH/download"
+    },
+    {
+      "codigo": "BRECHA_POB",
+      "nombre": "Brecha de pobreza moderada (FGT-1)",
+      "unidad": "%",
+      "frecuencia": "Anual",
+      "temas": [
+        "Pobreza"
+      ],
+      "fuente": "INE",
+      "fichaMetodologica": "Metodología FGT(α): El índice de pobreza Foster-Greer-Thorbecke (FGT) mide la incidencia (α=0), brecha (α=1) y severidad de la pobreza (α=2). La brecha (α=1) mide la distancia promedio del ingreso de la población respecto de la línea de pobreza. Corresponde a Indicadores FGT estimados mediante Líneas de Pobreza derivadas de la metodología de la CBA. Fuente: Encuesta de Hogares 2016-2025 (Cuadro 3.06.01.01), Serie EPP Rev. 2025.",
+      "urlFuente": "https://nube.ine.gob.bo/index.php/s/pmC0tIulettaTEG/download"
+    },
+    {
+      "codigo": "GINI_INE",
+      "nombre": "Índice de Gini del ingreso per cápita mensual",
+      "unidad": "Índice (0-1)",
+      "frecuencia": "Anual",
+      "temas": [
+        "Desigualdad"
+      ],
+      "fuente": "INE",
+      "fichaMetodologica": "Índice de Gini para el ingreso per cápita mensual del hogar, según área (Cuadro 3.06.01.03). El cálculo del indicador excluye los ceros en el ingreso per cápita. No se realizaron imputaciones en los ingresos y los valores pueden presentar diferencias menores por redondeo. No se realizó la Encuesta de Hogares 2010. Factores de expansión basados en las Estimaciones y Proyecciones de Población Revisión 2025.",
+      "urlFuente": "https://nube.ine.gob.bo/index.php/s/0ap0uccAMh9zMX5/download"
+    },
+    {
+      "codigo": "POB_INT_300",
+      "nombre": "Pobreza internacional (USD 3,00 por día, PPA 2021)",
+      "unidad": "% de la población",
+      "frecuencia": "Anual",
+      "temas": [
+        "Pobreza"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El índice de pobreza de 3,00 dólares al día es el porcentaje de la población que vive con menos de 3,00 dólares al día a precios ajustados por poder adquisitivo de 2021. Como resultado de las revisiones de los tipos de cambio PPA, las tasas de pobreza de cada país no pueden compararse con las tasas de pobreza reportadas en ediciones anteriores. Fuente primaria: Banco Mundial, Plataforma sobre Pobreza y Desigualdad. Los datos se basan en datos de encuestas primarias de hogares obtenidos de agencias estadísticas gubernamentales y departamentos nacionales del Banco Mundial. Los datos de las economías de altos ingresos provienen principalmente de la base de datos del Estudio de Ingresos de Luxemburgo. Para obtener más información y metodología, consulte http://pip.worldbank.org.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SI.POV.DDAY?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "DESEMPLEO",
+      "nombre": "Tasa de desempleo total (estimación modelada OIT)",
+      "unidad": "% de la fuerza laboral",
+      "frecuencia": "Anual",
+      "temas": [
+        "Empleo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El desempleo se refiere a la proporción de la fuerza laboral que está sin trabajo pero disponible y buscándolo. Fuente primaria: Organización Internacional del Trabajo. “Base de datos de estimaciones y proyecciones modeladas de la OIT (ILOEST)” ILOSTAT. Consultado el 6 de febrero de 2024. https://ilostat.ilo.org/data/.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "DESEMPLEO_JUV",
+      "nombre": "Tasa de desempleo juvenil, 15-24 años (estimación modelada OIT)",
+      "unidad": "% de la fuerza laboral 15-24",
+      "frecuencia": "Anual",
+      "temas": [
+        "Empleo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El desempleo entre los jóvenes es la proporción de la población activa de entre 15 y 24 años que no tiene trabajo pero que busca trabajo y está disponible para realizarlo. Las definiciones de población activa y desempleo difieren según el país. Fuente primaria: Organización Internacional del Trabajo, base de datos sobre estadísticas de la OIT (ILOSTAT).",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SL.UEM.1524.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "POBLACION",
+      "nombre": "Población total",
+      "unidad": "Personas",
+      "frecuencia": "Anual",
+      "temas": [
+        "Demografía"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La población total se basa en la definición de facto de población, que cuenta a todos los residentes independientemente de su estatus legal o ciudadanía. Los valores mostrados son estimaciones de mitad de año. Fuente primaria: (1) División de Población de las Naciones Unidas. Perspectivas de la población mundial: revisión para 2022. (2) Informes de censos y otras publicaciones estadísticas de oficinas nacionales de estadística, (3) Eurostat: Estadísticas Demográficas, (4) División de Estadística de las Naciones Unidas. Informe de estadísticas vitales y de población (varios años), (5) Oficina del censo de EE. UU.: base de datos internacional y (6) Secretaría de la Comunidad del Pacífico: Programa de estadísticas y demografía.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SP.POP.TOTL?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "POB_URBANA",
+      "nombre": "Población urbana",
+      "unidad": "% de la población total",
+      "frecuencia": "Anual",
+      "temas": [
+        "Demografía"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La población urbana se refiere a las personas que viven en áreas urbanas según lo definen las oficinas nacionales de estadística. Los datos son recopilados y suavizados por la División de Población de las Naciones Unidas. Fuente primaria: División de Población de las Naciones Unidas. Perspectivas de urbanización mundial: revisión de 2018.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "ESP_VIDA",
+      "nombre": "Esperanza de vida al nacer",
+      "unidad": "Años",
+      "frecuencia": "Anual",
+      "temas": [
+        "Demografía",
+        "Salud"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La esperanza de vida al nacer indica el número de años que viviría un recién nacido si los patrones de mortalidad prevalecientes en el momento de su nacimiento se mantuvieran iguales durante toda su vida. Fuente primaria: (1) División de Población de las Naciones Unidas. Perspectivas de la población mundial: revisión 2022, o derivados de la esperanza de vida al nacer de hombres y mujeres de fuentes como: (2) informes de censos y otras publicaciones estadísticas de oficinas nacionales de estadística, (3) Eurostat: Estadísticas demográficas, (4) Estadísticas de las Naciones Unidas División. Informe de estadísticas vitales y de población (varios años), (5) Oficina del censo de EE. UU.: base de datos internacional y (6) Secretaría de la Comunidad del Pacífico: Programa de estadísticas y demografía.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SP.DYN.LE00.IN?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "FECUNDIDAD",
+      "nombre": "Tasa global de fecundidad",
+      "unidad": "Nacimientos por mujer",
+      "frecuencia": "Anual",
+      "temas": [
+        "Demografía"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La tasa de fertilidad total representa el número de hijos que tendría una mujer si viviera hasta el final de sus años fértiles y tuviera hijos de acuerdo con las tasas de fertilidad específicas por edad del año especificado. Fuente primaria: (1) División de Población de las Naciones Unidas. Perspectivas de la población mundial: revisión para 2022. (2) Informes de censos y otras publicaciones estadísticas de oficinas nacionales de estadística, (3) Eurostat: Estadísticas Demográficas, (4) División de Estadística de las Naciones Unidas. Informe de estadísticas vitales y de población (varios años), (5) Oficina del censo de EE. UU.: base de datos internacional y (6) Secretaría de la Comunidad del Pacífico: Programa de estadísticas y demografía.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SP.DYN.TFRT.IN?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "MORT_INF",
+      "nombre": "Tasa de mortalidad infantil",
+      "unidad": "Por cada 1.000 nacidos vivos",
+      "frecuencia": "Anual",
+      "temas": [
+        "Salud"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La tasa de mortalidad infantil es el número de niños que mueren antes de cumplir un año de edad, por cada 1.000 nacidos vivos en un año determinado. Fuente primaria: Estimaciones desarrolladas por el Grupo Interinstitucional de las Naciones Unidas para la Estimación de la Mortalidad Infantil (UNICEF, OMS, Banco Mundial, División de Población DESA de las Naciones Unidas) en www.childmortality.org.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SP.DYN.IMRT.IN?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "MORT_MEN5",
+      "nombre": "Tasa de mortalidad de menores de 5 años",
+      "unidad": "Por cada 1.000 nacidos vivos",
+      "frecuencia": "Anual",
+      "temas": [
+        "Salud"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Menores de cinco años la tasa de mortalidad es la probabilidad por cada 1.000 que un recién nacido muera antes de cumplir cinco años de edad, si está sujeto a las tasas de mortalidad específicas por edad del año especificado. Fuente primaria: Estimaciones elaboradas por el Grupo Interinstitucional para las Estimaciones sobre Mortalidad Infantil de las Naciones Unidas (Unicef, OMS, Banco Mundial, División de Población del Departamento de Asuntos Económicos y Sociales de las Naciones Unidas) en www.childmortality.org. La proyección de los datos proviene de las Previsiones Demográficas Mundiales de la División de Población de las Naciones Unidas; en algunos casos, es posible que no sean congruentes con los datos anteriores al año actual.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SH.DYN.MORT?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "ALFABETIZACION",
+      "nombre": "Tasa de alfabetización de adultos (15 años y más)",
+      "unidad": "% de personas de 15 años y más",
+      "frecuencia": "Anual",
+      "temas": [
+        "Educación"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La tasa de alfabetización de adultos es el porcentaje de personas de 15 años o más que pueden leer y escribir y comprender una declaración breve y sencilla sobre su vida cotidiana. Fuente primaria: Instituto de Estadística de la UNESCO (UIS). Servicio de descarga masiva de datos UIS.Stat. Consultado el 19 de septiembre de 2023. https://apiportal.uis.unesco.org/bdds.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SE.ADT.LITR.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "GASTO_EDUC",
+      "nombre": "Gasto público en educación",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Educación"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El gasto del gobierno general en educación (corriente, capital y transferencias) se expresa como porcentaje del PIB. Incluye gastos financiados por transferencias de fuentes internacionales al gobierno. El gobierno general generalmente se refiere a los gobiernos locales, regionales y centrales. Fuente primaria: Instituto de Estadística de la UNESCO (UIS). Servicio de descarga masiva de datos UIS.Stat. Consultado el 19 de septiembre de 2023. https://apiportal.uis.unesco.org/bdds.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SE.XPD.TOTL.GD.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "PIB_USD",
+      "nombre": "Producto Interno Bruto (PIB)",
+      "unidad": "USD corrientes",
+      "frecuencia": "Anual",
+      "temas": [
+        "Actividad económica"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El PIB a precios de comprador es la suma del valor agregado bruto de todos los productores residentes en la economía más los impuestos sobre los productos y menos los subsidios no incluidos en el valor de los productos. Se calcula sin hacer deducciones por depreciación de activos fabricados o por agotamiento y degradación de recursos naturales. Los datos están en dólares estadounidenses actuales. Fuente primaria: Datos de cuentas nacionales del Banco Mundial y archivos de datos de Cuentas Nacionales de la OCDE.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/NY.GDP.MKTP.CD?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "PIB_CREC",
+      "nombre": "Crecimiento del PIB real",
+      "unidad": "% anual",
+      "frecuencia": "Anual",
+      "temas": [
+        "Actividad económica"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Tasa de crecimiento porcentual anual del PIB a precios de mercado en moneda local constante. Los agregados se basan en precios constantes de 2015, expresados ​​en dólares estadounidenses. El PIB es la suma del valor agregado bruto de todos los productores residentes en la economía más los impuestos sobre los productos y menos los subsidios no incluidos en el valor de los productos. Fuente primaria: Datos de cuentas nacionales del Banco Mundial y archivos de datos de Cuentas Nacionales de la OCDE.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "PIB_PC",
+      "nombre": "PIB per cápita",
+      "unidad": "USD corrientes",
+      "frecuencia": "Anual",
+      "temas": [
+        "Actividad económica"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El PIB per cápita es el producto interno bruto dividido por la población a mitad de año. El PIB es la suma del valor agregado bruto de todos los productores residentes en la economía más los impuestos sobre los productos y menos los subsidios no incluidos en el valor de los productos. Se calcula sin hacer deducciones por depreciación de activos fabricados o por agotamiento y degradación de recursos naturales. Fuente primaria: Datos de cuentas nacionales del Banco Mundial y archivos de datos de Cuentas Nacionales de la OCDE.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/NY.GDP.PCAP.CD?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "INFLACION",
+      "nombre": "Inflación, precios al consumidor",
+      "unidad": "% anual",
+      "frecuencia": "Anual",
+      "temas": [
+        "Precios"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La inflación, medida por el índice de precios al consumidor, refleja el cambio porcentual anual en el costo para el consumidor promedio de adquirir una canasta de bienes y servicios que puede fijarse o cambiarse en intervalos específicos, como por ejemplo anualmente. Generalmente se utiliza la fórmula de Laspeyres. Fuente primaria: Fondo Monetario Internacional, Estadísticas Financieras Internacionales y archivos de datos.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "EXPORT_PIB",
+      "nombre": "Exportaciones de bienes y servicios",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Sector externo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Las exportaciones de bienes y servicios representan el valor de todos los bienes y otros servicios de mercado proporcionados al resto del mundo. Incluyen el valor de las mercancías, fletes, seguros, transporte, viajes, regalías, derechos de licencia y otros servicios, como comunicaciones, construcción, servicios financieros, de información, comerciales, personales y gubernamentales. Excluyen la remuneración de los empleados y los ingresos por inversiones (anteriormente llamados servicios de factores) y los pagos de transferencia. Fuente primaria: Datos de cuentas nacionales del Banco Mundial y archivos de datos de Cuentas Nacionales de la OCDE.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/NE.EXP.GNFS.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "IMPORT_PIB",
+      "nombre": "Importaciones de bienes y servicios",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Sector externo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Las importaciones de bienes y servicios representan el valor de todos los bienes y otros servicios de mercado recibidos del resto del mundo. Incluyen el valor de las mercaderías, fletes, seguros, transporte, viajes, regalías, tarifas de licencia y otros servicios tales como los relativos a las comunicaciones, la construcción, los servicios financieros, los informativos, los empresariales, los personales y los del Gobierno. Excluyen la remuneración de los empleados y los ingresos por inversiones (anteriormente denominados servicios de los factores), como también los pagos de transferencias. Fuente primaria: Datos sobre las cuentas nacionales del Banco Mundial y archivos de datos sobre cuentas nacionales de la OCDE.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/NE.IMP.GNFS.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "REMESAS_PIB",
+      "nombre": "Remesas personales recibidas",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Sector externo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Las remesas personales comprenden las transferencias personales y la remuneración de empleados. Las transferencias personales son todas las transferencias corrientes en efectivo o en especie realizadas o recibidas por hogares residentes hacia o desde hogares no residentes; la remuneración de empleados es el ingreso de trabajadores fronterizos, de temporada y de corto plazo empleados en una economía donde no son residentes, y de residentes empleados por entidades no residentes. Los datos son la suma de ambas partidas según la sexta edición del Manual de Balanza de Pagos del FMI. (Traducción fiel del metadato del Banco Mundial.) Fuente primaria: estimaciones del personal del Banco Mundial sobre la base de datos de balanza de pagos del FMI.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "CTA_CORRIENTE",
+      "nombre": "Saldo en cuenta corriente",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Sector externo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El saldo en cuenta corriente es la suma de las exportaciones netas de bienes, servicios, ingresos netos y transferencias corrientes netas. Fuente primaria: Fondo Monetario Internacional, Anuario de Estadísticas de balanza de pagos y archivos de datos, y estimaciones del PIB del Banco Mundial y la OCDE.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "RESERVAS",
+      "nombre": "Reservas internacionales totales (incluye oro)",
+      "unidad": "USD corrientes",
+      "frecuencia": "Anual",
+      "temas": [
+        "Sector externo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El total de reservas comprenden las tenencias de oro monetario, derechos especiales de giro, reservas de los miembros del FMI que mantiene el FMI y tenencias de divisas bajo el control de autoridades monetarias. El componente de oro de estas reservas se valora a los precios de fin de año (31 de diciembre) de Londres. Datos en US$ a precios actuales. Fuente primaria: Fondo Monetario Internacional, Estadísticas financieras internacionales y archivos de datos",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/FI.RES.TOTL.CD?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "DEUDA_EXT_INB",
+      "nombre": "Deuda externa acumulada",
+      "unidad": "% del INB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Deuda pública"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Relación entre volumen total de deuda externa e ingreso nacional bruto. La deuda externa total es el monto adeudado a los no residentes, que se reembolsa en divisas, bienes o servicios. La deuda externa total es la suma de la deuda a largo plazo pública, con garantía pública, y privada no garantizada, el uso del crédito del FMI y la deuda a corto plazo. Fuente primaria: Banco Mundial, Flujos Mundiales de Financiamiento para el Desarrollo .",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "CO2_PC",
+      "nombre": "Emisiones de CO2 per cápita (excluye UTCUTS)",
+      "unidad": "t CO2e per cápita",
+      "frecuencia": "Anual",
+      "temas": [
+        "Emisiones"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Emisiones anuales totales de dióxido de carbono (CO2), uno de los seis gases de efecto invernadero del Protocolo de Kioto, de los sectores agricultura, energía, residuos e industria, excluyendo uso de la tierra, cambio de uso de la tierra y silvicultura (UTCUTS/LULUCF), estandarizadas a valores de CO2 equivalente y divididas entre la población. Excluye los flujos de UTCUTS por su mayor incertidumbre. (Traducción fiel del metadato en inglés del Banco Mundial.)",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/EN.GHG.CO2.PC.CE.AR5?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "BOSQUES",
+      "nombre": "Superficie forestal",
+      "unidad": "% de la superficie terrestre",
+      "frecuencia": "Anual",
+      "temas": [
+        "Bosques y uso de suelo"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "La superficie forestal se refiere a las tierras con agrupaciones de árboles naturales o plantados de por lo menos 5 metros in situ, sean estas para usos productivos o no, y excluye las poblaciones en los sistemas de producción agrícola (por ejemplo, en plantaciones frutales y sistemas agroforestales) y los árboles en los parques y jardines urbanos. Fuente primaria: Organización de las Naciones Unidas para la Agricultura y la Alimentación, archivos electrónicos y sitio web.",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/AG.LND.FRST.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "ELECTRICIDAD",
+      "nombre": "Acceso a la electricidad",
+      "unidad": "% de la población",
+      "frecuencia": "Anual",
+      "temas": [
+        "Energía"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "El acceso a la electricidad es el porcentaje de la población con acceso a la electricidad. Los datos sobre electrificación se recopilan de la industria, encuestas nacionales y fuentes internacionales. Fuente primaria: AIE, IRENA, UNSD, Banco Mundial, OMS. 2023. Seguimiento del ODS 7: Informe de progreso energético. Banco Mundial, Washington DC. © Banco Mundial. Licencia: Atribución Creative Commons: No comercial 3.0 IGO (CC BY-NC 3.0 IGO).",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/EG.ELC.ACCS.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "MUJERES_PARL",
+      "nombre": "Escaños ocupados por mujeres en el parlamento nacional",
+      "unidad": "% de escaños",
+      "frecuencia": "Anual",
+      "temas": [
+        "Participación política"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Las mujeres miembros de los parlamentos son la cantidad de mujeres que ocupan escaños en una cámara baja o en una cámara única. Fuente primaria: Unión Interparlamentaria (UIP) (www.ipu.org)",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/SG.GEN.PARL.ZS?format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "WGI_CORRUPCION",
+      "nombre": "Control de la corrupción (estimación WGI)",
+      "unidad": "Índice (aprox. -2,5 a 2,5)",
+      "frecuencia": "Anual",
+      "temas": [
+        "Gobernanza"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Control de la Corrupción (CC) recoge las percepciones sobre el grado en que el poder público se ejerce en beneficio privado, incluidas la pequeña y la gran corrupción, así como la captura del Estado por élites e intereses privados. Estimación de gobernanza del modelo de agregación (modelo de componentes no observados), en unidades de una distribución normal estándar, aproximadamente de -2,5 a 2,5; valores mayores corresponden a mejor gobernanza. (Traducción fiel del metadato del Banco Mundial, Worldwide Governance Indicators.)",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "WGI_VOZ",
+      "nombre": "Voz y rendición de cuentas (estimación WGI)",
+      "unidad": "Índice (aprox. -2,5 a 2,5)",
+      "frecuencia": "Anual",
+      "temas": [
+        "Gobernanza"
+      ],
+      "fuente": "Banco Mundial",
+      "fichaMetodologica": "Voz y Rendición de Cuentas (VA) recoge las percepciones sobre el grado en que los ciudadanos pueden participar en la elección de su gobierno, incluida la integridad electoral, y sobre los mecanismos de rendición de cuentas, reflejados en el acceso a la información, los órganos de control gubernamental y un panorama sólido de medios tradicionales y digitales. Estimación del modelo de agregación en unidades de una distribución normal estándar, aproximadamente de -2,5 a 2,5; valores mayores corresponden a mejor gobernanza. (Traducción fiel del metadato del Banco Mundial, Worldwide Governance Indicators.)",
+      "urlFuente": "https://api.worldbank.org/v2/country/BOL/indicator/GOV_WGI_VA.EST?source=3&format=json&per_page=100&date=2008:2025"
+    },
+    {
+      "codigo": "ING_TRIB",
+      "nombre": "Ingresos tributarios del gobierno general (sin contribuciones sociales)",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Ingresos públicos"
+      ],
+      "fuente": "CEPAL",
+      "fichaMetodologica": "Los ingresos tributarios son pagos obligatorios al gobierno por parte de los demás agentes económicos. Los impuestos se clasifican según los tipos de actividad que gravan, pudiéndose distinguir entre ingresos tributarios directos e indirectos. Cociente entre el monto de ingresos tributarios del año y el PIB del mismo año, ambos en moneda nacional a precios corrientes, multiplicado por 100 (metodología MEFP 2001 del FMI). Cobertura: gobierno general. Fuente primaria: Ministerio de Economía y Finanzas Públicas de Bolivia, vía CEPALSTAT (indicador 821).",
+      "urlFuente": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/821/data?members=221&lang=es&format=json"
+    },
+    {
+      "codigo": "RES_FISCAL",
+      "nombre": "Resultado fiscal global del gobierno general",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Balance fiscal"
+      ],
+      "fuente": "CEPAL",
+      "fichaMetodologica": "El estado de operaciones del gobierno presenta el detalle de las transacciones en ingresos, gastos y financiamiento. El resultado global es la diferencia entre ingresos totales y gastos totales del gobierno (superávit si es positivo, déficit si es negativo), expresada en porcentaje del PIB. Cobertura: gobierno general. Fuente: CEPALSTAT (indicador 1246) sobre la base de cifras oficiales del Ministerio de Economía y Finanzas Públicas.",
+      "urlFuente": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/1246/data?members=221&lang=es&format=json"
+    },
+    {
+      "codigo": "DEUDA_PUB",
+      "nombre": "Saldo de la deuda pública del sector público no financiero",
+      "unidad": "% del PIB",
+      "frecuencia": "Anual",
+      "temas": [
+        "Deuda pública"
+      ],
+      "fuente": "CEPAL",
+      "fichaMetodologica": "La deuda pública se compone de todos los pasivos que exigen el pago de intereses y/o de principal por parte de un deudor a un acreedor en una fecha o fechas futuras. Saldo de deuda pública bruta (interna y externa, por residencia del acreedor) del sector público no financiero, en porcentaje del PIB a precios corrientes; se usa el tipo de cambio al 31 de diciembre de cada año. Fuente: CEPALSTAT (indicador 1240), sobre la base de cifras oficiales.",
+      "urlFuente": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/1240/data?members=221&lang=es&format=json"
+    }
+  ],
+  "valores": [
+    {
+      "indicador": "ALFABETIZACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 92.23
+    },
+    {
+      "indicador": "ALFABETIZACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 94.46
+    },
+    {
+      "indicador": "ALFABETIZACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 92.46
+    },
+    {
+      "indicador": "ALFABETIZACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 93.85
+    },
+    {
+      "indicador": "ALFABETIZACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 95.55
+    },
+    {
+      "indicador": "ALFABETIZACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 96.73
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 53.08
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 52.93
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 52.78
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 52.63
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 52.48
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 52.33
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 52.12
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 51.92
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 51.71
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 51.5
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 51.3
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 50.86
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 50.64
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 50.42
+    },
+    {
+      "indicador": "BOSQUES",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 50.19
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 19.88
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 19.63
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 16.73
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 14.54
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 15.7
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 13.74
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 14.71
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 13.91
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 14.49
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 17.64
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2016,
+      "valor": 32.95
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2017,
+      "valor": 32.87
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2018,
+      "valor": 30.16
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2019,
+      "valor": 23.71
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2020,
+      "valor": 25.85
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2021,
+      "valor": 21.53
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2022,
+      "valor": 23.52
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2023,
+      "valor": 23.65
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2024,
+      "valor": 24.82
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2025,
+      "valor": 26.63
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2016,
+      "valor": 13.71
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2017,
+      "valor": 13.43
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2018,
+      "valor": 10.5
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2019,
+      "valor": 10.31
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2020,
+      "valor": 11.05
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2021,
+      "valor": 10.21
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2022,
+      "valor": 10.74
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2023,
+      "valor": 9.54
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2024,
+      "valor": 9.91
+    },
+    {
+      "indicador": "BRECHA_POB",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2025,
+      "valor": 13.67
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 1.45
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 1.56
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 1.62
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 1.69
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 1.79
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 1.81
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 1.91
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 1.92
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 1.91
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 1.88
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 1.57
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 1.83
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 1.94
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 1.99
+    },
+    {
+      "indicador": "CO2_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 2.29
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 4.45
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 2.24
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 7.27
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 3.44
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 1.72
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": -5.87
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": -5.62
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": -4.13
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": -3.56
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": -2.78
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": -0.04
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 3.32
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 2.27
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": -0.06
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": -1.28
+    },
+    {
+      "indicador": "CTA_CORRIENTE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": -0.71
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 2.61
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 2.25
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 2.07
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 2.44
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 2.02
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 3.11
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 3.5
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 3.65
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 3.52
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 3.68
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 7.9
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 5.09
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 3.55
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 3.02
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 3.27
+    },
+    {
+      "indicador": "DESEMPLEO",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 2.97
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 5.28
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 5.33
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 3.36
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 5.39
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 4.77
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 6.85
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 6.77
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 6.65
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 6.78
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 6.93
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 15.24
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 8.2
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 6.04
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 4.97
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 5.17
+    },
+    {
+      "indicador": "DESEMPLEO_JUV",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 5.01
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 30.79
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 26.9
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 26.0
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 28.32
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 28.39
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 31.05
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 33.0
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 35.69
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 33.7
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 35.7
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 42.58
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 40.7
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 37.27
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 37.18
+    },
+    {
+      "indicador": "DEUDA_EXT_INB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 32.54
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 37.9
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 33.7
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 31.3
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 29.8
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 30.4
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 31.2
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 34.8
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 36.7
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 36.8
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 43.0
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 61.1
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 65.6
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 65.6
+    },
+    {
+      "indicador": "DEUDA_PUB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 71.5
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 88.0
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 88.3
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 90.4
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 89.5
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 90.0
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 91.5
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 91.8
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 91.8
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 92.8
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 95.1
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 97.2
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 98.6
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 99.9
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 99.8
+    },
+    {
+      "indicador": "ELECTRICIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 96.6
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 66.0
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 66.28
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 66.59
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 66.78
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 66.97
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 67.2
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 67.39
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 67.54
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 67.7
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 67.82
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 62.91
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 61.43
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 67.43
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 68.58
+    },
+    {
+      "indicador": "ESP_VIDA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 68.74
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 41.19
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 44.09
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 47.17
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 44.09
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 43.29
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 30.87
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 24.49
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 19.54
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 20.36
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 20.05
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 16.87
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 23.55
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 27.79
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 22.4
+    },
+    {
+      "indicador": "EXPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 21.44
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 3.21
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 3.14
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 3.08
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 3.01
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 2.95
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 2.89
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 2.83
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 2.78
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 2.73
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 2.69
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 2.65
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 2.62
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 2.58
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 2.55
+    },
+    {
+      "indicador": "FECUNDIDAD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 2.52
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 6.97
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 6.45
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 6.63
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 6.8
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 7.48
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 8.14
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 8.15
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 8.1
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 8.02
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 8.09
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 8.44
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 7.96
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 7.58
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 7.89
+    },
+    {
+      "indicador": "GASTO_EDUC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 7.54
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 0.4663
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 0.4709
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 0.4785
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 0.4772
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 0.4653
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 0.4645
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 0.4576
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 0.4348
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 0.426
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 0.4531
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 0.421
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 0.4267
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 0.4346
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 0.4178
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 0.4258
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2011,
+      "valor": 0.5415
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2012,
+      "valor": 0.543
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2013,
+      "valor": 0.5322
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2014,
+      "valor": 0.5333
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2015,
+      "valor": 0.5175
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2016,
+      "valor": 0.5425
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2017,
+      "valor": 0.5411
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2018,
+      "valor": 0.493
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2019,
+      "valor": 0.4707
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2020,
+      "valor": 0.4822
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2021,
+      "valor": 0.4743
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2022,
+      "valor": 0.4656
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2023,
+      "valor": 0.4697
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2024,
+      "valor": 0.4848
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2025,
+      "valor": 0.457
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2011,
+      "valor": 0.4095
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2012,
+      "valor": 0.4161
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2013,
+      "valor": 0.4193
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2014,
+      "valor": 0.424
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2015,
+      "valor": 0.4186
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2016,
+      "valor": 0.4052
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2017,
+      "valor": 0.3984
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2018,
+      "valor": 0.378
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2019,
+      "valor": 0.3862
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2020,
+      "valor": 0.4108
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2021,
+      "valor": 0.3834
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2022,
+      "valor": 0.3871
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2023,
+      "valor": 0.3954
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2024,
+      "valor": 0.3717
+    },
+    {
+      "indicador": "GINI_INE",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2025,
+      "valor": 0.3934
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 34.32
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 38.39
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 37.78
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 37.14
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 41.97
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 37.06
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 31.91
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 26.04
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 26.57
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 25.77
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 20.64
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 24.11
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 29.73
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 27.21
+    },
+    {
+      "indicador": "IMPORT_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 25.54
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 2.5
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 9.88
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 4.52
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 5.74
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 5.77
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 4.06
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 3.62
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 2.82
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 2.27
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 1.84
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 0.94
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 0.74
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 1.75
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 2.58
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 5.1
+    },
+    {
+      "indicador": "INFLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 19.52
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 19.06
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 20.49
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 20.97
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 21.85
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 22.37
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 23.26
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 21.6
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 19.74
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 18.95
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 18.5
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 15.64
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 16.61
+    },
+    {
+      "indicador": "ING_TRIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 17.98
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 31.5
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 29.7
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 28.0
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 26.4
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 24.9
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 23.5
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 22.1
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 20.8
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 19.6
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 18.4
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 17.4
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 16.4
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 15.6
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 14.9
+    },
+    {
+      "indicador": "MORT_INF",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 14.2
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 36.7
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 34.4
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 32.3
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 30.3
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 28.4
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 26.7
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 25.0
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 23.4
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 22.0
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 20.6
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 19.3
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 18.2
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 17.3
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 16.4
+    },
+    {
+      "indicador": "MORT_MEN5",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 15.7
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 25.38
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 25.38
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 25.38
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 25.38
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 53.08
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 53.08
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 53.08
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 53.08
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 53.08
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 53.08
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 46.15
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 46.15
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 46.15
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 46.15
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 46.15
+    },
+    {
+      "indicador": "MUJERES_PARL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 50.77
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 4.13
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 5.2
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 5.12
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 6.8
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 5.46
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 4.86
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 4.26
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 4.2
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 2.87
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 1.51
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": -12.72
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 10.03
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 3.75
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 2.52
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": -1.12
+    },
+    {
+      "indicador": "PIB_CREC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": -1.58
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 1929.78
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 2315.52
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 2575.6
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 2870.02
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 3041.44
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 2996.01
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 3035.87
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 4048.4
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 4206.86
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 4203.15
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 3580.97
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 4010.76
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 4219.46
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 4274.71
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 4421.17
+    },
+    {
+      "indicador": "PIB_PC",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 5147.81
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 19649723722
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 23963164697
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 27084497482
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 30659338886
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 32996188017
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 33000198249
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 33941126194
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 45927439595
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 48414038842
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 49056643589
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 42313784081
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 47877892402
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 50959081954
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 52340206946
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 54881327453
+    },
+    {
+      "indicador": "PIB_USD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 64768947525
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 10182345
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 10348929
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 10515807
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 10682608
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 10848888
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 11014705
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 11180020
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 11344587
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 11508368
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 11671386
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 11816299
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 11937360
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 12077154
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 12244159
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 12413315
+    },
+    {
+      "indicador": "POBLACION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 12581843
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2016,
+      "valor": 15.54
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2017,
+      "valor": 23.86
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2018,
+      "valor": 20.33
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2019,
+      "valor": 10.89
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2020,
+      "valor": 14.69
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2021,
+      "valor": 8.92
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2022,
+      "valor": 11.54
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2023,
+      "valor": 17.23
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2024,
+      "valor": 10.35
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2025,
+      "valor": 16.31
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2016,
+      "valor": 31.63
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2017,
+      "valor": 33.43
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2018,
+      "valor": 26.59
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2019,
+      "valor": 24.01
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2020,
+      "valor": 26.76
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2021,
+      "valor": 28.93
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2022,
+      "valor": 20.36
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2023,
+      "valor": 31.67
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2024,
+      "valor": 23.43
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2025,
+      "valor": 23.48
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2016,
+      "valor": 22.28
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2017,
+      "valor": 20.42
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2018,
+      "valor": 12.9
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2019,
+      "valor": 13.52
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2020,
+      "valor": 15.43
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2021,
+      "valor": 10.73
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2022,
+      "valor": 13.57
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2023,
+      "valor": 11.22
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2024,
+      "valor": 16.54
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2025,
+      "valor": 14.36
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2016,
+      "valor": 16.72
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2017,
+      "valor": 19.78
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2018,
+      "valor": 20.25
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2019,
+      "valor": 16.65
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2020,
+      "valor": 11.05
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2021,
+      "valor": 10.43
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2022,
+      "valor": 12.02
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2023,
+      "valor": 12.86
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2024,
+      "valor": 16.1
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2025,
+      "valor": 19.67
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2016,
+      "valor": 18.77
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2017,
+      "valor": 18.59
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2018,
+      "valor": 16.58
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2019,
+      "valor": 12.33
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2020,
+      "valor": 17.74
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2021,
+      "valor": 11.01
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2022,
+      "valor": 13.87
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2023,
+      "valor": 7.6
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2024,
+      "valor": 9.76
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2025,
+      "valor": 19.65
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2016,
+      "valor": 22.62
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2017,
+      "valor": 18.42
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2018,
+      "valor": 12.21
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2019,
+      "valor": 9.65
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2020,
+      "valor": 15.75
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2021,
+      "valor": 22.26
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2022,
+      "valor": 19.71
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2023,
+      "valor": 13.17
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2024,
+      "valor": 9.82
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2025,
+      "valor": 18.82
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2016,
+      "valor": 46.69
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2017,
+      "valor": 37.36
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2018,
+      "valor": 32.62
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2019,
+      "valor": 21.14
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2020,
+      "valor": 39.82
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2021,
+      "valor": 29.81
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2022,
+      "valor": 34.56
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2023,
+      "valor": 28.71
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2024,
+      "valor": 21.87
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2025,
+      "valor": 33.4
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2016,
+      "valor": 10.99
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2017,
+      "valor": 8.14
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2018,
+      "valor": 6.94
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2019,
+      "valor": 6.14
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2020,
+      "valor": 4.27
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2021,
+      "valor": 3.36
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2022,
+      "valor": 5.53
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2023,
+      "valor": 3.87
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2024,
+      "valor": 5.92
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2025,
+      "valor": 8.8
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2016,
+      "valor": 10.75
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2017,
+      "valor": 15.75
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2018,
+      "valor": 7.98
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2019,
+      "valor": 12.44
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2020,
+      "valor": 17.11
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2021,
+      "valor": 12.3
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2022,
+      "valor": 9.92
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2023,
+      "valor": 11.05
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2024,
+      "valor": 10.74
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2025,
+      "valor": 19.0
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 19.16
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 18.79
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 15.79
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 13.23
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 13.86
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 11.2
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 12.71
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 12.12
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 13.26
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 16.7
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2016,
+      "valor": 36.79
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2017,
+      "valor": 36.82
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2018,
+      "valor": 34.44
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2019,
+      "valor": 27.86
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2020,
+      "valor": 28.25
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2021,
+      "valor": 22.31
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2022,
+      "valor": 25.25
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2023,
+      "valor": 25.88
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2024,
+      "valor": 29.49
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2025,
+      "valor": 31.53
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2016,
+      "valor": 10.85
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2017,
+      "valor": 10.35
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2018,
+      "valor": 7.12
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2019,
+      "valor": 6.49
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2020,
+      "valor": 7.27
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2021,
+      "valor": 6.14
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2022,
+      "valor": 7.06
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2023,
+      "valor": 5.95
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2024,
+      "valor": 6.05
+    },
+    {
+      "indicador": "POB_EXT",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2025,
+      "valor": 10.17
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 6.9
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 7.9
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 6.8
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 5.6
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 6.2
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 7.2
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 6.4
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 4.7
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 3.1
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 4.2
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 3.1
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 3.3
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 2.8
+    },
+    {
+      "indicador": "POB_INT_300",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 2.1
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2016,
+      "valor": 42.13
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2017,
+      "valor": 50.11
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2018,
+      "valor": 45.24
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2019,
+      "valor": 37.4
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2020,
+      "valor": 40.71
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2021,
+      "valor": 30.33
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2022,
+      "valor": 42.59
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2023,
+      "valor": 45.01
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2024,
+      "valor": 35.94
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Beni",
+      "anio": 2025,
+      "valor": 51.66
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2016,
+      "valor": 60.39
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2017,
+      "valor": 56.09
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2018,
+      "valor": 51.83
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2019,
+      "valor": 53.83
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2020,
+      "valor": 56.24
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2021,
+      "valor": 52.42
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2022,
+      "valor": 49.22
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2023,
+      "valor": 58.11
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2024,
+      "valor": 50.0
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Chuquisaca",
+      "anio": 2025,
+      "valor": 52.43
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2016,
+      "valor": 48.23
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2017,
+      "valor": 45.97
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2018,
+      "valor": 39.21
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2019,
+      "valor": 41.16
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2020,
+      "valor": 46.76
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2021,
+      "valor": 37.22
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2022,
+      "valor": 39.48
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2023,
+      "valor": 41.5
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2024,
+      "valor": 41.7
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Cochabamba",
+      "anio": 2025,
+      "valor": 43.87
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2016,
+      "valor": 43.44
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2017,
+      "valor": 48.86
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2018,
+      "valor": 49.7
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2019,
+      "valor": 43.47
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2020,
+      "valor": 39.58
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2021,
+      "valor": 39.42
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2022,
+      "valor": 39.48
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2023,
+      "valor": 43.3
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2024,
+      "valor": 45.51
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "La Paz",
+      "anio": 2025,
+      "valor": 50.8
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2016,
+      "valor": 44.95
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2017,
+      "valor": 47.46
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2018,
+      "valor": 43.21
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2019,
+      "valor": 36.34
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2020,
+      "valor": 40.51
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2021,
+      "valor": 35.9
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2022,
+      "valor": 40.27
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2023,
+      "valor": 32.33
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2024,
+      "valor": 37.23
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Oruro",
+      "anio": 2025,
+      "valor": 53.83
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2016,
+      "valor": 48.38
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2017,
+      "valor": 39.4
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2018,
+      "valor": 39.84
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2019,
+      "valor": 31.66
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2020,
+      "valor": 43.09
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2021,
+      "valor": 45.48
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2022,
+      "valor": 45.67
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2023,
+      "valor": 41.0
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2024,
+      "valor": 33.4
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Pando",
+      "anio": 2025,
+      "valor": 43.78
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2016,
+      "valor": 68.23
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2017,
+      "valor": 57.72
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2018,
+      "valor": 58.77
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2019,
+      "valor": 45.51
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2020,
+      "valor": 64.76
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2021,
+      "valor": 57.82
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2022,
+      "valor": 58.35
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2023,
+      "valor": 52.52
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2024,
+      "valor": 47.44
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Potosí",
+      "anio": 2025,
+      "valor": 54.77
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2016,
+      "valor": 30.33
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2017,
+      "valor": 26.08
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2018,
+      "valor": 25.17
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2019,
+      "valor": 24.91
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2020,
+      "valor": 22.73
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2021,
+      "valor": 25.15
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2022,
+      "valor": 26.53
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2023,
+      "valor": 20.33
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2024,
+      "valor": 25.84
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Santa Cruz",
+      "anio": 2025,
+      "valor": 32.82
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2016,
+      "valor": 34.3
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2017,
+      "valor": 40.25
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2018,
+      "valor": 31.64
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2019,
+      "valor": 37.8
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2020,
+      "valor": 42.0
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2021,
+      "valor": 36.61
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2022,
+      "valor": 31.14
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2023,
+      "valor": 37.7
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2024,
+      "valor": 31.49
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Departamento",
+      "desagregacion": "Tarija",
+      "anio": 2025,
+      "valor": 44.26
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 43.3
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 42.78
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 40.52
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 37.71
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 39.34
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 36.56
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 37.7
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 37.33
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 38.09
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 44.72
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2016,
+      "valor": 59.1
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2017,
+      "valor": 59.95
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2018,
+      "valor": 59.45
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2019,
+      "valor": 51.11
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2020,
+      "valor": 54.12
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2021,
+      "valor": 47.43
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2022,
+      "valor": 49.05
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2023,
+      "valor": 53.0
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2024,
+      "valor": 52.93
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Rural",
+      "anio": 2025,
+      "valor": 58.06
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2016,
+      "valor": 35.84
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2017,
+      "valor": 34.75
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2018,
+      "valor": 31.74
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2019,
+      "valor": 31.53
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2020,
+      "valor": 32.57
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2021,
+      "valor": 31.62
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2022,
+      "valor": 32.59
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2023,
+      "valor": 30.3
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2024,
+      "valor": 31.49
+    },
+    {
+      "indicador": "POB_MOD",
+      "tipoDesagregacion": "Área",
+      "desagregacion": "Urbana",
+      "anio": 2025,
+      "valor": 38.84
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 66.41
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 66.83
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 67.26
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 67.67
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 68.04
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 68.4
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 68.74
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 69.08
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 69.41
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 69.73
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 70.04
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 70.35
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 70.64
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 70.92
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 71.24
+    },
+    {
+      "indicador": "POB_URBANA",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 71.56
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 4.89
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 4.35
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 4.1
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 3.92
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 3.57
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 3.61
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 3.67
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 3.07
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 2.87
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 2.72
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 2.66
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 2.96
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 2.86
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 2.77
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 2.31
+    },
+    {
+      "indicador": "REMESAS_PIB",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 1.92
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 9730683979
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 11994673115
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 13924289443
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 14429068711
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 15129277524
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 13049620686
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": 10053627485
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": 10245969450
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": 8929614183
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": 6455449942
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": 5247234669
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": 4730168840
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": 3752070997
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": 1799951503
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": 1977025889
+    },
+    {
+      "indicador": "RESERVAS",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": 579906700
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": -0.09
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": -0.99
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 1.59
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 1.17
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": -2.11
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": -3.72
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": -2.76
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": -4.11
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": -4.97
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": -5.76
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": -11.31
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": -7.14
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": -5.04
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": -8.35
+    },
+    {
+      "indicador": "RES_FISCAL",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": -9.53
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": -0.41
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": -0.58
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": -0.7
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": -0.59
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": -0.64
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": -0.75
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": -0.76
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": -0.81
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": -0.83
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": -0.82
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": -0.81
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": -0.95
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": -0.98
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": -0.94
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": -0.99
+    },
+    {
+      "indicador": "WGI_CORRUPCION",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": -1.19
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2010,
+      "valor": 0.16
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2011,
+      "valor": 0.05
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2012,
+      "valor": 0.01
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2013,
+      "valor": 0.01
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2014,
+      "valor": 0.07
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2015,
+      "valor": 0.01
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2016,
+      "valor": -0.04
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2017,
+      "valor": -0.07
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2018,
+      "valor": -0.13
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2019,
+      "valor": -0.31
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2020,
+      "valor": -0.19
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2021,
+      "valor": -0.16
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2022,
+      "valor": -0.21
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2023,
+      "valor": -0.26
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2024,
+      "valor": -0.27
+    },
+    {
+      "indicador": "WGI_VOZ",
+      "tipoDesagregacion": "Nacional",
+      "desagregacion": "Bolivia",
+      "anio": 2025,
+      "valor": -0.17
+    }
+  ]
+}

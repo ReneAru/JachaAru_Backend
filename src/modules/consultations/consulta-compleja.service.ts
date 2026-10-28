@@ -1,97 +1,86 @@
-import { Injectable, NotFoundException, Logger } from '@nestjs/common';
+import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { ConsultaCompleja } from '../../entities/consulta-compleja.entity';
-import { CreateConsultaComplejaDto, UpdateConsultaComplejaDto } from '../../dto/consulta.dto';
+import { RespuestaConsultaCompleja } from '../../entities/respuesta-consulta-compleja.entity';
+import { Categoria } from '../../entities/categoria.entity';
+import { Investigador } from '../../entities/investigador.entity';
+import { CreateConsultaComplejaDto } from '../../dto/consulta.dto';
+import { AuthUser } from '../../common/auth.decorators';
+import { ConsultaBaseService } from './consulta-base.service';
+import { AsignacionService } from './asignacion.service';
+import { NotificacionesService } from '../notificaciones/notificaciones.service';
 
+/** Consulta compleja: pedido en texto libre que requiere procesamiento a medida. */
 @Injectable()
-export class ConsultaComplejaService {
-  private readonly logger = new Logger(ConsultaComplejaService.name);
+export class ConsultaComplejaService extends ConsultaBaseService<
+  ConsultaCompleja,
+  RespuestaConsultaCompleja
+> {
+  protected readonly label = 'Consulta compleja';
+  protected readonly tipo = 'complejas' as const;
+  protected readonly relations = ['usuario', 'investigador'];
+  protected readonly respuestaFk = 'consultaComplejaId';
+  protected readonly conInvestigador = true;
 
   constructor(
-    @InjectRepository(ConsultaCompleja)
-    private consultaComplejaRepository: Repository<ConsultaCompleja>,
-  ) {}
-
-  async findAll(): Promise<ConsultaCompleja[]> {
-    this.logger.debug('Fetching all complex consultations');
-    return await this.consultaComplejaRepository.find({
-      relations: ['usuario', 'investigador'],
-      order: { startDate: 'DESC' },
-    });
+    @InjectRepository(ConsultaCompleja) repo: Repository<ConsultaCompleja>,
+    @InjectRepository(RespuestaConsultaCompleja)
+    respuestaRepo: Repository<RespuestaConsultaCompleja>,
+    @InjectRepository(Categoria) private categoriaRepo: Repository<Categoria>,
+    @InjectRepository(Investigador)
+    private investigadorRepo: Repository<Investigador>,
+    private asignacion: AsignacionService,
+    notificaciones: NotificacionesService,
+  ) {
+    super(repo, respuestaRepo, notificaciones);
   }
 
-  async findByUser(usuarioId: number): Promise<ConsultaCompleja[]> {
-    this.logger.debug(`Fetching complex consultations for user ID: ${usuarioId}`);
-    return await this.consultaComplejaRepository.find({
-      where: { usuarioId },
-      relations: ['usuario', 'investigador'],
-      order: { startDate: 'DESC' },
-    });
-  }
-
-  async findByInvestigador(investigadorId: number): Promise<ConsultaCompleja[]> {
-    this.logger.debug(`Fetching complex consultations for investigator ID: ${investigadorId}`);
-    return await this.consultaComplejaRepository.find({
-      where: { investigadorId },
-      relations: ['usuario', 'investigador'],
-      order: { startDate: 'DESC' },
-    });
-  }
-
-  async findOne(id: number): Promise<ConsultaCompleja> {
-    this.logger.debug(`Fetching complex consultation with ID: ${id}`);
-    const consulta = await this.consultaComplejaRepository.findOne({
-      where: { id },
-      relations: ['usuario', 'investigador', 'respuestas'],
-    });
-
-    if (!consulta) {
-      this.logger.warn(`Complex consultation not found with ID: ${id}`);
-      throw new NotFoundException(`Complex consultation with ID ${id} not found`);
+  async create(
+    dto: CreateConsultaComplejaDto,
+    user: AuthUser,
+  ): Promise<ConsultaCompleja> {
+    if (
+      dto.categoriaId &&
+      !(await this.categoriaRepo.exists({ where: { id: dto.categoriaId } }))
+    ) {
+      throw new NotFoundException(`Categoría ${dto.categoriaId} no encontrada`);
     }
-
-    return consulta;
-  }
-
-  async create(createConsultaComplejaDto: CreateConsultaComplejaDto): Promise<ConsultaCompleja> {
-    this.logger.debug(`Creating new complex consultation for user ID: ${createConsultaComplejaDto.usuarioId}`);
-    
-    const consulta = this.consultaComplejaRepository.create(createConsultaComplejaDto);
-    const savedConsulta = await this.consultaComplejaRepository.save(consulta);
-    
-    this.logger.log(`Complex consultation created successfully (ID: ${savedConsulta.id})`);
-    return this.findOne(savedConsulta.id);
-  }
-
-  async update(id: number, updateConsultaComplejaDto: UpdateConsultaComplejaDto): Promise<ConsultaCompleja> {
-    this.logger.debug(`Updating complex consultation ID: ${id}`);
-    
-    const consulta = await this.findOne(id);
-    
-    Object.assign(consulta, updateConsultaComplejaDto);
-    const updatedConsulta = await this.consultaComplejaRepository.save(consulta);
-    
-    this.logger.log(`Complex consultation updated successfully (ID: ${updatedConsulta.id})`);
-    return this.findOne(updatedConsulta.id);
-  }
-
-  async remove(id: number): Promise<void> {
-    this.logger.debug(`Soft deleting complex consultation ID: ${id}`);
-    
-    const consulta = await this.findOne(id);
-    
-    try {
-      const result = await this.consultaComplejaRepository.softDelete(id);
-      
-      if (result.affected === 0) {
-        throw new NotFoundException(`Complex consultation with ID ${id} not found`);
-      }
-      
-      this.logger.log(`Complex consultation soft deleted successfully with ID: ${id}`);
-    } catch (error) {
-      this.logger.error(`Error deleting complex consultation ID ${id}: ${error.message}`);
-      throw error;
+    if (
+      dto.investigadorId &&
+      !(await this.investigadorRepo.exists({
+        where: { id: dto.investigadorId },
+      }))
+    ) {
+      throw new NotFoundException(
+        `Investigador ${dto.investigadorId} no encontrado`,
+      );
     }
+    const investigadorId =
+      dto.investigadorId ??
+      (await this.asignacion.investigadorParaCategoria(dto.categoriaId));
+
+    const consulta = await this.repo.save(
+      this.repo.create({
+        consulta: dto.consulta.trim(),
+        categoriaId: dto.categoriaId ?? null,
+        usuarioId: user.id,
+        investigadorId,
+        startDate: new Date().toISOString().slice(0, 10) as unknown as Date,
+        endDate: (dto.endDate ?? null) as unknown as Date,
+      }),
+    );
+    const creada = await this.findOneFor(consulta.id, user);
+    this.notificaciones.consultaAsignada(
+      this.tipo,
+      creada.id,
+      investigadorId,
+      this.resumen(creada),
+    );
+    return creada;
+  }
+
+  private resumen(c: ConsultaCompleja): string {
+    return `«${c.consulta}». Solicitante: ${c.usuario.nombres} ${c.usuario.apellidos}.`;
   }
 }

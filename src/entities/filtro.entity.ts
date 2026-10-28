@@ -1,4 +1,11 @@
-import { Entity, Column, ManyToOne, JoinColumn, OneToMany, Index } from 'typeorm';
+import {
+  Entity,
+  Column,
+  ManyToOne,
+  JoinColumn,
+  OneToMany,
+  Index,
+} from 'typeorm';
 import { BaseEntity } from './base.entity';
 import { Categoria } from './categoria.entity';
 import { Tema } from './tema.entity';
@@ -39,6 +46,18 @@ export class Filtro extends BaseEntity {
 
   @Column({ name: 'ficha_metodologica_id' })
   fichaMetodologicaId: number;
+
+  @Column({
+    type: 'numeric',
+    precision: 20,
+    scale: 4,
+    nullable: true,
+    transformer: {
+      to: (v: number | null) => v,
+      from: (v: string | null) => (v === null ? null : Number(v)),
+    },
+  })
+  valor: number | null;
 
   @ManyToOne(() => Categoria)
   @JoinColumn({ name: 'categoria_id' })

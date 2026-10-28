@@ -1,0 +1,60 @@
+# Jacha Aru en un solo servidor: base de datos, API, web (nginx) y correo temporal.
+# Solo el servicio web se publica; el resto queda en la red interna.
+name: jacha-aru
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    mem_limit: 512m
+
+  api:
+    image: jacha-aru-api:${VERSION}
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      PORT: 3000
+      NODE_ENV: production
+    depends_on:
+      db:
+        condition: service_healthy
+    mem_limit: 512m
+
+  web:
+    image: jacha-aru-web:${VERSION}
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:${WEB_PORT:-8470}:80"
+    depends_on:
+      - api
+    mem_limit: 64m
+
+  # Correo temporal: captura los mensajes sin enviarlos; bandeja en /correo/.
+  mailpit:
+    image: axllent/mailpit:v1.27
+    restart: unless-stopped
+    environment:
+      MP_WEBROOT: /correo/
+      MP_UI_AUTH: ${MAILPIT_UI_AUTH}
+      MP_MAX_MESSAGES: 2000
+      MP_DATABASE: /data/mailpit.db
+    volumes:
+      - mail-data:/data
+    mem_limit: 128m
+
+volumes:
+  db-data:
+  mail-data:

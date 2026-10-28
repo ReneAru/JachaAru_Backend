@@ -5,7 +5,7 @@ import { Filtro } from './filtro.entity';
 
 @Entity('ficha_metodologica')
 export class FichaMetodologica extends BaseEntity {
-  @Column({ type: 'varchar', length: 200 })
+  @Column({ type: 'varchar', length: 300 })
   titulo: string;
 
   @Column({ type: 'text', nullable: true })

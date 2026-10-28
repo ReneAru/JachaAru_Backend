@@ -1,4 +1,11 @@
-import { Entity, Column, ManyToOne, OneToMany, JoinColumn, Index } from 'typeorm';
+import {
+  Entity,
+  Column,
+  ManyToOne,
+  OneToMany,
+  JoinColumn,
+  Index,
+} from 'typeorm';
 import { BaseEntity } from './base.entity';
 import { Categoria } from './categoria.entity';
 import { IndicadorTema } from './indicador-tema.entity';
@@ -17,15 +24,9 @@ export class Tema extends BaseEntity {
   @JoinColumn({ name: 'categoria_id' })
   categoria: Categoria;
 
-  @OneToMany(() => IndicadorTema, (indicadorTema) => indicadorTema.tema, {
-    cascade: true,
-    onDelete: 'CASCADE',
-  })
+  @OneToMany(() => IndicadorTema, (indicadorTema) => indicadorTema.tema)
   indicadorTemas: IndicadorTema[];
 
-  @OneToMany(() => Filtro, (filtro) => filtro.tema, {
-    cascade: true,
-    onDelete: 'CASCADE',
-  })
+  @OneToMany(() => Filtro, (filtro) => filtro.tema)
   filtros: Filtro[];
 }

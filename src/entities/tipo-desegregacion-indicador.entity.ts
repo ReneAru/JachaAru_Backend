@@ -1,9 +1,10 @@
-import { Entity, Column, ManyToOne, JoinColumn } from 'typeorm';
+import { Entity, Column, ManyToOne, JoinColumn, Unique } from 'typeorm';
 import { BaseEntity } from './base.entity';
 import { Indicador } from './indicador.entity';
 import { TipoDesegregacion } from './tipo-desegregacion.entity';
 
 @Entity('tipo_desegregacion_indicador')
+@Unique(['indicadorId', 'tipoDesegregacionId'])
 export class TipoDesegregacionIndicador extends BaseEntity {
   @Column({ name: 'indicador_id' })
   indicadorId: number;

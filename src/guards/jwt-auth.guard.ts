@@ -1,55 +1,64 @@
-import { Injectable, CanActivate, ExecutionContext, UnauthorizedException, Logger } from '@nestjs/common';
+import {
+  Injectable,
+  CanActivate,
+  ExecutionContext,
+  UnauthorizedException,
+} from '@nestjs/common';
+import { Reflector } from '@nestjs/core';
 import { JwtService } from '@nestjs/jwt';
 import { Request } from 'express';
+import { IS_PUBLIC_KEY, AuthUser } from '../common/auth.decorators';
 
+interface JwtPayload {
+  sub: number;
+  mail: string;
+  rol: AuthUser['rol'];
+  inv?: number | null;
+}
+
+/**
+ * Guard global: exige un token Bearer válido salvo en rutas marcadas con @Public().
+ * En rutas públicas, si llega un token válido igualmente se carga el usuario.
+ */
 @Injectable()
 export class JwtAuthGuard implements CanActivate {
-  private readonly logger = new Logger(JwtAuthGuard.name);
-
-  constructor(private jwtService: JwtService) {}
+  constructor(
+    private jwtService: JwtService,
+    private reflector: Reflector,
+  ) {}
 
   async canActivate(context: ExecutionContext): Promise<boolean> {
-    const request = context.switchToHttp().getRequest();
-    const token = this.extractTokenFromHeader(request);
-    
-    this.logger.debug(`Request to ${request.method} ${request.url}`);
-    this.logger.debug(`Authorization header: ${request.headers.authorization ? 'Present' : 'Missing'}`);
-    
+    const isPublic = this.reflector.getAllAndOverride<boolean>(IS_PUBLIC_KEY, [
+      context.getHandler(),
+      context.getClass(),
+    ]);
+    const request = context
+      .switchToHttp()
+      .getRequest<Request & { user?: AuthUser }>();
+    const token = this.extractToken(request);
+
     if (!token) {
-      this.logger.warn(`Authentication failed: No token provided for ${request.method} ${request.url}`);
-      this.logger.debug(`Headers received: ${JSON.stringify(request.headers, null, 2)}`);
-      throw new UnauthorizedException('No token provided');
+      if (isPublic) return true;
+      throw new UnauthorizedException('Token requerido');
     }
-    
+
     try {
-      this.logger.debug(`Verifying JWT token: ${token.substring(0, 20)}...`);
-      const payload = await this.jwtService.verifyAsync(token, {
-        secret: process.env.JWT_SECRET || 'jacha-aru-secret',
-      });
-      
-      this.logger.debug(`JWT verification successful for user: ${payload.sub} (${payload.mail})`);
-      request['user'] = payload;
-    } catch (error) {
-      this.logger.error(`JWT verification failed: ${error.message}`);
-      this.logger.debug(`Token that failed: ${token.substring(0, 50)}...`);
-      this.logger.debug(`JWT Secret being used: ${(process.env.JWT_SECRET || 'jacha-aru-secret').substring(0, 10)}...`);
-      throw new UnauthorizedException('Invalid token');
+      const payload = await this.jwtService.verifyAsync<JwtPayload>(token);
+      request.user = {
+        id: payload.sub,
+        mail: payload.mail,
+        rol: payload.rol,
+        investigadorId: payload.inv ?? null,
+      };
+    } catch {
+      if (isPublic) return true;
+      throw new UnauthorizedException('Token inválido o expirado');
     }
-    
     return true;
   }
 
-  private extractTokenFromHeader(request: Request): string | undefined {
-    const authHeader = request.headers.authorization;
-    this.logger.debug(`Processing auth header: ${authHeader}`);
-    
-    if (!authHeader) {
-      return undefined;
-    }
-    
-    const [type, token] = authHeader.split(' ');
-    this.logger.debug(`Auth type: "${type}", Token present: ${token ? 'Yes' : 'No'}`);
-    
+  private extractToken(request: Request): string | undefined {
+    const [type, token] = request.headers.authorization?.split(' ') ?? [];
     return type === 'Bearer' ? token : undefined;
   }
 }

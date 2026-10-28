@@ -1,9 +1,10 @@
-import { Entity, Column, ManyToOne, JoinColumn } from 'typeorm';
+import { Entity, Column, ManyToOne, JoinColumn, Unique } from 'typeorm';
 import { BaseEntity } from './base.entity';
 import { Categoria } from './categoria.entity';
 import { Investigador } from './investigador.entity';
 
 @Entity('investigador_area')
+@Unique(['investigadorId', 'categoriaId'])
 export class InvestigadorArea extends BaseEntity {
   @Column({ name: 'categoria_id' })
   categoriaId: number;

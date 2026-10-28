@@ -1,10 +1,17 @@
-import { IsEmail, IsString, MinLength, IsOptional } from 'class-validator';
+import {
+  IsEmail,
+  IsString,
+  MinLength,
+  MaxLength,
+  IsOptional,
+  IsNotEmpty,
+} from 'class-validator';
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 
 export class LoginDto {
   @ApiProperty({
     description: 'User email address',
-    example: 'john.doe@example.com'
+    example: 'john.doe@example.com',
   })
   @IsEmail()
   mail: string;
@@ -12,31 +19,35 @@ export class LoginDto {
   @ApiProperty({
     description: 'User password (minimum 6 characters)',
     example: 'password123',
-    minLength: 6
+    minLength: 6,
   })
   @IsString()
-  @MinLength(6)
+  @IsNotEmpty()
   pass: string;
 }
 
 export class RegisterDto {
   @ApiProperty({
     description: 'First name(s)',
-    example: 'John'
+    example: 'John',
   })
   @IsString()
+  @MinLength(2)
+  @MaxLength(50)
   nombres: string;
 
   @ApiProperty({
     description: 'Last name(s)',
-    example: 'Doe'
+    example: 'Doe',
   })
   @IsString()
+  @MinLength(2)
+  @MaxLength(50)
   apellidos: string;
 
   @ApiProperty({
     description: 'User email address',
-    example: 'john.doe@example.com'
+    example: 'john.doe@example.com',
   })
   @IsEmail()
   mail: string;
@@ -44,7 +55,7 @@ export class RegisterDto {
   @ApiProperty({
     description: 'User password (minimum 6 characters)',
     example: 'password123',
-    minLength: 6
+    minLength: 6,
   })
   @IsString()
   @MinLength(6)
@@ -52,7 +63,7 @@ export class RegisterDto {
 
   @ApiPropertyOptional({
     description: 'Google account ID for OAuth integration',
-    example: '1234567890'
+    example: '1234567890',
   })
   @IsOptional()
   @IsString()
@@ -60,7 +71,7 @@ export class RegisterDto {
 
   @ApiPropertyOptional({
     description: 'Telegram account ID for notifications',
-    example: '@johndoe'
+    example: '@johndoe',
   })
   @IsOptional()
   @IsString()
@@ -74,19 +85,22 @@ export class AuthResponseDto {
       id: 1,
       nombres: 'John',
       apellidos: 'Doe',
-      mail: 'john.doe@example.com'
-    }
+      mail: 'john.doe@example.com',
+    },
   })
   user: {
     id: number;
     nombres: string;
     apellidos: string;
     mail: string;
+    rol: string;
+    investigadorId: number | null;
   };
 
   @ApiProperty({
     description: 'JWT access token',
-    example: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsIm1haWwiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImlhdCI6MTYzMjE2MjAwMCwiZXhwIjoxNjMyNzY2ODAwfQ.abc123...'
+    example:
+      'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsIm1haWwiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImlhdCI6MTYzMjE2MjAwMCwiZXhwIjoxNjMyNzY2ODAwfQ.abc123...',
   })
   access_token: string;
 }

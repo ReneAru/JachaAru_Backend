@@ -99,4 +99,12 @@ export class ConsultaRapidaController {
   remove(@Param('id', ParseIntPipe) id: number): Promise<void> {
     return this.service.remove(id);
   }
+
+  @Get(':id/historial')
+  historial(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ) {
+    return this.service.findHistorial(id, user);
+  }
 }

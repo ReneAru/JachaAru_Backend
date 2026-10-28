@@ -1,6 +1,6 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { Repository } from 'typeorm';
+import { DataSource, Repository } from 'typeorm';
 import { ConsultaRapida } from '../../entities/consulta-rapida.entity';
 import { RespuestaConsultaRapida } from '../../entities/respuesta-consulta-rapida.entity';
 import { Filtro } from '../../entities/filtro.entity';
@@ -56,8 +56,9 @@ export class ConsultaRapidaService extends ConsultaBaseService<
     respuestaRepo: Repository<RespuestaConsultaRapida>,
     @InjectRepository(Filtro) private filtroRepo: Repository<Filtro>,
     notificaciones: NotificacionesService,
+    dataSource: DataSource,
   ) {
-    super(repo, respuestaRepo, notificaciones);
+    super(repo, respuestaRepo, notificaciones, dataSource);
   }
 
   async create(
@@ -89,7 +90,14 @@ export class ConsultaRapidaService extends ConsultaBaseService<
         estado: conDato ? EstadoConsulta.RESPONDIDA : EstadoConsulta.PENDIENTE,
       }),
     );
+    await this.alCrear(consulta.id, user, null);
     if (conDato) {
+      await this.registrar(
+        consulta.id,
+        null,
+        'respuesta',
+        'Respuesta automática con el dato del catálogo',
+      );
       await this.respuestaRepo.save(
         this.respuestaRepo.create({
           consultaRapidaId: consulta.id,

@@ -18,6 +18,7 @@ import {
   CreateConsultaComplejaDto,
   UpdateConsultaDto,
   CreateRespuestaDto,
+  CreateMensajeDto,
 } from '../../dto/consulta.dto';
 import { ConsultaCompleja } from '../../entities/consulta-compleja.entity';
 import { RespuestaConsultaCompleja } from '../../entities/respuesta-consulta-compleja.entity';
@@ -98,5 +99,57 @@ export class ConsultaComplejaController {
   @HttpCode(HttpStatus.NO_CONTENT)
   remove(@Param('id', ParseIntPipe) id: number): Promise<void> {
     return this.service.remove(id);
+  }
+
+  @Get(':id/historial')
+  historial(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ) {
+    return this.service.findHistorial(id, user);
+  }
+
+  @Get(':id/mensajes')
+  mensajes(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ) {
+    return this.service.findMensajes(id, user);
+  }
+
+  @Post(':id/mensajes')
+  addMensaje(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: CreateMensajeDto,
+    @CurrentUser() user: AuthUser,
+  ) {
+    return this.service.addMensaje(id, dto, user);
+  }
+
+  @Get(':id/colaboradores')
+  colaboradores(
+    @Param('id', ParseIntPipe) id: number,
+    @CurrentUser() user: AuthUser,
+  ) {
+    return this.service.findColaboradores(id, user);
+  }
+
+  @Post(':id/colaboradores/:investigadorId')
+  addColaborador(
+    @Param('id', ParseIntPipe) id: number,
+    @Param('investigadorId', ParseIntPipe) investigadorId: number,
+    @CurrentUser() user: AuthUser,
+  ) {
+    return this.service.addColaborador(id, investigadorId, user);
+  }
+
+  @Delete(':id/colaboradores/:investigadorId')
+  @HttpCode(HttpStatus.NO_CONTENT)
+  removeColaborador(
+    @Param('id', ParseIntPipe) id: number,
+    @Param('investigadorId', ParseIntPipe) investigadorId: number,
+    @CurrentUser() user: AuthUser,
+  ): Promise<void> {
+    return this.service.removeColaborador(id, investigadorId, user);
   }
 }

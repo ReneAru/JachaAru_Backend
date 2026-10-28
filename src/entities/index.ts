@@ -23,3 +23,8 @@ export { RespuestaConsultaCompleja } from './respuesta-consulta-compleja.entity'
 export { RespuestaConsultaFiltro } from './respuesta-consulta-filtro.entity';
 export { RespuestaConsultaRapida } from './respuesta-consulta-rapida.entity';
 export { EstadoConsulta } from './consulta-estado';
+export { Prioridad } from './ticket';
+export type { TipoTicket } from './ticket';
+export { MensajeConsulta } from './mensaje-consulta.entity';
+export { ColaboradorConsulta } from './colaborador-consulta.entity';
+export { EventoConsulta } from './evento-consulta.entity';

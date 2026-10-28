@@ -1,6 +1,6 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { Repository } from 'typeorm';
+import { DataSource, Repository } from 'typeorm';
 import { ConsultaFiltro } from '../../entities/consulta-filtro.entity';
 import { RespuestaConsultaFiltro } from '../../entities/respuesta-consulta-filtro.entity';
 import { Filtro } from '../../entities/filtro.entity';
@@ -37,8 +37,9 @@ export class ConsultaFiltroService extends ConsultaBaseService<
     private investigadorRepo: Repository<Investigador>,
     private asignacion: AsignacionService,
     notificaciones: NotificacionesService,
+    dataSource: DataSource,
   ) {
-    super(repo, respuestaRepo, notificaciones);
+    super(repo, respuestaRepo, notificaciones, dataSource);
   }
 
   async create(
@@ -71,16 +72,29 @@ export class ConsultaFiltroService extends ConsultaBaseService<
         usuarioId: user.id,
         filtroId: filtro.id,
         investigadorId,
+        prioridad: dto.prioridad,
         startDate: new Date().toISOString().slice(0, 10) as unknown as Date,
         endDate: (dto.endDate ?? null) as unknown as Date,
       }),
     );
+    await this.alCrear(consulta.id, user, null);
+    if (investigadorId) {
+      await this.registrar(
+        consulta.id,
+        null,
+        'asignada',
+        dto.investigadorId
+          ? 'Elegido por el solicitante'
+          : 'Asignación automática por área',
+      );
+    }
     const creada = await this.findOneFor(consulta.id, user);
     this.notificaciones.consultaAsignada(
       this.tipo,
       creada.id,
       investigadorId,
       this.resumen(creada),
+      creada.codigo,
     );
     return creada;
   }

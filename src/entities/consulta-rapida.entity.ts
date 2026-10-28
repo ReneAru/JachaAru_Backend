@@ -13,6 +13,10 @@ export class ConsultaRapida extends BaseEntity {
   @Column({ name: 'filtro_id' })
   filtroId: number;
 
+  /** Código de ticket visible, p. ej. JA-2025-0042. */
+  @Column({ type: 'varchar', length: 20, nullable: true, unique: true })
+  codigo: string | null;
+
   @Column({
     type: 'enum',
     enum: EstadoConsulta,

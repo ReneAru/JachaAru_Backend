@@ -15,6 +15,7 @@ import { ConsultaRapidaService } from './consulta-rapida.service';
 import { ConsultaFiltroService } from './consulta-filtro.service';
 import { ConsultaComplejaService } from './consulta-compleja.service';
 import { AsignacionService } from './asignacion.service';
+import { VencimientosService } from './vencimientos.service';
 import { ConsultaRapidaController } from './consulta-rapida.controller';
 import { ConsultaFiltroController } from './consulta-filtro.controller';
 import { ConsultaComplejaController } from './consulta-compleja.controller';
@@ -46,6 +47,7 @@ import { ResumenController } from './resumen.controller';
     ConsultaFiltroService,
     ConsultaComplejaService,
     AsignacionService,
+    VencimientosService,
   ],
   exports: [
     ConsultaRapidaService,

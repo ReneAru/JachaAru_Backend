@@ -12,6 +12,7 @@ import {
 } from 'class-validator';
 import { Type } from 'class-transformer';
 import { EstadoConsulta } from '../entities/consulta-estado';
+import { Prioridad } from '../entities/ticket';
 
 // El solicitante siempre es el usuario del token: ningún DTO acepta usuarioId.
 
@@ -36,6 +37,10 @@ export class CreateConsultaFiltroDto {
   @IsOptional()
   @IsDateString()
   endDate?: string;
+  /** Prioridad sugerida por el solicitante; el equipo puede ajustarla. */
+  @IsOptional()
+  @IsEnum(Prioridad)
+  prioridad?: Prioridad;
 }
 
 export class CreateConsultaComplejaDto {
@@ -58,6 +63,10 @@ export class CreateConsultaComplejaDto {
   @IsOptional()
   @IsDateString()
   endDate?: string;
+  /** Prioridad sugerida por el solicitante; el equipo puede ajustarla. */
+  @IsOptional()
+  @IsEnum(Prioridad)
+  prioridad?: Prioridad;
 }
 
 /** Cambios que puede hacer el investigador asignado o un administrador. */
@@ -75,6 +84,14 @@ export class UpdateConsultaDto {
   @Type(() => Number)
   @IsInt()
   investigadorId?: number;
+  @IsOptional()
+  @IsEnum(Prioridad)
+  prioridad?: Prioridad;
+
+  /** Fecha de entrega comprometida (AAAA-MM-DD). */
+  @IsOptional()
+  @IsDateString()
+  fechaCompromiso?: string;
 }
 
 export class CreateRespuestaDto {
@@ -92,4 +109,11 @@ export class CreateRespuestaDto {
   @IsString()
   @MaxLength(5000)
   detalle?: string;
+}
+
+export class CreateMensajeDto {
+  @IsString()
+  @IsNotEmpty()
+  @MaxLength(2000)
+  texto: string;
 }

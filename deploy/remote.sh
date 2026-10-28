@@ -20,13 +20,13 @@ JWT_SECRET=$(rnd 64)
 JWT_EXPIRES_IN=24h
 APP_URL=http://$IP:8470
 CORS_ORIGINS=http://$IP:8470
-ADMIN_EMAIL=admin@jacha-aru.local
+ADMIN_EMAIL=fundacion@aru.org.bo
 ADMIN_PASSWORD=$(rnd 16)
 SMTP_HOST=
 SMTP_PORT=2525
 SMTP_USER=
 SMTP_PASS=
-SMTP_FROM=
+SMTP_FROM="Jacha Aru · Fundación ARU <fundacion@aru.org.bo>"
 TELEGRAM_BOT_TOKEN=
 ENV
   chmod 600 .env

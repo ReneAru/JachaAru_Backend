@@ -15,7 +15,7 @@ export class MailService {
     const host = config.get<string>('SMTP_HOST');
     this.from = config.get<string>(
       'SMTP_FROM',
-      'Jacha Aru <no-responder@jacha-aru.local>',
+      'Jacha Aru · Fundación ARU <fundacion@aru.org.bo>',
     );
     this.transport = host
       ? createTransport({

@@ -11,7 +11,7 @@ import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 export class LoginDto {
   @ApiProperty({
     description: 'User email address',
-    example: 'john.doe@example.com',
+    example: 'investigador@aru.org.bo',
   })
   @IsEmail()
   mail: string;
@@ -29,7 +29,7 @@ export class LoginDto {
 export class RegisterDto {
   @ApiProperty({
     description: 'First name(s)',
-    example: 'John',
+    example: 'Ana',
   })
   @IsString()
   @MinLength(2)
@@ -38,7 +38,7 @@ export class RegisterDto {
 
   @ApiProperty({
     description: 'Last name(s)',
-    example: 'Doe',
+    example: 'Quispe',
   })
   @IsString()
   @MinLength(2)
@@ -47,7 +47,7 @@ export class RegisterDto {
 
   @ApiProperty({
     description: 'User email address',
-    example: 'john.doe@example.com',
+    example: 'investigador@aru.org.bo',
   })
   @IsEmail()
   mail: string;
@@ -83,9 +83,9 @@ export class AuthResponseDto {
     description: 'User information',
     example: {
       id: 1,
-      nombres: 'John',
-      apellidos: 'Doe',
-      mail: 'john.doe@example.com',
+      nombres: 'Ana',
+      apellidos: 'Quispe',
+      mail: 'investigador@aru.org.bo',
     },
   })
   user: {

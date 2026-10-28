@@ -22,10 +22,11 @@ APP_URL=http://$IP:8470
 CORS_ORIGINS=http://$IP:8470
 ADMIN_EMAIL=admin@jacha-aru.local
 ADMIN_PASSWORD=$(rnd 16)
-SMTP_HOST=mailpit
-SMTP_PORT=1025
-SMTP_FROM="Jacha Aru <no-responder@jacha-aru.local>"
-MAILPIT_UI_AUTH=correo:$(rnd 16)
+SMTP_HOST=
+SMTP_PORT=2525
+SMTP_USER=
+SMTP_PASS=
+SMTP_FROM=
 TELEGRAM_BOT_TOKEN=
 ENV
   chmod 600 .env

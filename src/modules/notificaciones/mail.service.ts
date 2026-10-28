@@ -4,7 +4,6 @@ import { createTransport, Transporter } from 'nodemailer';
 
 /**
  * Envío de correo por SMTP. Sin SMTP_HOST configurado, solo registra el mensaje.
- * En el despliegue inicial apunta a Mailpit, que captura los correos sin enviarlos.
  */
 @Injectable()
 export class MailService {

@@ -5,7 +5,7 @@ API de **Jacha Aru** («gran voz» en aymara), la plataforma de Fundación ARU p
 - **Framework:** NestJS 11 + TypeScript
 - **Base de datos:** PostgreSQL 16 con TypeORM 0.3 (esquema gestionado con migraciones)
 - **Autenticación:** JWT con guard global, roles `usuario`, `investigador` y `admin`
-- **Notificaciones:** correo por SMTP (Mailpit en el despliegue inicial) y bot de Telegram
+- **Notificaciones:** correo por SMTP y bot de Telegram
 - **Documentación interactiva:** Swagger en `/api/docs` (el JSON en `/api/docs-json` se puede importar en Postman)
 
 ## Puesta en marcha local
@@ -80,7 +80,7 @@ Todas las rutas llevan el prefijo `/api`. La lista completa (110 endpoints) est�
 
 ## Despliegue
 
-`deploy/deploy.sh` construye las imágenes, las sube por SSH y levanta `deploy/docker-compose.yml` (PostgreSQL, API, nginx con el frontend y Mailpit). La primera ejecución genera en el servidor un `.env` con secretos aleatorios.
+`deploy/deploy.sh` construye las imágenes, las sube por SSH y levanta `deploy/docker-compose.yml` (PostgreSQL, API y nginx con el frontend). DigitalOcean bloquea los puertos SMTP 25, 465 y 587; el correo usa el puerto alternativo 2525 del proveedor. La primera ejecución genera en el servidor un `.env` con secretos aleatorios.
 
 ```bash
 deploy/deploy.sh breick-prod

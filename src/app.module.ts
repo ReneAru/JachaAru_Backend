@@ -16,6 +16,7 @@ import { CatalogoModule } from './modules/catalogo/catalogo.module';
 import { RelacionesModule } from './modules/relaciones/relaciones.module';
 import { FichasModule } from './modules/fichas/fichas.module';
 import { NotificacionesModule } from './modules/notificaciones/notificaciones.module';
+import { AsistenteModule } from './modules/asistente/asistente.module';
 import { JwtAuthGuard } from './guards/jwt-auth.guard';
 import { RolesGuard } from './guards/roles.guard';
 import { validateEnv } from './config/env.validation';
@@ -37,6 +38,7 @@ import { validateEnv } from './config/env.validation';
     CatalogoModule,
     RelacionesModule,
     FichasModule,
+    AsistenteModule,
   ],
   controllers: [AppController],
   providers: [

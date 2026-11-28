@@ -28,3 +28,5 @@ export type { TipoTicket } from './ticket';
 export { MensajeConsulta } from './mensaje-consulta.entity';
 export { ColaboradorConsulta } from './colaborador-consulta.entity';
 export { EventoConsulta } from './evento-consulta.entity';
+export { FragmentoRag } from './fragmento-rag.entity';
+export type { OrigenFragmento } from './fragmento-rag.entity';

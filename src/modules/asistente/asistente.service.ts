@@ -18,6 +18,9 @@ import {
   FUENTES_CONOCIMIENTO,
 } from './fuentes-conocimiento';
 
+/** Orígenes que solo se usan para usuarios con sesión iniciada. */
+const ORIGENES_PRIVADOS = new Set(['consulta']);
+
 /** Tamaño máximo (caracteres) de cada fragmento enviado a embeddings. */
 const TAM_FRAGMENTO = 1500;
 /** Fragmentos que se envían juntos al proveedor de embeddings. */
@@ -207,6 +210,7 @@ export class AsistenteService
   async preguntar(
     pregunta: string,
     historial: MensajeChat[] = [],
+    opciones: { incluirPrivados: boolean } = { incluirPrivados: true },
   ): Promise<RespuestaAsistente> {
     const base = await this.fragmentos();
     if (!base.length) {
@@ -230,7 +234,11 @@ export class AsistenteService
 
     const nq = norma(consulta);
     const similares = base
-      .filter((f) => f.vector.length === consulta.length)
+      .filter(
+        (f) =>
+          f.vector.length === consulta.length &&
+          (opciones.incluirPrivados || !ORIGENES_PRIVADOS.has(f.origen)),
+      )
       .map((f) => ({
         f,
         s: producto(f.vector, consulta) / (f.norma * nq || 1),

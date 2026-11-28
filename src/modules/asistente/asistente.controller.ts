@@ -1,6 +1,9 @@
-import { Body, Controller, Get, HttpCode, Post } from '@nestjs/common';
+import { Body, Controller, Get, HttpCode, Post, Req } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { Roles } from '../../common/auth.decorators';
+import { ConfigService } from '@nestjs/config';
+import type { Request } from 'express';
+import { Public, Roles } from '../../common/auth.decorators';
+import type { AuthUser } from '../../common/auth.decorators';
 import { Rol } from '../../entities/usuario.entity';
 import { PreguntaAsistenteDto } from '../../dto/asistente.dto';
 import {
@@ -8,17 +11,39 @@ import {
   EstadoAsistente,
   RespuestaAsistente,
 } from './asistente.service';
+import { LimitePreguntas } from './limite-preguntas';
 
 @ApiTags('asistente')
 @Controller('asistente')
 export class AsistenteController {
-  constructor(private asistente: AsistenteService) {}
+  private limite: LimitePreguntas;
 
-  /** Pregunta al asistente de IA (cualquier usuario con sesión). */
+  constructor(
+    private asistente: AsistenteService,
+    config: ConfigService,
+  ) {
+    this.limite = new LimitePreguntas(
+      Number(config.get('IA_PREGUNTAS_POR_HORA', 30)),
+      60 * 60 * 1000,
+    );
+  }
+
+  /**
+   * Pregunta al asistente (chat visible en todo el sitio). Sin sesión responde
+   * solo con el catálogo; con sesión también usa las consultas ya atendidas.
+   */
+  @Public()
   @Post('preguntar')
   @HttpCode(200)
-  preguntar(@Body() dto: PreguntaAsistenteDto): Promise<RespuestaAsistente> {
-    return this.asistente.preguntar(dto.pregunta, dto.historial);
+  preguntar(
+    @Body() dto: PreguntaAsistenteDto,
+    @Req() req: Request & { user?: AuthUser },
+  ): Promise<RespuestaAsistente> {
+    const ip = String(req.headers['x-real-ip'] ?? req.ip ?? 'desconocida');
+    this.limite.verificar(req.user ? `u:${req.user.id}` : `ip:${ip}`);
+    return this.asistente.preguntar(dto.pregunta, dto.historial, {
+      incluirPrivados: !!req.user,
+    });
   }
 
   @Roles(Rol.ADMIN)

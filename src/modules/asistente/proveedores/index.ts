@@ -22,6 +22,7 @@ export function crearProveedor(config: ConfigService): ProveedorIA {
         modeloChat: config.get('IA_MODELO_CHAT', 'qwen2.5:3b'),
         modeloEmbeddings: config.get('IA_MODELO_EMBEDDINGS', 'bge-m3'),
         timeoutMs,
+        contexto: Number(config.get('IA_CONTEXTO', 8192)),
       });
     case 'openai':
     case 'openai-compatible':

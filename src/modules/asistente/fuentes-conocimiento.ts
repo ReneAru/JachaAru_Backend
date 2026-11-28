@@ -20,8 +20,18 @@ export type FuenteConocimiento = (
 const lineas = (...partes: (string | null | undefined | false)[]): string =>
   partes.filter(Boolean).join('\n');
 
-/** Máximo de valores por indicador que se incluyen como contexto. */
-const MAX_VALORES = 60;
+/** Años más recientes de cada indicador que se incluyen como contexto. */
+const MAX_YEARS = 15;
+
+/** Desagregaciones de nivel nacional: van primero y resumen el indicador. */
+const NACIONAL = /^(bolivia|nacional|total)$/i;
+
+/** Orden de las desagregaciones dentro de un año: nacional, área, el resto. */
+function rango(desagregacion: string): number {
+  if (NACIONAL.test(desagregacion)) return 0;
+  if (/^(urbana|rural)$/i.test(desagregacion)) return 1;
+  return 2;
+}
 
 const indicadores: FuenteConocimiento = async (db) => {
   const filas: {
@@ -54,32 +64,68 @@ const indicadores: FuenteConocimiento = async (db) => {
     LEFT JOIN desegregacion d ON d.id = f.desegregacion_id
     LEFT JOIN fuente fu ON fu.id = f.fuente_id
     WHERE f."deletedAt" IS NULL AND f.valor IS NOT NULL
-    ORDER BY f.indicador_id, y.year DESC`);
+    ORDER BY f.indicador_id, y.year DESC, d.desagregacion`);
 
-  const porIndicador = new Map<number, string[]>();
-  for (const v of valores) {
-    const lista = porIndicador.get(v.indicador_id) ?? [];
-    if (lista.length < MAX_VALORES) {
-      lista.push(
-        `- ${v.year}${v.desagregacion ? `, ${v.desagregacion}` : ''}: ${Number(v.valor)}${v.fuente ? ` (fuente: ${v.fuente})` : ''}`,
-      );
+  // indicador -> año -> valores; y las fuentes de cada indicador.
+  const porIndicador = new Map<
+    number,
+    {
+      years: Map<number, { nombre: string; valor: number }[]>;
+      fuentes: Set<string>;
     }
-    porIndicador.set(v.indicador_id, lista);
+  >();
+  for (const v of valores) {
+    let datos = porIndicador.get(v.indicador_id);
+    if (!datos) {
+      datos = { years: new Map(), fuentes: new Set() };
+      porIndicador.set(v.indicador_id, datos);
+    }
+    if (v.fuente) datos.fuentes.add(v.fuente);
+    const lista = datos.years.get(v.year) ?? [];
+    lista.push({ nombre: v.desagregacion || 'Total', valor: Number(v.valor) });
+    datos.years.set(v.year, lista);
   }
 
   return filas.map((i) => {
     const datos = porIndicador.get(i.id);
+    const unidad = i.unidad ? ` ${i.unidad}` : '';
+    const years = [...(datos?.years.entries() ?? [])]
+      .sort(([a], [b]) => b - a)
+      .slice(0, MAX_YEARS);
+
+    const tabla = years.map(([year, lista]) => {
+      const orden = [...lista].sort(
+        (a, b) =>
+          rango(a.nombre) - rango(b.nombre) || a.nombre.localeCompare(b.nombre),
+      );
+      return `- ${year}: ${orden.map((d) => `${d.nombre} ${d.valor}`).join('; ')}`;
+    });
+
+    // El último dato nacional va en la primera línea, que se repite en cada fragmento.
+    let ultimo = '';
+    for (const [year, lista] of years) {
+      const nacional =
+        lista.find((d) => NACIONAL.test(d.nombre)) ??
+        (lista.length === 1 ? lista[0] : undefined);
+      if (nacional) {
+        ultimo = ` — último dato nacional (${year}): ${nacional.valor}${unidad}`;
+        break;
+      }
+    }
+
     return {
       origen: 'indicador',
       origenId: i.id,
       titulo: i.indicador,
       texto: lineas(
-        `Indicador: ${i.indicador}${i.codigo ? ` (código ${i.codigo})` : ''}`,
+        `Indicador: ${i.indicador}${i.codigo ? ` (código ${i.codigo})` : ''}${ultimo}`,
         i.unidad && `Unidad: ${i.unidad}`,
         i.temas && `Temas: ${i.temas}`,
+        !!datos?.fuentes.size &&
+          `Fuente de los datos: ${[...datos.fuentes].join(', ')}`,
         i.descripcion && `Descripción: ${i.descripcion}`,
-        !!datos?.length &&
-          `Valores disponibles (más recientes primero):\n${datos.join('\n')}`,
+        tabla.length > 0 &&
+          `Valores por año (del más reciente al más antiguo):\n${tabla.join('\n')}`,
       ),
     };
   });

@@ -5,6 +5,8 @@ export interface ConfigOllama {
   modeloChat: string;
   modeloEmbeddings: string;
   timeoutMs: number;
+  /** Tokens de contexto; el valor por defecto de Ollama corta el contexto recuperado. */
+  contexto: number;
 }
 
 /** Modelos locales servidos por Ollama (https://ollama.com). */
@@ -34,7 +36,7 @@ export class OllamaProveedor implements ProveedorIA {
         model: this.modeloChat,
         messages: mensajes,
         stream: false,
-        options: { temperature: 0.2 },
+        options: { temperature: 0.2, num_ctx: this.config.contexto },
       },
       { timeoutMs: this.config.timeoutMs },
     );

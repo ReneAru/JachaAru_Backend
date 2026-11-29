@@ -42,10 +42,10 @@ services:
       - api
     mem_limit: 64m
 
-  # Asistente de IA con modelos locales (opcional, ~2,5 GB de RAM con qwen2.5:1.5b + bge-m3).
+  # Asistente de IA con modelos locales (opcional, pico ~2,5 GB con qwen2.5:3b; los modelos se turnan en memoria).
   # Se activa en .env con COMPOSE_PROFILES=ia e IA_URL=http://ollama:11434.
   # Luego, una sola vez: docker compose exec ollama ollama pull bge-m3
-  #                      docker compose exec ollama ollama pull qwen2.5:1.5b
+  #                      docker compose exec ollama ollama pull qwen2.5:3b
   # Con un proveedor externo (IA_PROVEEDOR=openai-compatible) este servicio no hace falta.
   ollama:
     image: ollama/ollama:0.12.6
@@ -53,7 +53,7 @@ services:
     restart: unless-stopped
     environment:
       OLLAMA_NUM_PARALLEL: 1
-      OLLAMA_MAX_LOADED_MODELS: 2
+      OLLAMA_MAX_LOADED_MODELS: 1
       OLLAMA_KEEP_ALIVE: 30m
     volumes:
       - ollama-data:/root/.ollama

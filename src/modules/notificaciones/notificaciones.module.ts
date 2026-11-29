@@ -9,6 +9,6 @@ import { NotificacionesService } from './notificaciones.service';
 @Module({
   imports: [TypeOrmModule.forFeature([Usuario])],
   providers: [MailService, TelegramService, NotificacionesService],
-  exports: [NotificacionesService, TelegramService],
+  exports: [NotificacionesService, TelegramService, MailService],
 })
 export class NotificacionesModule {}

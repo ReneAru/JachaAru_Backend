@@ -20,12 +20,14 @@ import { CurrentUser, Roles } from '../../common/auth.decorators';
 import type { AuthUser } from '../../common/auth.decorators';
 import { Rol } from '../../entities/usuario.entity';
 import { TelegramService } from '../notificaciones/telegram.service';
+import { MailService } from '../notificaciones/mail.service';
 
 @Controller('usuarios')
 export class UsuariosController {
   constructor(
     private usuariosService: UsuariosService,
     private telegram: TelegramService,
+    private mail: MailService,
   ) {}
 
   @Get('me')
@@ -50,7 +52,7 @@ export class UsuariosController {
     return this.usuariosService.changePassword(user.id, dto);
   }
 
-  /** Estado de la vinculación con Telegram y enlace para vincular. */
+  /** Estado de los avisos: vinculación con Telegram, enlace para vincular y si el correo está configurado. */
   @Get('me/telegram')
   async telegramEstado(@CurrentUser() user: AuthUser) {
     const perfil = await this.usuariosService.findOne(user.id);
@@ -59,6 +61,7 @@ export class UsuariosController {
       bot: this.telegram.bot,
       vinculado: Boolean(perfil.telegramId),
       enlace: this.telegram.enlaceVinculacion(user.id),
+      correoHabilitado: this.mail.habilitado,
     };
   }
 

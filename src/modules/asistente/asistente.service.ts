@@ -260,16 +260,26 @@ export class AsistenteService
       },
     ];
 
+    // Sin modelo de chat, o si no responde a tiempo, se arma una respuesta
+    // directa con las líneas del catálogo que mejor coinciden con la pregunta.
     let respuesta: string;
-    try {
-      respuesta = await this.ia.chat(mensajes);
-    } catch (e) {
-      this.logger.warn(
-        `Proveedor de IA no disponible: ${(e as Error).message}`,
+    if (!this.ia.modeloChat) {
+      respuesta = respuestaDirecta(
+        pregunta,
+        similares.map(({ f }) => f),
       );
-      throw new ServiceUnavailableException(
-        'El asistente de IA no está disponible en este momento.',
-      );
+    } else {
+      try {
+        respuesta = await this.ia.chat(mensajes);
+      } catch (e) {
+        this.logger.warn(
+          `Modelo de chat no disponible, se responde con el catálogo: ${(e as Error).message}`,
+        );
+        respuesta = respuestaDirecta(
+          pregunta,
+          similares.map(({ f }) => f),
+        );
+      }
     }
 
     return {
@@ -290,6 +300,74 @@ export class AsistenteService
         })),
     };
   }
+}
+
+const VACIAS = new Set(
+  'a al como con cual cuales cuál cuáles cuanto cuánto de del el en es esta este fue ha han hay la las lo los mas más me mi para por que qué se sobre su sus un una uno y o ultimo último ultima última año años dato datos'.split(
+    ' ',
+  ),
+);
+
+function palabras(texto: string): string[] {
+  return texto
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w.length > 2 && !VACIAS.has(w));
+}
+
+/**
+ * Respuesta sin modelo de lenguaje: el encabezado del fragmento más parecido
+ * (último dato nacional y su cambio) y las líneas que más palabras comparten
+ * con la pregunta. Es básica pero rápida y no inventa cifras.
+ */
+export function respuestaDirecta(
+  pregunta: string,
+  fragmentos: { titulo: string; contenido: string }[],
+): string {
+  if (!fragmentos.length) {
+    return 'No encontré información sobre eso en el catálogo. Puedes registrar una consulta para que el equipo de investigación la atienda.';
+  }
+  const claves = new Set(palabras(pregunta));
+  const years = new Set(pregunta.match(/\b(19|20)\d{2}\b/g) ?? []);
+  const comoSeMide =
+    /c[oó]mo se (mide|calcula|define)|metodolog|qu[eé] (es|significa|mide)|defin/i.test(
+      pregunta,
+    );
+  const [principal] = fragmentos;
+  const encabezado = principal.contenido.split('\n')[0];
+  const vistas = new Set<string>([encabezado]);
+  const lineas = fragmentos
+    .slice(0, 2)
+    .flatMap((f) => f.contenido.split('\n').slice(1))
+    .map((l) => l.replace(/^- /, '').trim())
+    .filter((l) => {
+      if (!l || vistas.has(l)) return false;
+      vistas.add(l);
+      return !/^(Unidad|Temas|Valores por año|Tendencias)/.test(l);
+    })
+    .map((l, i) => {
+      const fila = /^(\d{4}):/.exec(l);
+      const texto = /^(Descripción|Metodología)/.test(l);
+      let puntos = palabras(l).filter((w) => claves.has(w)).length;
+      if (fila) puntos = years.has(fila[1]) ? puntos + 3 : 0;
+      else if (puntos > 0 && /\b(subió|bajó|se mantuvo)\b/.test(l)) puntos += 2;
+      if (texto) puntos = comoSeMide ? puntos + 3 : 0;
+      const corta = l.length > 320 ? `${l.slice(0, 317)}…` : l;
+      return { l: corta, i, puntos };
+    })
+    .filter((x) => x.puntos > 0)
+    .sort((a, b) => b.puntos - a.puntos || a.i - b.i)
+    .slice(0, 3)
+    .map((x) => `• ${x.l}`);
+  return [
+    'Según el catálogo de Fundación ARU:',
+    `• ${encabezado.replace(/^Indicador: /, '')}`,
+    ...lineas,
+    '',
+    'Respuesta directa del catálogo. Para un análisis a medida, registra una consulta.',
+  ].join('\n');
 }
 
 function sha256(texto: string): string {

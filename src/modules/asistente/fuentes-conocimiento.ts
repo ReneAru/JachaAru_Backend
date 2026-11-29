@@ -33,6 +33,50 @@ function rango(desagregacion: string): number {
   return 2;
 }
 
+const redondear = (n: number): number => Math.round(n * 100) / 100;
+
+/**
+ * Frases de tendencia ya calculadas por desagregación. Los modelos pequeños se
+ * equivocan al comparar cifras; así solo tienen que repetir el resultado.
+ */
+function tendencias(
+  years: [number, { nombre: string; valor: number }[]][],
+  unidad: string,
+): string[] {
+  const series = new Map<string, { year: number; valor: number }[]>();
+  for (const [year, lista] of years) {
+    for (const d of lista) {
+      const serie = series.get(d.nombre) ?? [];
+      serie.push({ year, valor: d.valor });
+      series.set(d.nombre, serie);
+    }
+  }
+  const sufijo = unidad.trim() === '%' ? ' puntos' : '';
+  const signo = (n: number) => `${n > 0 ? '+' : ''}${redondear(n)}${sufijo}`;
+  const verbo = (desde: number, hasta: number) => {
+    const cambio = hasta - desde;
+    if (Math.abs(cambio) <= Math.abs(desde) * 0.01) return 'se mantuvo';
+    return cambio > 0 ? 'subió' : 'bajó';
+  };
+
+  return [...series.entries()]
+    .filter(([, serie]) => serie.length >= 2)
+    .sort(([a], [b]) => rango(a) - rango(b) || a.localeCompare(b))
+    .map(([nombre, serie]) => {
+      const orden = [...serie].sort((a, b) => a.year - b.year);
+      const primero = orden[0];
+      const ultimo = orden[orden.length - 1];
+      const penultimo = orden[orden.length - 2];
+      const maximo = orden.reduce((m, p) => (p.valor > m.valor ? p : m));
+      const minimo = orden.reduce((m, p) => (p.valor < m.valor ? p : m));
+      return (
+        `- ${nombre}: ${verbo(primero.valor, ultimo.valor)} de ${primero.valor} (${primero.year}) a ${ultimo.valor} (${ultimo.year}), ${signo(ultimo.valor - primero.valor)}. ` +
+        `Último cambio ${penultimo.year}→${ultimo.year}: ${verbo(penultimo.valor, ultimo.valor)} ${signo(ultimo.valor - penultimo.valor)}. ` +
+        `Máximo ${maximo.valor} (${maximo.year}), mínimo ${minimo.valor} (${minimo.year}).`
+      );
+    });
+}
+
 const indicadores: FuenteConocimiento = async (db) => {
   const filas: {
     id: number;
@@ -101,15 +145,29 @@ const indicadores: FuenteConocimiento = async (db) => {
       return `- ${year}: ${orden.map((d) => `${d.nombre} ${d.valor}`).join('; ')}`;
     });
 
-    // El último dato nacional va en la primera línea, que se repite en cada fragmento.
+    const tendencia = tendencias(years, unidad);
+
+    // El último dato nacional y su cambio van en la primera línea, que se
+    // repite en cada fragmento: es lo que más se pregunta.
     let ultimo = '';
-    for (const [year, lista] of years) {
-      const nacional =
-        lista.find((d) => NACIONAL.test(d.nombre)) ??
-        (lista.length === 1 ? lista[0] : undefined);
-      if (nacional) {
-        ultimo = ` — último dato nacional (${year}): ${nacional.valor}${unidad}`;
-        break;
+    const nacionalDe = (lista: { nombre: string; valor: number }[]) =>
+      lista.find((d) => NACIONAL.test(d.nombre)) ??
+      (lista.length === 1 ? lista[0] : undefined);
+    const conNacional = years
+      .map(([year, lista]) => ({ year, dato: nacionalDe(lista) }))
+      .filter((x) => x.dato);
+    if (conNacional.length) {
+      const [actual, previo] = conNacional;
+      ultimo = ` — último dato nacional (${actual.year}): ${actual.dato!.valor}${unidad}`;
+      if (previo) {
+        const cambio = actual.dato!.valor - previo.dato!.valor;
+        const direccion =
+          Math.abs(cambio) <= Math.abs(previo.dato!.valor) * 0.01
+            ? 'se mantuvo'
+            : cambio > 0
+              ? 'SUBIÓ'
+              : 'BAJÓ';
+        ultimo += `; respecto a ${previo.year} (${previo.dato!.valor}${unidad}) ${direccion}`;
       }
     }
 
@@ -123,6 +181,8 @@ const indicadores: FuenteConocimiento = async (db) => {
         i.temas && `Temas: ${i.temas}`,
         !!datos?.fuentes.size &&
           `Fuente de los datos: ${[...datos.fuentes].join(', ')}`,
+        tendencia.length > 0 &&
+          `Tendencias (calculadas por el sistema, usar tal cual):\n${tendencia.join('\n')}`,
         i.descripcion && `Descripción: ${i.descripcion}`,
         tabla.length > 0 &&
           `Valores por año (del más reciente al más antiguo):\n${tabla.join('\n')}`,

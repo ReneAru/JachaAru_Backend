@@ -62,6 +62,7 @@ const PROMPT_SISTEMA = `Eres el asistente de Jacha Aru, la plataforma de consult
 Respondes en español, de forma clara y breve, usando SOLO la información del CONTEXTO.
 - Si el contexto no alcanza para responder, dilo y sugiere registrar una consulta con filtro o una consulta compleja para que el equipo de investigación la atienda.
 - No inventes cifras, años ni fuentes. Cuando des un dato, menciona su año, unidad y fuente si aparecen en el contexto.
+- Para preguntas de evolución o tendencia, usa la sección "Tendencias" del contexto tal como está: no recalcules ni inviertas la dirección (subió/bajó).
 - Cita los fragmentos que uses con su número entre corchetes, p. ej. [2].`;
 
 @Injectable()

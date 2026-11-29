@@ -27,7 +27,7 @@ const MAX_YEARS = 15;
 const NACIONAL = /^(bolivia|nacional|total)$/i;
 
 /** Orden de las desagregaciones dentro de un año: nacional, área, el resto. */
-function rango(desagregacion: string): number {
+export function rango(desagregacion: string): number {
   if (NACIONAL.test(desagregacion)) return 0;
   if (/^(urbana|rural)$/i.test(desagregacion)) return 1;
   return 2;
@@ -39,7 +39,7 @@ const redondear = (n: number): number => Math.round(n * 100) / 100;
  * Frases de tendencia ya calculadas por desagregación. Los modelos pequeños se
  * equivocan al comparar cifras; así solo tienen que repetir el resultado.
  */
-function tendencias(
+export function tendencias(
   years: [number, { nombre: string; valor: number }[]][],
   unidad: string,
 ): string[] {
@@ -77,7 +77,7 @@ function tendencias(
     });
 }
 
-const indicadores: FuenteConocimiento = async (db) => {
+export const indicadores: FuenteConocimiento = async (db) => {
   const filas: {
     id: number;
     indicador: string;
@@ -191,7 +191,7 @@ const indicadores: FuenteConocimiento = async (db) => {
   });
 };
 
-const fichas: FuenteConocimiento = async (db) => {
+export const fichas: FuenteConocimiento = async (db) => {
   const filas: {
     id: number;
     titulo: string;
@@ -223,7 +223,7 @@ const fichas: FuenteConocimiento = async (db) => {
   }));
 };
 
-const fuentes: FuenteConocimiento = async (db) => {
+export const fuentes: FuenteConocimiento = async (db) => {
   const filas: {
     id: number;
     fuente: string;
@@ -254,7 +254,7 @@ const fuentes: FuenteConocimiento = async (db) => {
  * Consultas complejas ya respondidas. Solo se indexa la pregunta y la respuesta:
  * nunca datos del solicitante (nombre, correo, código de ticket).
  */
-const consultasResueltas: FuenteConocimiento = async (db) => {
+export const consultasResueltas: FuenteConocimiento = async (db) => {
   const filas: {
     id: number;
     consulta: string;

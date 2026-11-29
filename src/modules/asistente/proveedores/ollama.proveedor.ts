@@ -7,6 +7,8 @@ export interface ConfigOllama {
   timeoutMs: number;
   /** Tokens de contexto; el valor por defecto de Ollama corta el contexto recuperado. */
   contexto: number;
+  /** Modo "pensar" de modelos como Qwen3: mejora el razonamiento pero es mucho más lento. */
+  razonamiento: boolean;
 }
 
 /** Modelos locales servidos por Ollama (https://ollama.com). */
@@ -36,6 +38,7 @@ export class OllamaProveedor implements ProveedorIA {
         model: this.modeloChat,
         messages: mensajes,
         stream: false,
+        think: this.config.razonamiento,
         options: { temperature: 0.2, num_ctx: this.config.contexto },
       },
       { timeoutMs: this.config.timeoutMs },

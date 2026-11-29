@@ -23,6 +23,7 @@ export function crearProveedor(config: ConfigService): ProveedorIA {
         modeloEmbeddings: config.get('IA_MODELO_EMBEDDINGS', 'bge-m3'),
         timeoutMs,
         contexto: Number(config.get('IA_CONTEXTO', 8192)),
+        razonamiento: config.get<string>('IA_RAZONAMIENTO') === 'true',
       });
     case 'openai':
     case 'openai-compatible':
